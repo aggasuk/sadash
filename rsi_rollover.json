@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27 09:47",
+  "generated": "2026-11-30 11:02",
   "params": {
     "rsi_window": 14,
     "lookback_bars": 10,
@@ -12,129 +12,143 @@
     {
       "ticker": "USDBRL Curncy",
       "category": "fx",
-      "last": 5.661,
-      "rsi_now": 55.8,
-      "rsi_yest": 68.4,
+      "last": 5.55,
+      "rsi_now": 48.8,
+      "rsi_yest": 55.8,
       "rsi_peak": 82.0,
-      "peak_bars_ago": 4,
-      "drop": 26.2,
+      "peak_bars_ago": 5,
+      "drop": 33.2,
       "divergence": false,
-      "trend": 0.94,
+      "trend": 0.917,
       "trend_band": "strong up",
       "strength": "MODERATE"
     },
     {
       "ticker": "NIFTY Index",
       "category": "equity_commod",
-      "last": 25884.5,
-      "rsi_now": 71.8,
-      "rsi_yest": 71.2,
+      "last": 25607.2,
+      "rsi_now": 65.5,
+      "rsi_yest": 71.8,
       "rsi_peak": 79.8,
-      "peak_bars_ago": 9,
-      "drop": 8.0,
-      "divergence": true,
-      "trend": 0.612,
+      "peak_bars_ago": 10,
+      "drop": 14.3,
+      "divergence": false,
+      "trend": 0.619,
       "trend_band": "strong up",
-      "strength": "WEAK"
+      "strength": "MODERATE"
     }
   ],
   "bullish": [
     {
-      "ticker": "XAG Curncy",
+      "ticker": "SPX Index",
       "category": "equity_commod",
-      "last": 42.1035,
-      "rsi_now": 31.1,
-      "rsi_yest": 28.9,
-      "rsi_trough": 21.7,
-      "trough_bars_ago": 5,
-      "rise": 9.4,
+      "last": 7297.49,
+      "rsi_now": 44.9,
+      "rsi_yest": 39.7,
+      "rsi_trough": 24.7,
+      "trough_bars_ago": 4,
+      "rise": 20.2,
       "divergence": false,
-      "trend": -0.615,
-      "trend_band": "strong down",
+      "trend": -0.265,
+      "trend_band": "down",
       "strength": "MODERATE"
     },
     {
-      "ticker": "XAU Curncy",
+      "ticker": "TWSE Index",
       "category": "equity_commod",
-      "last": 3576.93,
-      "rsi_now": 31.8,
-      "rsi_yest": 30.8,
-      "rsi_trough": 23.4,
-      "trough_bars_ago": 5,
-      "rise": 8.4,
+      "last": 40296.69,
+      "rsi_now": 45.7,
+      "rsi_yest": 42.2,
+      "rsi_trough": 25.6,
+      "trough_bars_ago": 6,
+      "rise": 20.1,
       "divergence": false,
-      "trend": -0.681,
-      "trend_band": "strong down",
+      "trend": -0.302,
+      "trend_band": "down",
       "strength": "MODERATE"
     },
     {
       "ticker": "KWEB US Equity",
       "category": "equity_commod",
-      "last": 21.17,
-      "rsi_now": 32.2,
-      "rsi_yest": 31.9,
+      "last": 22.11,
+      "rsi_now": 43.8,
+      "rsi_yest": 32.2,
       "rsi_trough": 23.8,
-      "trough_bars_ago": 3,
-      "rise": 8.4,
-      "divergence": false,
-      "trend": -0.882,
-      "trend_band": "strong down",
-      "strength": "MODERATE"
-    },
-    {
-      "ticker": "HGA Comdty",
-      "category": "equity_commod",
-      "last": 550.8,
-      "rsi_now": 28.5,
-      "rsi_yest": 23.8,
-      "rsi_trough": 20.7,
       "trough_bars_ago": 4,
-      "rise": 7.7,
+      "rise": 20.0,
       "divergence": false,
-      "trend": -0.657,
+      "trend": -0.871,
       "trend_band": "strong down",
       "strength": "MODERATE"
     },
     {
-      "ticker": "KWSWNI5 BGN Curncy",
-      "category": "rates",
-      "last": 3.595,
-      "rsi_now": 36.8,
-      "rsi_yest": 33.5,
-      "rsi_trough": 29.3,
-      "trough_bars_ago": 2,
-      "rise": 7.5,
+      "ticker": "CCMP Index",
+      "category": "equity_commod",
+      "last": 24129.5,
+      "rsi_now": 43.8,
+      "rsi_yest": 38.6,
+      "rsi_trough": 25.6,
+      "trough_bars_ago": 4,
+      "rise": 18.2,
       "divergence": false,
-      "trend": -0.345,
+      "trend": -0.369,
       "trend_band": "down",
       "strength": "MODERATE"
     },
     {
-      "ticker": "AUDUSD Curncy",
-      "category": "fx",
-      "last": 0.6648,
-      "rsi_now": 27.3,
-      "rsi_yest": 24.5,
-      "rsi_trough": 21.2,
-      "trough_bars_ago": 5,
-      "rise": 6.1,
+      "ticker": "XAG Curncy",
+      "category": "equity_commod",
+      "last": 44.1421,
+      "rsi_now": 38.4,
+      "rsi_yest": 37.1,
+      "rsi_trough": 21.7,
+      "trough_bars_ago": 6,
+      "rise": 16.7,
       "divergence": false,
-      "trend": -0.685,
+      "trend": -0.595,
+      "trend_band": "down",
+      "strength": "MODERATE"
+    },
+    {
+      "ticker": "XAU Curncy",
+      "category": "equity_commod",
+      "last": 3665.38,
+      "rsi_now": 38.9,
+      "rsi_yest": 38.0,
+      "rsi_trough": 23.4,
+      "trough_bars_ago": 6,
+      "rise": 15.5,
+      "divergence": false,
+      "trend": -0.604,
       "trend_band": "strong down",
       "strength": "MODERATE"
     },
     {
       "ticker": "USDINR Curncy",
       "category": "fx",
-      "last": 92.4425,
-      "rsi_now": 27.7,
-      "rsi_yest": 23.4,
+      "last": 92.9912,
+      "rsi_now": 37.6,
+      "rsi_yest": 27.7,
       "rsi_trough": 23.2,
-      "trough_bars_ago": 3,
-      "rise": 4.6,
+      "trough_bars_ago": 4,
+      "rise": 14.4,
       "divergence": false,
-      "trend": -0.368,
+      "trend": -0.369,
       "trend_band": "down",
+      "strength": "MODERATE"
+    },
+    {
+      "ticker": "HGA Comdty",
+      "category": "equity_commod",
+      "last": 560.35,
+      "rsi_now": 33.0,
+      "rsi_yest": 32.9,
+      "rsi_trough": 20.7,
+      "trough_bars_ago": 5,
+      "rise": 12.3,
+      "divergence": false,
+      "trend": -0.659,
+      "trend_band": "strong down",
       "strength": "MODERATE"
     }
   ],
@@ -384,16 +398,16 @@
             "hit_rate": 40.0
           },
           "10": {
-            "n": 3,
-            "mean": -0.22,
-            "median": -0.37,
-            "hit_rate": 33.3
+            "n": 4,
+            "mean": -0.44,
+            "median": -0.74,
+            "hit_rate": 25.0
           },
           "20": {
-            "n": 2,
-            "mean": -0.1,
-            "median": -0.1,
-            "hit_rate": 50.0
+            "n": 3,
+            "mean": -0.85,
+            "median": -2.27,
+            "hit_rate": 33.3
           }
         }
       },
@@ -546,10 +560,10 @@
         },
         "bullish": {
           "5": {
-            "n": 9,
-            "mean": -0.72,
-            "median": -0.05,
-            "hit_rate": 44.4
+            "n": 10,
+            "mean": -0.56,
+            "median": 0.36,
+            "hit_rate": 50.0
           },
           "10": {
             "n": 9,
@@ -558,10 +572,10 @@
             "hit_rate": 33.3
           },
           "20": {
-            "n": 5,
-            "mean": -0.09,
-            "median": -2.1,
-            "hit_rate": 40.0
+            "n": 6,
+            "mean": -1.26,
+            "median": -2.64,
+            "hit_rate": 33.3
           }
         }
       },
@@ -588,22 +602,22 @@
         },
         "bullish": {
           "5": {
-            "n": 9,
-            "mean": -4.22,
-            "median": -6.11,
-            "hit_rate": 33.3
+            "n": 10,
+            "mean": -3.56,
+            "median": -3.57,
+            "hit_rate": 40.0
           },
           "10": {
             "n": 8,
-            "mean": -9.74,
-            "median": -10.39,
+            "mean": -9.32,
+            "median": -8.69,
             "hit_rate": 25.0
           },
           "20": {
-            "n": 3,
-            "mean": -0.49,
-            "median": -1.65,
-            "hit_rate": 33.3
+            "n": 4,
+            "mean": -3.57,
+            "median": -2.06,
+            "hit_rate": 25.0
           }
         }
       },
@@ -714,9 +728,9 @@
         },
         "bullish": {
           "5": {
-            "n": 1,
-            "mean": 2.18,
-            "median": 2.18,
+            "n": 2,
+            "mean": 3.7,
+            "median": 3.7,
             "hit_rate": 100.0
           },
           "10": {
@@ -736,22 +750,22 @@
       "NKY Index": {
         "bearish": {
           "5": {
-            "n": 19,
-            "mean": -0.71,
-            "median": -1.27,
-            "hit_rate": 63.2
+            "n": 20,
+            "mean": -0.58,
+            "median": -1.05,
+            "hit_rate": 60.0
           },
           "10": {
-            "n": 19,
-            "mean": -0.94,
-            "median": -1.98,
-            "hit_rate": 63.2
+            "n": 20,
+            "mean": -0.86,
+            "median": -1.44,
+            "hit_rate": 60.0
           },
           "20": {
-            "n": 19,
-            "mean": -1.55,
-            "median": -0.47,
-            "hit_rate": 57.9
+            "n": 20,
+            "mean": -1.57,
+            "median": -1.18,
+            "hit_rate": 60.0
           }
         },
         "bullish": {
@@ -762,9 +776,9 @@
             "hit_rate": 33.3
           },
           "10": {
-            "n": 1,
-            "mean": -0.22,
-            "median": -0.22,
+            "n": 2,
+            "mean": -1.48,
+            "median": -1.48,
             "hit_rate": 0.0
           },
           "20": {
@@ -810,9 +824,9 @@
             "hit_rate": 50.0
           },
           "20": {
-            "n": 1,
-            "mean": -6.66,
-            "median": -6.66,
+            "n": 2,
+            "mean": -9.72,
+            "median": -9.72,
             "hit_rate": 0.0
           }
         }
@@ -862,22 +876,22 @@
       "TWSE Index": {
         "bearish": {
           "5": {
-            "n": 27,
-            "mean": 0.39,
-            "median": -0.59,
-            "hit_rate": 51.9
+            "n": 28,
+            "mean": 0.4,
+            "median": -0.14,
+            "hit_rate": 50.0
           },
           "10": {
-            "n": 27,
-            "mean": 0.98,
-            "median": 1.59,
-            "hit_rate": 40.7
+            "n": 28,
+            "mean": 0.93,
+            "median": 1.25,
+            "hit_rate": 42.9
           },
           "20": {
-            "n": 27,
-            "mean": 1.06,
+            "n": 28,
+            "mean": 0.89,
             "median": 1.43,
-            "hit_rate": 33.3
+            "hit_rate": 35.7
           }
         },
         "bullish": {
@@ -889,8 +903,8 @@
           },
           "10": {
             "n": 2,
-            "mean": -11.21,
-            "median": -11.21,
+            "mean": -10.82,
+            "median": -10.82,
             "hit_rate": 0.0
           },
           "20": {
@@ -1344,10 +1358,10 @@
         },
         "bullish": {
           "5": {
-            "n": 2,
-            "mean": -2.66,
-            "median": -2.66,
-            "hit_rate": 50.0
+            "n": 3,
+            "mean": -1.38,
+            "median": 0.74,
+            "hit_rate": 66.7
           },
           "10": {
             "n": 1,

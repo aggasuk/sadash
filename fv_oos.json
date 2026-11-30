@@ -1,5 +1,5 @@
 {
- "_updated": "2026-11-27 09:53",
+ "_updated": "2026-11-30 11:06",
  "method": "Added 12-Oct-26 (momentum/setups review). The FV suite had only ever been\nvalidated on NOKSEK / EURSEK / AUDNZD (one of three worked), and none of the\npairs Setups actually anchors on (EURUSD, USDJPY, AUDUSD, USDTHB) had been\ntested. This makes the test a feed: setups.py caps a VALUE-anchored FX card at\nPROBE until its pair passes here.",
  "criteria": {
   "fade_z": 1.5,
@@ -20,111 +20,111 @@
     "1y": {
      "n_refits": 312,
      "63d": {
-      "rho": -0.253,
-      "n": 18,
-      "hit": 0.56,
-      "mean": 1.26,
-      "median": 0.28,
-      "worst": -5.06
+      "rho": -0.266,
+      "n": 20,
+      "hit": 0.75,
+      "mean": 2.38,
+      "median": 1.38,
+      "worst": -4.87
      },
      "126d": {
-      "rho": -0.332,
-      "n": 16,
-      "hit": 0.56,
-      "mean": 2.38,
-      "median": 0.28,
-      "worst": -8.04
+      "rho": -0.356,
+      "n": 18,
+      "hit": 0.61,
+      "mean": 2.44,
+      "median": 1.95,
+      "worst": -7.67
      },
      "mean_r2": 0.67,
-     "first": "2020-12-04",
-     "last": "2026-11-20",
-     "z_now": -2.43,
-     "validated": false,
-     "status": "fail",
-     "label": "n 18 \u00b7 hit 56% \u00b7 +1.26 @63d / +2.38 @126d \u00b7 \u03c1 -0.25"
+     "first": "2020-12-07",
+     "last": "2026-11-23",
+     "z_now": -3.23,
+     "validated": true,
+     "status": "pass",
+     "label": "n 20 \u00b7 hit 75% \u00b7 +2.38 @63d / +2.44 @126d \u00b7 \u03c1 -0.27"
     },
     "2y": {
      "n_refits": 260,
      "63d": {
-      "rho": -0.384,
-      "n": 15,
-      "hit": 0.6,
-      "mean": 2.7,
-      "median": 1.83,
-      "worst": -2.49
+      "rho": -0.38,
+      "n": 13,
+      "hit": 0.62,
+      "mean": 2.75,
+      "median": 1.67,
+      "worst": -3.04
      },
      "126d": {
-      "rho": -0.523,
-      "n": 14,
-      "hit": 0.79,
-      "mean": 4.2,
-      "median": 3.28,
-      "worst": -1.98
+      "rho": -0.522,
+      "n": 12,
+      "hit": 0.83,
+      "mean": 4.41,
+      "median": 3.0,
+      "worst": -2.66
      },
      "mean_r2": 0.75,
-     "first": "2021-12-03",
-     "last": "2026-11-20",
-     "z_now": 0.52,
+     "first": "2021-12-06",
+     "last": "2026-11-23",
+     "z_now": -0.08,
      "validated": true,
      "status": "pass",
-     "label": "n 15 \u00b7 hit 60% \u00b7 +2.70 @63d / +4.20 @126d \u00b7 \u03c1 -0.38"
+     "label": "n 13 \u00b7 hit 62% \u00b7 +2.75 @63d / +4.41 @126d \u00b7 \u03c1 -0.38"
     },
     "3y": {
      "n_refits": 208,
      "63d": {
-      "rho": -0.275,
-      "n": 13,
-      "hit": 0.54,
-      "mean": 1.05,
-      "median": 1.33,
-      "worst": -5.47
+      "rho": -0.279,
+      "n": 14,
+      "hit": 0.71,
+      "mean": 1.84,
+      "median": 1.81,
+      "worst": -4.87
      },
      "126d": {
-      "rho": -0.413,
-      "n": 12,
-      "hit": 0.67,
-      "mean": 2.56,
-      "median": 2.27,
-      "worst": -3.31
+      "rho": -0.429,
+      "n": 13,
+      "hit": 0.77,
+      "mean": 3.08,
+      "median": 2.64,
+      "worst": -2.41
      },
      "mean_r2": 0.77,
-     "first": "2022-12-02",
-     "last": "2026-11-20",
-     "z_now": 0.03,
-     "validated": false,
-     "status": "fail",
-     "label": "n 13 \u00b7 hit 54% \u00b7 +1.05 @63d / +2.56 @126d \u00b7 \u03c1 -0.28"
+     "first": "2022-12-05",
+     "last": "2026-11-23",
+     "z_now": -0.33,
+     "validated": true,
+     "status": "pass",
+     "label": "n 14 \u00b7 hit 71% \u00b7 +1.84 @63d / +3.08 @126d \u00b7 \u03c1 -0.28"
     },
     "5y": {
      "n_refits": 104,
      "63d": {
-      "rho": -0.713,
+      "rho": -0.696,
       "n": 6,
       "hit": 0.67,
-      "mean": 2.9,
-      "median": 2.21,
-      "worst": -1.26
+      "mean": 3.05,
+      "median": 2.25,
+      "worst": -1.49
      },
      "126d": {
-      "rho": -0.814,
-      "n": 5,
-      "hit": 0.8,
-      "mean": 5.22,
-      "median": 5.32,
-      "worst": -0.76
+      "rho": -0.817,
+      "n": 6,
+      "hit": 0.83,
+      "mean": 5.63,
+      "median": 5.8,
+      "worst": -0.57
      },
      "mean_r2": 0.8,
-     "first": "2024-11-29",
-     "last": "2026-11-20",
-     "z_now": -0.39,
+     "first": "2024-12-02",
+     "last": "2026-11-23",
+     "z_now": -0.71,
      "validated": false,
      "status": "insufficient",
-     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.71"
+     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.70"
     }
    },
-   "validated": false,
-   "status": "fail",
-   "label": "n 18 \u00b7 hit 56% \u00b7 +1.26 @63d / +2.38 @126d \u00b7 \u03c1 -0.25"
+   "validated": true,
+   "status": "pass",
+   "label": "n 20 \u00b7 hit 75% \u00b7 +2.38 @63d / +2.44 @126d \u00b7 \u03c1 -0.27"
   },
   "USDJPY": {
    "kind": "fx",
@@ -134,111 +134,111 @@
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": -0.519,
-      "n": 5,
-      "hit": 0.6,
-      "mean": 1.39,
-      "median": 3.09,
-      "worst": -2.47
+      "rho": -0.54,
+      "n": 6,
+      "hit": 0.67,
+      "mean": 2.62,
+      "median": 3.67,
+      "worst": -0.54
      },
      "126d": {
-      "rho": -0.773,
-      "n": 5,
-      "hit": 0.8,
-      "mean": 2.54,
-      "median": 1.9,
-      "worst": -2.8
+      "rho": -0.765,
+      "n": 6,
+      "hit": 0.83,
+      "mean": 4.15,
+      "median": 5.0,
+      "worst": -2.47
      },
      "mean_r2": 0.88,
-     "first": "2024-11-29",
-     "last": "2026-11-26",
-     "z_now": 0.71,
+     "first": "2024-12-02",
+     "last": "2026-11-27",
+     "z_now": 0.88,
      "validated": false,
      "status": "insufficient",
-     "label": "only 5 fades (<10) \u00b7 \u03c1 -0.52"
+     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.54"
     },
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.086,
+      "rho": -0.083,
       "n": 18,
-      "hit": 0.28,
-      "mean": -2.35,
-      "median": -1.6,
-      "worst": -12.82
+      "hit": 0.22,
+      "mean": -2.57,
+      "median": -1.68,
+      "worst": -13.06
      },
      "126d": {
-      "rho": -0.148,
+      "rho": -0.124,
       "n": 17,
-      "hit": 0.35,
-      "mean": -3.26,
-      "median": -3.38,
-      "worst": -18.12
+      "hit": 0.29,
+      "mean": -3.3,
+      "median": -2.79,
+      "worst": -18.92
      },
      "mean_r2": 0.43,
-     "first": "2020-12-04",
-     "last": "2026-11-26",
-     "z_now": -0.03,
+     "first": "2020-12-07",
+     "last": "2026-11-27",
+     "z_now": 0.19,
      "validated": false,
      "status": "fail",
-     "label": "n 18 \u00b7 hit 28% \u00b7 -2.35 @63d / -3.26 @126d \u00b7 \u03c1 -0.09"
+     "label": "n 18 \u00b7 hit 22% \u00b7 -2.57 @63d / -3.30 @126d \u00b7 \u03c1 -0.08"
     },
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": -0.148,
+      "rho": -0.164,
       "n": 17,
-      "hit": 0.53,
-      "mean": -1.28,
-      "median": 0.02,
-      "worst": -13.58
+      "hit": 0.47,
+      "mean": -1.46,
+      "median": -1.48,
+      "worst": -14.8
      },
      "126d": {
-      "rho": -0.181,
+      "rho": -0.169,
       "n": 16,
-      "hit": 0.62,
-      "mean": -1.12,
-      "median": 0.75,
-      "worst": -15.06
+      "hit": 0.38,
+      "mean": -1.95,
+      "median": -1.76,
+      "worst": -14.58
      },
      "mean_r2": 0.5,
-     "first": "2021-12-03",
-     "last": "2026-11-26",
-     "z_now": 0.21,
+     "first": "2021-12-06",
+     "last": "2026-11-27",
+     "z_now": 0.25,
      "validated": false,
      "status": "fail",
-     "label": "n 17 \u00b7 hit 53% \u00b7 -1.28 @63d / -1.12 @126d \u00b7 \u03c1 -0.15"
+     "label": "n 17 \u00b7 hit 47% \u00b7 -1.46 @63d / -1.95 @126d \u00b7 \u03c1 -0.16"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": -0.434,
-      "n": 12,
-      "hit": 0.67,
-      "mean": 0.7,
-      "median": 2.03,
-      "worst": -5.89
+      "rho": -0.427,
+      "n": 13,
+      "hit": 0.69,
+      "mean": 1.51,
+      "median": 1.55,
+      "worst": -5.09
      },
      "126d": {
-      "rho": -0.627,
-      "n": 11,
-      "hit": 0.73,
-      "mean": 2.23,
-      "median": 4.47,
-      "worst": -9.49
+      "rho": -0.615,
+      "n": 12,
+      "hit": 0.75,
+      "mean": 2.17,
+      "median": 2.77,
+      "worst": -8.15
      },
      "mean_r2": 0.62,
-     "first": "2022-12-02",
-     "last": "2026-11-26",
-     "z_now": 0.79,
+     "first": "2022-12-05",
+     "last": "2026-11-27",
+     "z_now": 0.89,
      "validated": true,
      "status": "pass",
-     "label": "n 12 \u00b7 hit 67% \u00b7 +0.70 @63d / +2.23 @126d \u00b7 \u03c1 -0.43"
+     "label": "n 13 \u00b7 hit 69% \u00b7 +1.51 @63d / +2.17 @126d \u00b7 \u03c1 -0.43"
     }
    },
    "validated": false,
    "status": "insufficient",
-   "label": "only 5 fades (<10) \u00b7 \u03c1 -0.52"
+   "label": "only 6 fades (<10) \u00b7 \u03c1 -0.54"
   },
   "EURNOK": {
    "kind": "fx",
@@ -248,111 +248,111 @@
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": -0.205,
-      "n": 15,
-      "hit": 0.73,
-      "mean": 0.84,
-      "median": 0.88,
-      "worst": -7.55
+      "rho": -0.216,
+      "n": 13,
+      "hit": 0.69,
+      "mean": 0.27,
+      "median": 1.42,
+      "worst": -6.19
      },
      "126d": {
-      "rho": -0.13,
-      "n": 15,
-      "hit": 0.4,
-      "mean": 0.94,
-      "median": -0.79,
-      "worst": -3.85
+      "rho": -0.122,
+      "n": 13,
+      "hit": 0.46,
+      "mean": 0.68,
+      "median": -0.08,
+      "worst": -3.61
      },
      "mean_r2": 0.59,
-     "first": "2021-12-03",
-     "last": "2026-11-26",
-     "z_now": -2.3,
+     "first": "2021-12-06",
+     "last": "2026-11-27",
+     "z_now": -2.44,
      "validated": true,
      "status": "pass",
-     "label": "n 15 \u00b7 hit 73% \u00b7 +0.84 @63d / +0.94 @126d \u00b7 \u03c1 -0.20"
+     "label": "n 13 \u00b7 hit 69% \u00b7 +0.27 @63d / +0.68 @126d \u00b7 \u03c1 -0.22"
     },
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.369,
-      "n": 19,
-      "hit": 0.74,
-      "mean": 2.27,
-      "median": 2.52,
-      "worst": -6.8
+      "rho": -0.377,
+      "n": 16,
+      "hit": 0.75,
+      "mean": 0.42,
+      "median": 1.17,
+      "worst": -8.46
      },
      "126d": {
-      "rho": -0.234,
-      "n": 18,
-      "hit": 0.67,
-      "mean": 1.26,
-      "median": 1.24,
-      "worst": -7.24
+      "rho": -0.241,
+      "n": 15,
+      "hit": 0.47,
+      "mean": 0.18,
+      "median": -0.08,
+      "worst": -5.64
      },
      "mean_r2": 0.55,
-     "first": "2020-12-04",
-     "last": "2026-11-26",
-     "z_now": -1.62,
+     "first": "2020-12-07",
+     "last": "2026-11-27",
+     "z_now": -1.7,
      "validated": true,
      "status": "pass",
-     "label": "n 19 \u00b7 hit 74% \u00b7 +2.27 @63d / +1.26 @126d \u00b7 \u03c1 -0.37"
+     "label": "n 16 \u00b7 hit 75% \u00b7 +0.42 @63d / +0.18 @126d \u00b7 \u03c1 -0.38"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": 0.127,
+      "rho": 0.107,
       "n": 11,
       "hit": 0.55,
-      "mean": -1.65,
-      "median": 0.07,
-      "worst": -7.55
+      "mean": -1.14,
+      "median": 0.35,
+      "worst": -6.19
      },
      "126d": {
-      "rho": 0.28,
+      "rho": 0.285,
       "n": 10,
-      "hit": 0.2,
-      "mean": -0.92,
-      "median": -0.94,
-      "worst": -3.2
+      "hit": 0.3,
+      "mean": -0.86,
+      "median": -0.77,
+      "worst": -3.61
      },
      "mean_r2": 0.62,
-     "first": "2022-12-02",
-     "last": "2026-11-26",
-     "z_now": -0.99,
+     "first": "2022-12-05",
+     "last": "2026-11-27",
+     "z_now": -0.95,
      "validated": false,
      "status": "fail",
-     "label": "n 11 \u00b7 hit 55% \u00b7 -1.65 @63d / -0.92 @126d \u00b7 \u03c1 +0.13"
+     "label": "n 11 \u00b7 hit 55% \u00b7 -1.14 @63d / -0.86 @126d \u00b7 \u03c1 +0.11"
     },
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": 0.241,
+      "rho": 0.226,
       "n": 3,
-      "hit": 0.0,
-      "mean": -0.38,
-      "median": -0.41,
-      "worst": -0.69
+      "hit": 0.33,
+      "mean": 0.18,
+      "median": -0.32,
+      "worst": -0.45
      },
      "126d": {
-      "rho": 0.457,
+      "rho": 0.458,
       "n": 3,
       "hit": 0.67,
-      "mean": 0.54,
-      "median": 0.72,
-      "worst": -0.7
+      "mean": 0.98,
+      "median": 1.25,
+      "worst": -0.48
      },
      "mean_r2": 0.36,
-     "first": "2024-11-29",
-     "last": "2026-11-26",
-     "z_now": 0.53,
+     "first": "2024-12-02",
+     "last": "2026-11-27",
+     "z_now": 0.4,
      "validated": false,
      "status": "insufficient",
-     "label": "only 3 fades (<10) \u00b7 \u03c1 +0.24"
+     "label": "only 3 fades (<10) \u00b7 \u03c1 +0.23"
     }
    },
    "validated": true,
    "status": "pass",
-   "label": "n 15 \u00b7 hit 73% \u00b7 +0.84 @63d / +0.94 @126d \u00b7 \u03c1 -0.20"
+   "label": "n 13 \u00b7 hit 69% \u00b7 +0.27 @63d / +0.68 @126d \u00b7 \u03c1 -0.22"
   },
   "NOKSEK": {
    "kind": "fx",
@@ -362,111 +362,111 @@
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": -0.462,
-      "n": 10,
-      "hit": 1.0,
-      "mean": 3.07,
-      "median": 2.85,
-      "worst": 0.2
+      "rho": -0.47,
+      "n": 13,
+      "hit": 0.92,
+      "mean": 2.24,
+      "median": 2.19,
+      "worst": -4.93
      },
      "126d": {
-      "rho": -0.508,
-      "n": 10,
-      "hit": 0.9,
-      "mean": 3.37,
-      "median": 2.84,
-      "worst": -2.47
+      "rho": -0.526,
+      "n": 12,
+      "hit": 0.92,
+      "mean": 3.79,
+      "median": 3.86,
+      "worst": -1.93
      },
      "mean_r2": 0.65,
-     "first": "2021-12-03",
-     "last": "2026-11-26",
-     "z_now": 0.7,
+     "first": "2021-12-06",
+     "last": "2026-11-27",
+     "z_now": 1.21,
      "validated": true,
      "status": "pass",
-     "label": "n 10 \u00b7 hit 100% \u00b7 +3.07 @63d / +3.37 @126d \u00b7 \u03c1 -0.46"
+     "label": "n 13 \u00b7 hit 92% \u00b7 +2.24 @63d / +3.79 @126d \u00b7 \u03c1 -0.47"
     },
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.346,
-      "n": 20,
-      "hit": 0.75,
-      "mean": 0.95,
-      "median": 1.31,
-      "worst": -5.21
+      "rho": -0.355,
+      "n": 18,
+      "hit": 0.78,
+      "mean": 1.93,
+      "median": 2.13,
+      "worst": -5.4
      },
      "126d": {
-      "rho": -0.388,
-      "n": 19,
-      "hit": 0.68,
-      "mean": 2.02,
-      "median": 2.54,
-      "worst": -4.95
+      "rho": -0.397,
+      "n": 17,
+      "hit": 0.71,
+      "mean": 2.83,
+      "median": 3.82,
+      "worst": -4.06
      },
      "mean_r2": 0.58,
-     "first": "2020-12-04",
-     "last": "2026-11-26",
-     "z_now": 0.58,
+     "first": "2020-12-07",
+     "last": "2026-11-27",
+     "z_now": 1.05,
      "validated": true,
      "status": "pass",
-     "label": "n 20 \u00b7 hit 75% \u00b7 +0.95 @63d / +2.02 @126d \u00b7 \u03c1 -0.35"
+     "label": "n 18 \u00b7 hit 78% \u00b7 +1.93 @63d / +2.83 @126d \u00b7 \u03c1 -0.35"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": -0.426,
+      "rho": -0.428,
       "n": 10,
       "hit": 0.8,
-      "mean": 2.61,
-      "median": 2.83,
-      "worst": -2.27
+      "mean": 2.25,
+      "median": 2.03,
+      "worst": -3.06
      },
      "126d": {
-      "rho": -0.381,
+      "rho": -0.39,
       "n": 9,
       "hit": 0.89,
-      "mean": 4.0,
-      "median": 4.14,
-      "worst": -2.06
+      "mean": 3.49,
+      "median": 2.1,
+      "worst": -2.97
      },
      "mean_r2": 0.65,
-     "first": "2022-12-02",
-     "last": "2026-11-26",
-     "z_now": 1.19,
+     "first": "2022-12-05",
+     "last": "2026-11-27",
+     "z_now": 1.36,
      "validated": true,
      "status": "pass",
-     "label": "n 10 \u00b7 hit 80% \u00b7 +2.61 @63d / +4.00 @126d \u00b7 \u03c1 -0.43"
+     "label": "n 10 \u00b7 hit 80% \u00b7 +2.25 @63d / +3.49 @126d \u00b7 \u03c1 -0.43"
     },
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": -0.016,
+      "rho": -0.047,
       "n": 6,
       "hit": 0.5,
-      "mean": 1.4,
-      "median": 1.07,
-      "worst": -2.27
+      "mean": 1.57,
+      "median": 1.27,
+      "worst": -3.06
      },
      "126d": {
-      "rho": -0.122,
+      "rho": -0.141,
       "n": 6,
       "hit": 0.67,
-      "mean": 2.02,
-      "median": 1.7,
-      "worst": -4.4
+      "mean": 2.03,
+      "median": 1.41,
+      "worst": -4.14
      },
      "mean_r2": 0.6,
-     "first": "2024-11-29",
-     "last": "2026-11-26",
-     "z_now": 0.51,
+     "first": "2024-12-02",
+     "last": "2026-11-27",
+     "z_now": 0.66,
      "validated": false,
      "status": "insufficient",
-     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.02"
+     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.05"
     }
    },
    "validated": true,
    "status": "pass",
-   "label": "n 10 \u00b7 hit 100% \u00b7 +3.07 @63d / +3.37 @126d \u00b7 \u03c1 -0.46"
+   "label": "n 13 \u00b7 hit 92% \u00b7 +2.24 @63d / +3.79 @126d \u00b7 \u03c1 -0.47"
   },
   "EURSEK": {
    "kind": "fx",
@@ -476,103 +476,103 @@
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.264,
-      "n": 20,
-      "hit": 0.65,
-      "mean": 0.51,
-      "median": 1.42,
-      "worst": -4.25
+      "rho": -0.276,
+      "n": 21,
+      "hit": 0.62,
+      "mean": 0.36,
+      "median": 1.25,
+      "worst": -4.85
      },
      "126d": {
-      "rho": -0.364,
-      "n": 19,
-      "hit": 0.74,
-      "mean": 1.04,
-      "median": 0.93,
-      "worst": -4.63
+      "rho": -0.373,
+      "n": 20,
+      "hit": 0.65,
+      "mean": 0.71,
+      "median": 1.38,
+      "worst": -5.33
      },
      "mean_r2": 0.6,
-     "first": "2020-12-04",
-     "last": "2026-11-26",
-     "z_now": -0.64,
+     "first": "2020-12-07",
+     "last": "2026-11-27",
+     "z_now": -0.4,
      "validated": true,
      "status": "pass",
-     "label": "n 20 \u00b7 hit 65% \u00b7 +0.51 @63d / +1.04 @126d \u00b7 \u03c1 -0.26"
+     "label": "n 21 \u00b7 hit 62% \u00b7 +0.36 @63d / +0.71 @126d \u00b7 \u03c1 -0.28"
     },
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": -0.257,
-      "n": 14,
-      "hit": 0.64,
-      "mean": 0.42,
-      "median": 1.14,
-      "worst": -4.01
+      "rho": -0.289,
+      "n": 12,
+      "hit": 0.58,
+      "mean": 0.08,
+      "median": 0.47,
+      "worst": -4.85
      },
      "126d": {
-      "rho": -0.403,
-      "n": 14,
-      "hit": 0.71,
-      "mean": 1.03,
-      "median": 2.16,
-      "worst": -5.53
+      "rho": -0.423,
+      "n": 12,
+      "hit": 0.67,
+      "mean": 0.9,
+      "median": 2.22,
+      "worst": -5.33
      },
      "mean_r2": 0.67,
-     "first": "2021-12-03",
-     "last": "2026-11-26",
-     "z_now": -1.94,
-     "validated": true,
-     "status": "pass",
-     "label": "n 14 \u00b7 hit 64% \u00b7 +0.42 @63d / +1.03 @126d \u00b7 \u03c1 -0.26"
+     "first": "2021-12-06",
+     "last": "2026-11-27",
+     "z_now": -1.59,
+     "validated": false,
+     "status": "fail",
+     "label": "n 12 \u00b7 hit 58% \u00b7 +0.08 @63d / +0.90 @126d \u00b7 \u03c1 -0.29"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": -0.254,
-      "n": 5,
-      "hit": 0.2,
-      "mean": -0.18,
-      "median": -0.64,
-      "worst": -3.91
+      "rho": -0.269,
+      "n": 6,
+      "hit": 0.33,
+      "mean": 0.12,
+      "median": -0.36,
+      "worst": -4.32
      },
      "126d": {
-      "rho": -0.375,
-      "n": 5,
-      "hit": 0.4,
-      "mean": -0.71,
-      "median": -3.74,
-      "worst": -4.63
+      "rho": -0.397,
+      "n": 6,
+      "hit": 0.5,
+      "mean": -0.05,
+      "median": -0.51,
+      "worst": -5.33
      },
      "mean_r2": 0.76,
-     "first": "2022-12-02",
-     "last": "2026-11-26",
-     "z_now": -1.33,
+     "first": "2022-12-05",
+     "last": "2026-11-27",
+     "z_now": -1.06,
      "validated": false,
      "status": "insufficient",
-     "label": "only 5 fades (<10) \u00b7 \u03c1 -0.25"
+     "label": "only 6 fades (<10) \u00b7 \u03c1 -0.27"
     },
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": -0.52,
+      "rho": -0.516,
       "n": 1,
       "hit": 1.0,
-      "mean": 1.9,
-      "median": 1.9,
-      "worst": 1.9
+      "mean": 1.92,
+      "median": 1.92,
+      "worst": 1.92
      },
      "126d": {
-      "rho": -0.731,
+      "rho": -0.721,
       "n": 1,
       "hit": 1.0,
-      "mean": 4.33,
-      "median": 4.33,
-      "worst": 4.33
+      "mean": 4.13,
+      "median": 4.13,
+      "worst": 4.13
      },
      "mean_r2": 0.86,
-     "first": "2024-11-29",
-     "last": "2026-11-26",
-     "z_now": -0.76,
+     "first": "2024-12-02",
+     "last": "2026-11-27",
+     "z_now": -0.55,
      "validated": false,
      "status": "insufficient",
      "label": "only 1 fades (<10) \u00b7 \u03c1 -0.52"
@@ -580,7 +580,7 @@
    },
    "validated": true,
    "status": "pass",
-   "label": "n 20 \u00b7 hit 65% \u00b7 +0.51 @63d / +1.04 @126d \u00b7 \u03c1 -0.26"
+   "label": "n 21 \u00b7 hit 62% \u00b7 +0.36 @63d / +0.71 @126d \u00b7 \u03c1 -0.28"
   },
   "EURGBP": {
    "kind": "fx",
@@ -598,7 +598,7 @@
       "worst": 0.07
      },
      "126d": {
-      "rho": -0.132,
+      "rho": -0.137,
       "n": 1,
       "hit": 0.0,
       "mean": -1.26,
@@ -624,7 +624,7 @@
       "worst": -0.47
      },
      "126d": {
-      "rho": 0.076,
+      "rho": 0.099,
       "n": 5,
       "hit": 0.6,
       "mean": -0.03,
@@ -666,111 +666,111 @@
     "2y": {
      "n_refits": 260,
      "63d": {
-      "rho": -0.232,
-      "n": 15,
-      "hit": 0.53,
-      "mean": 0.53,
-      "median": 0.93,
-      "worst": -4.38
+      "rho": -0.216,
+      "n": 14,
+      "hit": 0.57,
+      "mean": 0.22,
+      "median": 0.46,
+      "worst": -5.46
      },
      "126d": {
-      "rho": -0.192,
-      "n": 15,
-      "hit": 0.53,
-      "mean": -0.12,
-      "median": 0.62,
-      "worst": -11.21
+      "rho": -0.159,
+      "n": 14,
+      "hit": 0.5,
+      "mean": -0.36,
+      "median": -0.09,
+      "worst": -9.77
      },
      "mean_r2": 0.43,
-     "first": "2021-12-03",
-     "last": "2026-11-20",
-     "z_now": -0.65,
+     "first": "2021-12-06",
+     "last": "2026-11-23",
+     "z_now": -0.83,
      "validated": false,
      "status": "fail",
-     "label": "n 15 \u00b7 hit 53% \u00b7 +0.53 @63d / -0.12 @126d \u00b7 \u03c1 -0.23"
+     "label": "n 14 \u00b7 hit 57% \u00b7 +0.22 @63d / -0.36 @126d \u00b7 \u03c1 -0.22"
     },
     "1y": {
      "n_refits": 312,
      "63d": {
-      "rho": -0.186,
-      "n": 20,
-      "hit": 0.55,
-      "mean": -0.05,
-      "median": 1.2,
-      "worst": -5.19
+      "rho": -0.157,
+      "n": 21,
+      "hit": 0.57,
+      "mean": 0.09,
+      "median": 0.42,
+      "worst": -5.55
      },
      "126d": {
-      "rho": -0.047,
-      "n": 20,
-      "hit": 0.45,
-      "mean": -0.55,
-      "median": -0.5,
-      "worst": -6.99
+      "rho": -0.014,
+      "n": 21,
+      "hit": 0.43,
+      "mean": -0.84,
+      "median": -1.18,
+      "worst": -8.75
      },
      "mean_r2": 0.55,
-     "first": "2020-12-04",
-     "last": "2026-11-20",
-     "z_now": 1.99,
+     "first": "2020-12-07",
+     "last": "2026-11-23",
+     "z_now": 1.59,
      "validated": false,
      "status": "fail",
-     "label": "n 20 \u00b7 hit 55% \u00b7 -0.05 @63d / -0.55 @126d \u00b7 \u03c1 -0.19"
+     "label": "n 21 \u00b7 hit 57% \u00b7 +0.09 @63d / -0.84 @126d \u00b7 \u03c1 -0.16"
     },
     "3y": {
      "n_refits": 208,
      "63d": {
-      "rho": 0.01,
-      "n": 10,
-      "hit": 0.6,
-      "mean": 0.51,
-      "median": 1.54,
-      "worst": -8.24
+      "rho": -0.005,
+      "n": 11,
+      "hit": 0.73,
+      "mean": 0.7,
+      "median": 1.4,
+      "worst": -8.21
      },
      "126d": {
-      "rho": 0.093,
-      "n": 9,
-      "hit": 0.56,
-      "mean": -0.66,
-      "median": 1.8,
-      "worst": -12.05
+      "rho": 0.095,
+      "n": 10,
+      "hit": 0.5,
+      "mean": -1.11,
+      "median": 0.29,
+      "worst": -12.09
      },
      "mean_r2": 0.42,
-     "first": "2022-12-02",
-     "last": "2026-11-20",
-     "z_now": -0.79,
+     "first": "2022-12-05",
+     "last": "2026-11-23",
+     "z_now": -0.8,
      "validated": false,
      "status": "fail",
-     "label": "n 10 \u00b7 hit 60% \u00b7 +0.51 @63d / -0.66 @126d \u00b7 \u03c1 +0.01"
+     "label": "n 11 \u00b7 hit 73% \u00b7 +0.70 @63d / -1.11 @126d \u00b7 \u03c1 -0.01"
     },
     "5y": {
      "n_refits": 104,
      "63d": {
-      "rho": -0.607,
+      "rho": -0.605,
       "n": 5,
       "hit": 0.8,
-      "mean": 3.86,
-      "median": 3.74,
-      "worst": -3.23
+      "mean": 3.44,
+      "median": 2.79,
+      "worst": -3.76
      },
      "126d": {
-      "rho": -0.66,
+      "rho": -0.65,
       "n": 5,
       "hit": 0.8,
-      "mean": 5.05,
-      "median": 5.74,
-      "worst": -0.4
+      "mean": 5.29,
+      "median": 5.69,
+      "worst": -0.5
      },
      "mean_r2": 0.23,
-     "first": "2024-11-29",
-     "last": "2026-11-20",
-     "z_now": -0.8,
+     "first": "2024-12-02",
+     "last": "2026-11-23",
+     "z_now": -0.76,
      "validated": false,
      "status": "insufficient",
-     "label": "only 5 fades (<10) \u00b7 \u03c1 -0.61"
+     "label": "only 5 fades (<10) \u00b7 \u03c1 -0.60"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 15 \u00b7 hit 53% \u00b7 +0.53 @63d / -0.12 @126d \u00b7 \u03c1 -0.23"
+   "label": "n 14 \u00b7 hit 57% \u00b7 +0.22 @63d / -0.36 @126d \u00b7 \u03c1 -0.22"
   },
   "AUDNZD": {
    "kind": "fx",
@@ -856,111 +856,111 @@
     "2y": {
      "n_refits": 260,
      "63d": {
-      "rho": -0.078,
-      "n": 14,
-      "hit": 0.43,
-      "mean": 0.5,
-      "median": -0.76,
-      "worst": -4.63
+      "rho": -0.102,
+      "n": 12,
+      "hit": 0.42,
+      "mean": 0.73,
+      "median": -1.78,
+      "worst": -4.06
      },
      "126d": {
-      "rho": -0.041,
-      "n": 14,
-      "hit": 0.43,
-      "mean": 0.4,
-      "median": -0.64,
-      "worst": -5.7
+      "rho": -0.062,
+      "n": 12,
+      "hit": 0.42,
+      "mean": 0.18,
+      "median": -1.5,
+      "worst": -5.77
      },
      "mean_r2": 0.57,
-     "first": "2021-12-03",
-     "last": "2026-11-20",
-     "z_now": -0.66,
+     "first": "2021-12-06",
+     "last": "2026-11-23",
+     "z_now": -0.42,
      "validated": false,
      "status": "fail",
-     "label": "n 14 \u00b7 hit 43% \u00b7 +0.50 @63d / +0.40 @126d \u00b7 \u03c1 -0.08"
+     "label": "n 12 \u00b7 hit 42% \u00b7 +0.73 @63d / +0.18 @126d \u00b7 \u03c1 -0.10"
     },
     "1y": {
      "n_refits": 312,
      "63d": {
-      "rho": -0.169,
-      "n": 18,
-      "hit": 0.67,
-      "mean": 1.1,
-      "median": 0.82,
-      "worst": -5.84
+      "rho": -0.192,
+      "n": 16,
+      "hit": 0.62,
+      "mean": 1.69,
+      "median": 1.38,
+      "worst": -3.46
      },
      "126d": {
-      "rho": -0.038,
-      "n": 17,
-      "hit": 0.47,
-      "mean": 0.32,
-      "median": -0.63,
-      "worst": -7.56
+      "rho": -0.061,
+      "n": 15,
+      "hit": 0.53,
+      "mean": 0.91,
+      "median": 0.75,
+      "worst": -7.36
      },
      "mean_r2": 0.58,
-     "first": "2020-12-04",
-     "last": "2026-11-20",
-     "z_now": 0.18,
+     "first": "2020-12-07",
+     "last": "2026-11-23",
+     "z_now": 0.7,
      "validated": true,
      "status": "pass",
-     "label": "n 18 \u00b7 hit 67% \u00b7 +1.10 @63d / +0.32 @126d \u00b7 \u03c1 -0.17"
+     "label": "n 16 \u00b7 hit 62% \u00b7 +1.69 @63d / +0.91 @126d \u00b7 \u03c1 -0.19"
     },
     "3y": {
      "n_refits": 208,
      "63d": {
-      "rho": -0.279,
+      "rho": -0.289,
       "n": 10,
-      "hit": 0.6,
-      "mean": 1.68,
-      "median": 0.22,
-      "worst": -3.84
+      "hit": 0.7,
+      "mean": 1.4,
+      "median": 0.86,
+      "worst": -2.79
      },
      "126d": {
-      "rho": -0.3,
+      "rho": -0.323,
       "n": 10,
-      "hit": 0.6,
-      "mean": 2.35,
-      "median": 2.19,
-      "worst": -5.19
+      "hit": 0.5,
+      "mean": 1.49,
+      "median": 0.59,
+      "worst": -4.89
      },
      "mean_r2": 0.56,
-     "first": "2022-12-02",
-     "last": "2026-11-20",
-     "z_now": -0.49,
+     "first": "2022-12-05",
+     "last": "2026-11-23",
+     "z_now": -0.37,
      "validated": true,
      "status": "pass",
-     "label": "n 10 \u00b7 hit 60% \u00b7 +1.68 @63d / +2.35 @126d \u00b7 \u03c1 -0.28"
+     "label": "n 10 \u00b7 hit 70% \u00b7 +1.40 @63d / +1.49 @126d \u00b7 \u03c1 -0.29"
     },
     "5y": {
      "n_refits": 104,
      "63d": {
-      "rho": -0.234,
+      "rho": -0.258,
       "n": 3,
       "hit": 1.0,
-      "mean": 2.74,
-      "median": 1.22,
-      "worst": 0.39
+      "mean": 3.21,
+      "median": 1.34,
+      "worst": 0.83
      },
      "126d": {
-      "rho": -0.35,
+      "rho": -0.376,
       "n": 3,
       "hit": 0.67,
-      "mean": 5.95,
-      "median": 8.28,
-      "worst": -0.63
+      "mean": 6.24,
+      "median": 8.34,
+      "worst": -0.67
      },
      "mean_r2": 0.64,
-     "first": "2024-11-29",
-     "last": "2026-11-20",
-     "z_now": 0.48,
+     "first": "2024-12-02",
+     "last": "2026-11-23",
+     "z_now": 0.7,
      "validated": false,
      "status": "insufficient",
-     "label": "only 3 fades (<10) \u00b7 \u03c1 -0.23"
+     "label": "only 3 fades (<10) \u00b7 \u03c1 -0.26"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 14 \u00b7 hit 43% \u00b7 +0.50 @63d / +0.40 @126d \u00b7 \u03c1 -0.08"
+   "label": "n 12 \u00b7 hit 42% \u00b7 +0.73 @63d / +0.18 @126d \u00b7 \u03c1 -0.10"
   },
   "USDSEK": {
    "kind": "fx",
@@ -970,111 +970,111 @@
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": 0.01,
+      "rho": 0.036,
       "n": 16,
-      "hit": 0.38,
-      "mean": -0.76,
-      "median": -2.11,
-      "worst": -5.67
+      "hit": 0.31,
+      "mean": -0.79,
+      "median": -1.65,
+      "worst": -6.8
      },
      "126d": {
-      "rho": 0.023,
+      "rho": 0.046,
       "n": 16,
-      "hit": 0.44,
-      "mean": -1.01,
-      "median": -2.32,
-      "worst": -10.3
+      "hit": 0.31,
+      "mean": -1.85,
+      "median": -2.84,
+      "worst": -8.74
      },
      "mean_r2": 0.61,
-     "first": "2021-12-03",
-     "last": "2026-11-26",
-     "z_now": 0.5,
+     "first": "2021-12-06",
+     "last": "2026-11-27",
+     "z_now": 0.41,
      "validated": false,
      "status": "fail",
-     "label": "n 16 \u00b7 hit 38% \u00b7 -0.76 @63d / -1.01 @126d \u00b7 \u03c1 +0.01"
+     "label": "n 16 \u00b7 hit 31% \u00b7 -0.79 @63d / -1.85 @126d \u00b7 \u03c1 +0.04"
     },
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.17,
-      "n": 21,
-      "hit": 0.57,
-      "mean": 1.76,
-      "median": 0.36,
-      "worst": -2.57
+      "rho": -0.163,
+      "n": 20,
+      "hit": 0.35,
+      "mean": 0.27,
+      "median": -0.91,
+      "worst": -6.9
      },
      "126d": {
-      "rho": -0.057,
-      "n": 20,
-      "hit": 0.5,
-      "mean": 1.18,
-      "median": 0.85,
-      "worst": -10.22
+      "rho": -0.033,
+      "n": 19,
+      "hit": 0.47,
+      "mean": 1.1,
+      "median": -1.14,
+      "worst": -6.92
      },
      "mean_r2": 0.63,
-     "first": "2020-12-04",
-     "last": "2026-11-26",
-     "z_now": 1.29,
+     "first": "2020-12-07",
+     "last": "2026-11-27",
+     "z_now": 1.15,
      "validated": false,
      "status": "fail",
-     "label": "n 21 \u00b7 hit 57% \u00b7 +1.76 @63d / +1.18 @126d \u00b7 \u03c1 -0.17"
+     "label": "n 20 \u00b7 hit 35% \u00b7 +0.27 @63d / +1.10 @126d \u00b7 \u03c1 -0.16"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": 0.025,
-      "n": 10,
-      "hit": 0.3,
-      "mean": -0.28,
-      "median": -1.54,
-      "worst": -2.79
+      "rho": 0.037,
+      "n": 11,
+      "hit": 0.36,
+      "mean": 0.24,
+      "median": -1.41,
+      "worst": -4.92
      },
      "126d": {
-      "rho": 0.11,
-      "n": 9,
-      "hit": 0.33,
-      "mean": -1.09,
-      "median": -2.69,
-      "worst": -6.93
+      "rho": 0.112,
+      "n": 10,
+      "hit": 0.4,
+      "mean": -0.12,
+      "median": -2.32,
+      "worst": -7.91
      },
      "mean_r2": 0.67,
-     "first": "2022-12-02",
-     "last": "2026-11-26",
-     "z_now": 0.95,
+     "first": "2022-12-05",
+     "last": "2026-11-27",
+     "z_now": 0.92,
      "validated": false,
      "status": "fail",
-     "label": "n 10 \u00b7 hit 30% \u00b7 -0.28 @63d / -1.09 @126d \u00b7 \u03c1 +0.03"
+     "label": "n 11 \u00b7 hit 36% \u00b7 +0.24 @63d / -0.12 @126d \u00b7 \u03c1 +0.04"
     },
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": 0.546,
+      "rho": 0.535,
       "n": 6,
       "hit": 0.17,
-      "mean": -0.85,
-      "median": -1.4,
-      "worst": -2.73
+      "mean": -1.92,
+      "median": -2.76,
+      "worst": -3.11
      },
      "126d": {
-      "rho": 0.571,
+      "rho": 0.582,
       "n": 5,
       "hit": 0.2,
-      "mean": -1.97,
-      "median": -1.19,
-      "worst": -4.65
+      "mean": -3.08,
+      "median": -3.95,
+      "worst": -6.02
      },
      "mean_r2": 0.71,
-     "first": "2024-11-29",
-     "last": "2026-11-26",
-     "z_now": 0.77,
+     "first": "2024-12-02",
+     "last": "2026-11-27",
+     "z_now": 0.93,
      "validated": false,
      "status": "insufficient",
-     "label": "only 6 fades (<10) \u00b7 \u03c1 +0.55"
+     "label": "only 6 fades (<10) \u00b7 \u03c1 +0.54"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 16 \u00b7 hit 38% \u00b7 -0.76 @63d / -1.01 @126d \u00b7 \u03c1 +0.01"
+   "label": "n 16 \u00b7 hit 31% \u00b7 -0.79 @63d / -1.85 @126d \u00b7 \u03c1 +0.04"
   },
   "USDCAD": {
    "kind": "fx",
@@ -1084,77 +1084,77 @@
     "2y": {
      "n_refits": 260,
      "63d": {
-      "rho": -0.205,
-      "n": 11,
-      "hit": 0.45,
-      "mean": -0.07,
-      "median": -0.95,
-      "worst": -3.69
-     },
-     "126d": {
-      "rho": -0.194,
+      "rho": -0.188,
       "n": 11,
       "hit": 0.55,
-      "mean": -0.77,
-      "median": 0.48,
-      "worst": -6.16
+      "mean": 0.26,
+      "median": 0.57,
+      "worst": -6.17
+     },
+     "126d": {
+      "rho": -0.15,
+      "n": 11,
+      "hit": 0.55,
+      "mean": -0.32,
+      "median": 0.67,
+      "worst": -5.5
      },
      "mean_r2": 0.6,
-     "first": "2021-12-03",
-     "last": "2026-11-20",
-     "z_now": 1.11,
+     "first": "2021-12-06",
+     "last": "2026-11-23",
+     "z_now": 0.99,
      "validated": false,
      "status": "fail",
-     "label": "n 11 \u00b7 hit 45% \u00b7 -0.07 @63d / -0.77 @126d \u00b7 \u03c1 -0.20"
+     "label": "n 11 \u00b7 hit 55% \u00b7 +0.26 @63d / -0.32 @126d \u00b7 \u03c1 -0.19"
     },
     "1y": {
      "n_refits": 312,
      "63d": {
-      "rho": -0.158,
-      "n": 18,
-      "hit": 0.56,
-      "mean": 0.58,
-      "median": 1.42,
-      "worst": -5.84
+      "rho": -0.136,
+      "n": 17,
+      "hit": 0.41,
+      "mean": -0.21,
+      "median": -0.51,
+      "worst": -5.54
      },
      "126d": {
-      "rho": -0.1,
-      "n": 17,
-      "hit": 0.65,
-      "mean": -0.1,
-      "median": 0.47,
-      "worst": -5.8
+      "rho": -0.06,
+      "n": 16,
+      "hit": 0.44,
+      "mean": -1.12,
+      "median": -1.36,
+      "worst": -5.85
      },
      "mean_r2": 0.47,
-     "first": "2020-12-04",
-     "last": "2026-11-20",
-     "z_now": 2.13,
+     "first": "2020-12-07",
+     "last": "2026-11-23",
+     "z_now": 1.97,
      "validated": false,
      "status": "fail",
-     "label": "n 18 \u00b7 hit 56% \u00b7 +0.58 @63d / -0.10 @126d \u00b7 \u03c1 -0.16"
+     "label": "n 17 \u00b7 hit 41% \u00b7 -0.21 @63d / -1.12 @126d \u00b7 \u03c1 -0.14"
     },
     "3y": {
      "n_refits": 208,
      "63d": {
-      "rho": -0.375,
-      "n": 5,
-      "hit": 0.6,
-      "mean": 0.4,
-      "median": 0.53,
-      "worst": -1.89
-     },
-     "126d": {
-      "rho": -0.459,
+      "rho": -0.378,
       "n": 5,
       "hit": 0.8,
-      "mean": 1.62,
-      "median": 1.96,
-      "worst": -0.07
+      "mean": 2.15,
+      "median": 1.91,
+      "worst": -1.59
+     },
+     "126d": {
+      "rho": -0.428,
+      "n": 5,
+      "hit": 1.0,
+      "mean": 2.46,
+      "median": 2.01,
+      "worst": 0.55
      },
      "mean_r2": 0.68,
-     "first": "2022-12-02",
-     "last": "2026-11-20",
-     "z_now": 1.47,
+     "first": "2022-12-05",
+     "last": "2026-11-23",
+     "z_now": 1.42,
      "validated": false,
      "status": "insufficient",
      "label": "only 5 fades (<10) \u00b7 \u03c1 -0.38"
@@ -1162,33 +1162,33 @@
     "5y": {
      "n_refits": 104,
      "63d": {
-      "rho": -0.287,
+      "rho": -0.283,
       "n": 2,
       "hit": 0.5,
-      "mean": 0.31,
-      "median": 0.31,
-      "worst": -1.39
+      "mean": 0.16,
+      "median": 0.16,
+      "worst": -1.59
      },
      "126d": {
-      "rho": -0.392,
+      "rho": -0.367,
       "n": 2,
       "hit": 1.0,
-      "mean": 1.22,
-      "median": 1.22,
-      "worst": 0.48
+      "mean": 1.28,
+      "median": 1.28,
+      "worst": 0.55
      },
      "mean_r2": 0.77,
-     "first": "2024-11-29",
-     "last": "2026-11-20",
-     "z_now": 1.11,
+     "first": "2024-12-02",
+     "last": "2026-11-23",
+     "z_now": 0.99,
      "validated": false,
      "status": "insufficient",
-     "label": "only 2 fades (<10) \u00b7 \u03c1 -0.29"
+     "label": "only 2 fades (<10) \u00b7 \u03c1 -0.28"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 11 \u00b7 hit 45% \u00b7 -0.07 @63d / -0.77 @126d \u00b7 \u03c1 -0.20"
+   "label": "n 11 \u00b7 hit 55% \u00b7 +0.26 @63d / -0.32 @126d \u00b7 \u03c1 -0.19"
   },
   "USDTHB": {
    "kind": "fx",
@@ -1274,111 +1274,111 @@
     "2y": {
      "n_refits": 260,
      "63d": {
-      "rho": -0.272,
-      "n": 12,
-      "hit": 0.67,
-      "mean": 2.02,
-      "median": 2.44,
-      "worst": -4.55
+      "rho": -0.249,
+      "n": 11,
+      "hit": 0.64,
+      "mean": 1.06,
+      "median": 2.51,
+      "worst": -7.29
      },
      "126d": {
-      "rho": -0.234,
-      "n": 11,
-      "hit": 0.45,
-      "mean": 1.82,
-      "median": -0.24,
-      "worst": -11.65
+      "rho": -0.244,
+      "n": 10,
+      "hit": 0.6,
+      "mean": 2.13,
+      "median": 1.29,
+      "worst": -8.59
      },
      "mean_r2": 0.58,
-     "first": "2021-12-03",
-     "last": "2026-11-20",
-     "z_now": 1.07,
+     "first": "2021-12-06",
+     "last": "2026-11-23",
+     "z_now": 0.83,
      "validated": true,
      "status": "pass",
-     "label": "n 12 \u00b7 hit 67% \u00b7 +2.02 @63d / +1.82 @126d \u00b7 \u03c1 -0.27"
+     "label": "n 11 \u00b7 hit 64% \u00b7 +1.06 @63d / +2.13 @126d \u00b7 \u03c1 -0.25"
     },
     "1y": {
      "n_refits": 312,
      "63d": {
-      "rho": -0.26,
+      "rho": -0.218,
       "n": 15,
-      "hit": 0.6,
-      "mean": 1.59,
-      "median": 1.64,
-      "worst": -6.97
+      "hit": 0.73,
+      "mean": 1.46,
+      "median": 2.24,
+      "worst": -7.29
      },
      "126d": {
-      "rho": -0.301,
-      "n": 15,
-      "hit": 0.67,
-      "mean": 2.5,
-      "median": 4.53,
-      "worst": -10.51
+      "rho": -0.311,
+      "n": 14,
+      "hit": 0.79,
+      "mean": 2.8,
+      "median": 2.53,
+      "worst": -8.59
      },
      "mean_r2": 0.61,
-     "first": "2020-12-04",
-     "last": "2026-11-20",
-     "z_now": 0.76,
+     "first": "2020-12-07",
+     "last": "2026-11-23",
+     "z_now": 0.01,
      "validated": true,
      "status": "pass",
-     "label": "n 15 \u00b7 hit 60% \u00b7 +1.59 @63d / +2.50 @126d \u00b7 \u03c1 -0.26"
+     "label": "n 15 \u00b7 hit 73% \u00b7 +1.46 @63d / +2.80 @126d \u00b7 \u03c1 -0.22"
     },
     "3y": {
      "n_refits": 208,
      "63d": {
-      "rho": 0.119,
-      "n": 8,
-      "hit": 0.62,
-      "mean": 1.35,
-      "median": 1.59,
-      "worst": -6.05
+      "rho": 0.12,
+      "n": 9,
+      "hit": 0.78,
+      "mean": 2.53,
+      "median": 2.14,
+      "worst": -4.81
      },
      "126d": {
-      "rho": 0.205,
-      "n": 8,
-      "hit": 0.62,
-      "mean": 1.85,
-      "median": 2.11,
-      "worst": -5.15
+      "rho": 0.204,
+      "n": 9,
+      "hit": 0.67,
+      "mean": 3.27,
+      "median": 2.94,
+      "worst": -3.82
      },
      "mean_r2": 0.55,
-     "first": "2022-12-02",
-     "last": "2026-11-20",
-     "z_now": 0.97,
+     "first": "2022-12-05",
+     "last": "2026-11-23",
+     "z_now": 0.72,
      "validated": false,
      "status": "insufficient",
-     "label": "only 8 fades (<10) \u00b7 \u03c1 +0.12"
+     "label": "only 9 fades (<10) \u00b7 \u03c1 +0.12"
     },
     "5y": {
      "n_refits": 104,
      "63d": {
-      "rho": -0.666,
+      "rho": -0.638,
       "n": 2,
       "hit": 1.0,
-      "mean": 5.58,
-      "median": 5.58,
-      "worst": 2.59
+      "mean": 7.04,
+      "median": 7.04,
+      "worst": 2.54
      },
      "126d": {
-      "rho": -0.794,
+      "rho": -0.787,
       "n": 2,
       "hit": 1.0,
-      "mean": 7.71,
-      "median": 7.71,
-      "worst": 5.17
+      "mean": 8.64,
+      "median": 8.64,
+      "worst": 4.33
      },
      "mean_r2": 0.56,
-     "first": "2024-11-29",
-     "last": "2026-11-20",
-     "z_now": 0.49,
+     "first": "2024-12-02",
+     "last": "2026-11-23",
+     "z_now": 0.33,
      "validated": false,
      "status": "insufficient",
-     "label": "only 2 fades (<10) \u00b7 \u03c1 -0.67"
+     "label": "only 2 fades (<10) \u00b7 \u03c1 -0.64"
     }
    },
    "validated": true,
    "status": "pass",
-   "label": "n 12 \u00b7 hit 67% \u00b7 +2.02 @63d / +1.82 @126d \u00b7 \u03c1 -0.27"
+   "label": "n 11 \u00b7 hit 64% \u00b7 +1.06 @63d / +2.13 @126d \u00b7 \u03c1 -0.25"
   },
   "DXY": {
    "kind": "fx",
@@ -1388,103 +1388,103 @@
     "2y": {
      "n_refits": 261,
      "63d": {
-      "rho": -0.072,
+      "rho": -0.057,
       "n": 8,
-      "hit": 0.62,
-      "mean": 1.5,
-      "median": 0.64,
-      "worst": -4.75
+      "hit": 0.5,
+      "mean": 0.03,
+      "median": -0.12,
+      "worst": -3.85
      },
      "126d": {
-      "rho": -0.11,
+      "rho": -0.123,
       "n": 8,
-      "hit": 0.62,
-      "mean": 2.8,
-      "median": 2.84,
-      "worst": -5.18
+      "hit": 0.5,
+      "mean": 0.63,
+      "median": 0.08,
+      "worst": -7.28
      },
      "mean_r2": 0.53,
-     "first": "2021-12-03",
-     "last": "2026-11-25",
-     "z_now": 1.09,
+     "first": "2021-12-06",
+     "last": "2026-11-26",
+     "z_now": 1.22,
      "validated": false,
      "status": "insufficient",
-     "label": "only 8 fades (<10) \u00b7 \u03c1 -0.07"
+     "label": "only 8 fades (<10) \u00b7 \u03c1 -0.06"
     },
     "1y": {
      "n_refits": 313,
      "63d": {
-      "rho": -0.228,
-      "n": 14,
-      "hit": 0.71,
+      "rho": -0.225,
+      "n": 13,
+      "hit": 0.77,
       "mean": 1.33,
-      "median": 0.51,
-      "worst": -3.85
+      "median": 1.14,
+      "worst": -6.84
      },
      "126d": {
-      "rho": -0.268,
-      "n": 14,
-      "hit": 0.64,
-      "mean": 2.12,
-      "median": 2.25,
-      "worst": -7.32
+      "rho": -0.277,
+      "n": 13,
+      "hit": 0.54,
+      "mean": 2.5,
+      "median": 0.77,
+      "worst": -5.32
      },
      "mean_r2": 0.43,
-     "first": "2020-12-04",
-     "last": "2026-11-25",
-     "z_now": 2.15,
+     "first": "2020-12-07",
+     "last": "2026-11-26",
+     "z_now": 2.34,
      "validated": true,
      "status": "pass",
-     "label": "n 14 \u00b7 hit 71% \u00b7 +1.33 @63d / +2.12 @126d \u00b7 \u03c1 -0.23"
+     "label": "n 13 \u00b7 hit 77% \u00b7 +1.33 @63d / +2.50 @126d \u00b7 \u03c1 -0.23"
     },
     "3y": {
      "n_refits": 209,
      "63d": {
-      "rho": -0.126,
+      "rho": -0.135,
       "n": 4,
       "hit": 0.5,
-      "mean": 0.17,
-      "median": 0.63,
-      "worst": -2.58
+      "mean": 0.07,
+      "median": 0.26,
+      "worst": -2.02
      },
      "126d": {
-      "rho": -0.011,
+      "rho": -0.027,
       "n": 4,
       "hit": 0.5,
-      "mean": 0.6,
-      "median": -0.07,
-      "worst": -2.01
+      "mean": 0.73,
+      "median": 0.08,
+      "worst": -1.4
      },
      "mean_r2": 0.59,
-     "first": "2022-12-02",
-     "last": "2026-11-25",
-     "z_now": 0.85,
+     "first": "2022-12-05",
+     "last": "2026-11-26",
+     "z_now": 0.99,
      "validated": false,
      "status": "insufficient",
-     "label": "only 4 fades (<10) \u00b7 \u03c1 -0.13"
+     "label": "only 4 fades (<10) \u00b7 \u03c1 -0.14"
     },
     "5y": {
      "n_refits": 105,
      "63d": {
-      "rho": -0.264,
+      "rho": -0.261,
       "n": 3,
       "hit": 0.33,
-      "mean": -0.44,
-      "median": -0.41,
-      "worst": -2.58
+      "mean": -0.5,
+      "median": -0.48,
+      "worst": -2.02
      },
      "126d": {
-      "rho": -0.349,
+      "rho": -0.337,
       "n": 3,
       "hit": 0.33,
-      "mean": -0.72,
-      "median": -1.06,
-      "worst": -2.01
+      "mean": -0.41,
+      "median": -1.07,
+      "worst": -1.4
      },
      "mean_r2": 0.73,
-     "first": "2024-11-29",
-     "last": "2026-11-25",
-     "z_now": 0.34,
+     "first": "2024-12-02",
+     "last": "2026-11-26",
+     "z_now": 0.45,
      "validated": false,
      "status": "insufficient",
      "label": "only 3 fades (<10) \u00b7 \u03c1 -0.26"
@@ -1492,7 +1492,7 @@
    },
    "validated": false,
    "status": "insufficient",
-   "label": "only 8 fades (<10) \u00b7 \u03c1 -0.07"
+   "label": "only 8 fades (<10) \u00b7 \u03c1 -0.06"
   },
   "USDEGP": {
    "kind": "fx",
@@ -1702,9 +1702,9 @@
    "setups_window": "3y",
    "windows": {
     "3y": {
-     "n_refits": 209,
+     "n_refits": 208,
      "63d": {
-      "rho": -0.191,
+      "rho": -0.181,
       "n": 12,
       "hit": 0.83,
       "mean": 13.0,
@@ -1712,7 +1712,7 @@
       "worst": -13.6
      },
      "126d": {
-      "rho": 0.252,
+      "rho": 0.265,
       "n": 12,
       "hit": 0.25,
       "mean": -6.04,
@@ -1720,15 +1720,15 @@
       "worst": -40.3
      },
      "mean_r2": 0.88,
-     "first": "2022-12-02",
+     "first": "2022-12-09",
      "last": "2026-11-26",
      "z_now": 0.36,
      "validated": false,
      "status": "fail",
-     "label": "n 12 \u00b7 hit 83% \u00b7 +13.00 @63d / -6.04 @126d \u00b7 \u03c1 -0.19"
+     "label": "n 12 \u00b7 hit 83% \u00b7 +13.00 @63d / -6.04 @126d \u00b7 \u03c1 -0.18"
     },
     "1y": {
-     "n_refits": 313,
+     "n_refits": 312,
      "63d": {
       "rho": -0.342,
       "n": 21,
@@ -1738,7 +1738,7 @@
       "worst": -85.5
      },
      "126d": {
-      "rho": -0.32,
+      "rho": -0.319,
       "n": 20,
       "hit": 0.55,
       "mean": 15.62,
@@ -1746,7 +1746,7 @@
       "worst": -57.8
      },
      "mean_r2": 0.89,
-     "first": "2020-12-04",
+     "first": "2020-12-11",
      "last": "2026-11-26",
      "z_now": -0.12,
      "validated": true,
@@ -1754,35 +1754,35 @@
      "label": "n 21 \u00b7 hit 62% \u00b7 +7.08 @63d / +15.62 @126d \u00b7 \u03c1 -0.34"
     },
     "2y": {
-     "n_refits": 261,
+     "n_refits": 260,
      "63d": {
-      "rho": -0.44,
-      "n": 16,
-      "hit": 0.81,
-      "mean": 24.33,
-      "median": 17.9,
+      "rho": -0.435,
+      "n": 15,
+      "hit": 0.8,
+      "mean": 26.87,
+      "median": 11.6,
       "worst": -13.6
      },
      "126d": {
-      "rho": -0.154,
-      "n": 16,
-      "hit": 0.5,
-      "mean": 23.18,
-      "median": 7.05,
+      "rho": -0.144,
+      "n": 15,
+      "hit": 0.47,
+      "mean": 24.81,
+      "median": -4.8,
       "worst": -47.5
      },
-     "mean_r2": 0.88,
-     "first": "2021-12-03",
+     "mean_r2": 0.89,
+     "first": "2021-12-10",
      "last": "2026-11-26",
      "z_now": 0.87,
      "validated": true,
      "status": "pass",
-     "label": "n 16 \u00b7 hit 81% \u00b7 +24.33 @63d / +23.18 @126d \u00b7 \u03c1 -0.44"
+     "label": "n 15 \u00b7 hit 80% \u00b7 +26.87 @63d / +24.81 @126d \u00b7 \u03c1 -0.43"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 12 \u00b7 hit 83% \u00b7 +13.00 @63d / -6.04 @126d \u00b7 \u03c1 -0.19"
+   "label": "n 12 \u00b7 hit 83% \u00b7 +13.00 @63d / -6.04 @126d \u00b7 \u03c1 -0.18"
   },
   "JGB 10Y": {
    "kind": "rates",
@@ -1790,87 +1790,87 @@
    "setups_window": "3y",
    "windows": {
     "3y": {
-     "n_refits": 216,
+     "n_refits": 215,
      "63d": {
-      "rho": -0.333,
-      "n": 14,
-      "hit": 0.5,
-      "mean": -0.52,
-      "median": -0.4,
-      "worst": -31.5
+      "rho": -0.382,
+      "n": 15,
+      "hit": 0.4,
+      "mean": -5.13,
+      "median": -7.5,
+      "worst": -41.8
      },
      "126d": {
-      "rho": -0.344,
+      "rho": -0.391,
       "n": 14,
-      "hit": 0.29,
-      "mean": -5.11,
-      "median": -6.45,
-      "worst": -55.0
+      "hit": 0.21,
+      "mean": -18.21,
+      "median": -7.4,
+      "worst": -65.9
      },
      "mean_r2": 0.94,
-     "first": "2022-12-05",
-     "last": "2026-11-23",
-     "z_now": 0.22,
+     "first": "2022-12-13",
+     "last": "2026-11-25",
+     "z_now": 0.71,
      "validated": false,
      "status": "fail",
-     "label": "n 14 \u00b7 hit 50% \u00b7 -0.52 @63d / -5.11 @126d \u00b7 \u03c1 -0.33"
+     "label": "n 15 \u00b7 hit 40% \u00b7 -5.13 @63d / -18.21 @126d \u00b7 \u03c1 -0.38"
     },
     "1y": {
-     "n_refits": 325,
+     "n_refits": 324,
      "63d": {
-      "rho": -0.095,
-      "n": 22,
+      "rho": -0.11,
+      "n": 20,
       "hit": 0.55,
-      "mean": 0.38,
-      "median": 0.9,
-      "worst": -32.9
+      "mean": 6.51,
+      "median": 5.1,
+      "worst": -20.8
      },
      "126d": {
-      "rho": -0.13,
-      "n": 20,
-      "hit": 0.6,
-      "mean": 8.72,
-      "median": 2.1,
-      "worst": -36.4
+      "rho": -0.128,
+      "n": 19,
+      "hit": 0.47,
+      "mean": 8.62,
+      "median": -0.1,
+      "worst": -44.4
      },
      "mean_r2": 0.88,
-     "first": "2020-12-02",
-     "last": "2026-11-23",
-     "z_now": 0.61,
+     "first": "2020-12-11",
+     "last": "2026-11-25",
+     "z_now": 0.9,
      "validated": false,
      "status": "fail",
-     "label": "n 22 \u00b7 hit 55% \u00b7 +0.38 @63d / +8.72 @126d \u00b7 \u03c1 -0.10"
+     "label": "n 20 \u00b7 hit 55% \u00b7 +6.51 @63d / +8.62 @126d \u00b7 \u03c1 -0.11"
     },
     "2y": {
-     "n_refits": 270,
+     "n_refits": 269,
      "63d": {
-      "rho": -0.255,
-      "n": 17,
-      "hit": 0.65,
-      "mean": 6.1,
-      "median": 6.7,
-      "worst": -26.5
+      "rho": -0.267,
+      "n": 15,
+      "hit": 0.53,
+      "mean": 3.37,
+      "median": 6.2,
+      "worst": -23.8
      },
      "126d": {
       "rho": -0.291,
-      "n": 16,
-      "hit": 0.56,
-      "mean": 2.73,
-      "median": 1.9,
-      "worst": -63.2
+      "n": 14,
+      "hit": 0.36,
+      "mean": 6.9,
+      "median": -1.1,
+      "worst": -32.6
      },
      "mean_r2": 0.92,
-     "first": "2021-12-03",
-     "last": "2026-11-23",
-     "z_now": 0.42,
-     "validated": true,
-     "status": "pass",
-     "label": "n 17 \u00b7 hit 65% \u00b7 +6.10 @63d / +2.73 @126d \u00b7 \u03c1 -0.26"
+     "first": "2021-12-14",
+     "last": "2026-11-25",
+     "z_now": 0.73,
+     "validated": false,
+     "status": "fail",
+     "label": "n 15 \u00b7 hit 53% \u00b7 +3.37 @63d / +6.90 @126d \u00b7 \u03c1 -0.27"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 14 \u00b7 hit 50% \u00b7 -0.52 @63d / -5.11 @126d \u00b7 \u03c1 -0.33"
+   "label": "n 15 \u00b7 hit 40% \u00b7 -5.13 @63d / -18.21 @126d \u00b7 \u03c1 -0.38"
   },
   "TPNBNK": {
    "kind": "eq",
@@ -1880,85 +1880,85 @@
     "2y": {
      "n_refits": 270,
      "63d": {
-      "rho": 0.145,
+      "rho": 0.2,
       "n": 15,
-      "hit": 0.47,
-      "mean": -2.89,
-      "median": -6.02,
-      "worst": -19.12
+      "hit": 0.2,
+      "mean": -4.6,
+      "median": -4.92,
+      "worst": -22.37
      },
      "126d": {
-      "rho": 0.141,
+      "rho": 0.198,
       "n": 14,
-      "hit": 0.43,
-      "mean": -5.45,
-      "median": -5.48,
-      "worst": -29.46
+      "hit": 0.36,
+      "mean": -6.82,
+      "median": -4.62,
+      "worst": -31.19
      },
-     "mean_r2": 0.83,
-     "first": "2021-12-02",
-     "last": "2026-11-24",
-     "z_now": -0.74,
+     "mean_r2": 0.84,
+     "first": "2021-12-06",
+     "last": "2026-11-26",
+     "z_now": -0.53,
      "validated": false,
      "status": "fail",
-     "label": "n 15 \u00b7 hit 47% \u00b7 -2.89 @63d / -5.45 @126d \u00b7 \u03c1 +0.14"
+     "label": "n 15 \u00b7 hit 20% \u00b7 -4.60 @63d / -6.82 @126d \u00b7 \u03c1 +0.20"
     },
     "1y": {
      "n_refits": 325,
      "63d": {
-      "rho": -0.097,
-      "n": 22,
-      "hit": 0.45,
-      "mean": -1.41,
-      "median": -2.43,
-      "worst": -26.97
+      "rho": -0.067,
+      "n": 18,
+      "hit": 0.44,
+      "mean": -4.37,
+      "median": -2.69,
+      "worst": -24.17
      },
      "126d": {
-      "rho": -0.109,
-      "n": 21,
-      "hit": 0.48,
-      "mean": -2.02,
-      "median": -2.4,
-      "worst": -32.0
+      "rho": -0.077,
+      "n": 17,
+      "hit": 0.47,
+      "mean": -3.45,
+      "median": -3.07,
+      "worst": -39.35
      },
      "mean_r2": 0.73,
-     "first": "2020-12-01",
-     "last": "2026-11-24",
-     "z_now": -0.66,
+     "first": "2020-12-03",
+     "last": "2026-11-26",
+     "z_now": -0.44,
      "validated": false,
      "status": "fail",
-     "label": "n 22 \u00b7 hit 45% \u00b7 -1.41 @63d / -2.02 @126d \u00b7 \u03c1 -0.10"
+     "label": "n 18 \u00b7 hit 44% \u00b7 -4.37 @63d / -3.45 @126d \u00b7 \u03c1 -0.07"
     },
     "3y": {
      "n_refits": 216,
      "63d": {
-      "rho": 0.036,
-      "n": 12,
-      "hit": 0.58,
-      "mean": 0.12,
-      "median": 3.73,
-      "worst": -25.57
+      "rho": 0.085,
+      "n": 11,
+      "hit": 0.36,
+      "mean": -3.09,
+      "median": -3.62,
+      "worst": -22.37
      },
      "126d": {
-      "rho": -0.166,
-      "n": 11,
-      "hit": 0.73,
-      "mean": 9.43,
-      "median": 10.23,
-      "worst": -25.03
+      "rho": -0.124,
+      "n": 10,
+      "hit": 0.8,
+      "mean": 8.57,
+      "median": 15.79,
+      "worst": -31.19
      },
      "mean_r2": 0.9,
-     "first": "2022-12-02",
-     "last": "2026-11-24",
-     "z_now": -0.87,
+     "first": "2022-12-06",
+     "last": "2026-11-26",
+     "z_now": -0.61,
      "validated": false,
      "status": "fail",
-     "label": "n 12 \u00b7 hit 58% \u00b7 +0.12 @63d / +9.43 @126d \u00b7 \u03c1 +0.04"
+     "label": "n 11 \u00b7 hit 36% \u00b7 -3.09 @63d / +8.57 @126d \u00b7 \u03c1 +0.09"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 15 \u00b7 hit 47% \u00b7 -2.89 @63d / -5.45 @126d \u00b7 \u03c1 +0.14"
+   "label": "n 15 \u00b7 hit 20% \u00b7 -4.60 @63d / -6.82 @126d \u00b7 \u03c1 +0.20"
   },
   "CL1": {
    "kind": "eq",
@@ -1966,9 +1966,9 @@
    "setups_window": "1y",
    "windows": {
     "1y": {
-     "n_refits": 313,
+     "n_refits": 312,
      "63d": {
-      "rho": 0.055,
+      "rho": 0.051,
       "n": 18,
       "hit": 0.39,
       "mean": -3.54,
@@ -1976,7 +1976,7 @@
       "worst": -35.3
      },
      "126d": {
-      "rho": -0.032,
+      "rho": -0.036,
       "n": 18,
       "hit": 0.44,
       "mean": 2.33,
@@ -1984,43 +1984,43 @@
       "worst": -31.49
      },
      "mean_r2": 0.74,
-     "first": "2020-12-09",
+     "first": "2020-12-16",
      "last": "2026-12-02",
-     "z_now": 0.61,
+     "z_now": 0.73,
      "validated": false,
      "status": "fail",
-     "label": "n 18 \u00b7 hit 39% \u00b7 -3.54 @63d / +2.33 @126d \u00b7 \u03c1 +0.06"
+     "label": "n 18 \u00b7 hit 39% \u00b7 -3.54 @63d / +2.33 @126d \u00b7 \u03c1 +0.05"
     },
     "2y": {
-     "n_refits": 261,
+     "n_refits": 260,
      "63d": {
-      "rho": -0.139,
-      "n": 14,
-      "hit": 0.5,
-      "mean": 1.22,
-      "median": 0.09,
-      "worst": -42.43
+      "rho": -0.152,
+      "n": 13,
+      "hit": 0.54,
+      "mean": 4.58,
+      "median": 1.27,
+      "worst": -10.84
      },
      "126d": {
-      "rho": -0.161,
-      "n": 14,
-      "hit": 0.57,
-      "mean": 3.85,
-      "median": 1.8,
-      "worst": -46.55
+      "rho": -0.174,
+      "n": 13,
+      "hit": 0.62,
+      "mean": 7.78,
+      "median": 3.11,
+      "worst": -14.49
      },
-     "mean_r2": 0.69,
-     "first": "2021-12-08",
+     "mean_r2": 0.68,
+     "first": "2021-12-15",
      "last": "2026-12-02",
-     "z_now": 0.91,
+     "z_now": 1.07,
      "validated": false,
      "status": "fail",
-     "label": "n 14 \u00b7 hit 50% \u00b7 +1.22 @63d / +3.85 @126d \u00b7 \u03c1 -0.14"
+     "label": "n 13 \u00b7 hit 54% \u00b7 +4.58 @63d / +7.78 @126d \u00b7 \u03c1 -0.15"
     },
     "3y": {
-     "n_refits": 209,
+     "n_refits": 208,
      "63d": {
-      "rho": -0.024,
+      "rho": -0.029,
       "n": 10,
       "hit": 0.4,
       "mean": -2.95,
@@ -2028,7 +2028,7 @@
       "worst": -35.3
      },
      "126d": {
-      "rho": -0.062,
+      "rho": -0.061,
       "n": 10,
       "hit": 0.4,
       "mean": 2.32,
@@ -2036,17 +2036,17 @@
       "worst": -22.2
      },
      "mean_r2": 0.63,
-     "first": "2022-12-07",
+     "first": "2022-12-14",
      "last": "2026-12-02",
-     "z_now": 0.77,
+     "z_now": 0.85,
      "validated": false,
      "status": "fail",
-     "label": "n 10 \u00b7 hit 40% \u00b7 -2.95 @63d / +2.32 @126d \u00b7 \u03c1 -0.02"
+     "label": "n 10 \u00b7 hit 40% \u00b7 -2.95 @63d / +2.32 @126d \u00b7 \u03c1 -0.03"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 18 \u00b7 hit 39% \u00b7 -3.54 @63d / +2.33 @126d \u00b7 \u03c1 +0.06"
+   "label": "n 18 \u00b7 hit 39% \u00b7 -3.54 @63d / +2.33 @126d \u00b7 \u03c1 +0.05"
   },
   "XLF": {
    "kind": "eq",
@@ -2056,85 +2056,85 @@
     "2y": {
      "n_refits": 251,
      "63d": {
-      "rho": 0.205,
-      "n": 10,
-      "hit": 0.4,
-      "mean": -0.7,
-      "median": -1.99,
-      "worst": -10.52
+      "rho": 0.185,
+      "n": 13,
+      "hit": 0.54,
+      "mean": 0.28,
+      "median": 2.25,
+      "worst": -7.53
      },
      "126d": {
-      "rho": 0.131,
-      "n": 9,
-      "hit": 0.44,
-      "mean": 0.61,
-      "median": -0.42,
-      "worst": -8.92
+      "rho": 0.139,
+      "n": 11,
+      "hit": 0.55,
+      "mean": 1.88,
+      "median": 1.46,
+      "worst": -7.5
      },
      "mean_r2": 0.93,
-     "first": "2021-12-01",
-     "last": "2026-11-24",
-     "z_now": 1.22,
+     "first": "2021-12-02",
+     "last": "2026-11-25",
+     "z_now": 1.41,
      "validated": false,
      "status": "fail",
-     "label": "n 10 \u00b7 hit 40% \u00b7 -0.70 @63d / +0.61 @126d \u00b7 \u03c1 +0.20"
+     "label": "n 13 \u00b7 hit 54% \u00b7 +0.28 @63d / +1.88 @126d \u00b7 \u03c1 +0.18"
     },
     "1y": {
      "n_refits": 301,
      "63d": {
-      "rho": 0.031,
-      "n": 20,
-      "hit": 0.5,
-      "mean": -0.22,
-      "median": -0.52,
-      "worst": -11.44
-     },
-     "126d": {
-      "rho": 0.004,
+      "rho": 0.021,
       "n": 18,
       "hit": 0.44,
-      "mean": -1.52,
-      "median": -0.46,
-      "worst": -17.75
-     },
-     "mean_r2": 0.86,
-     "first": "2020-12-03",
-     "last": "2026-11-24",
-     "z_now": 1.14,
-     "validated": false,
-     "status": "fail",
-     "label": "n 20 \u00b7 hit 50% \u00b7 -0.22 @63d / -1.52 @126d \u00b7 \u03c1 +0.03"
-    },
-    "3y": {
-     "n_refits": 201,
-     "63d": {
-      "rho": 0.012,
-      "n": 8,
-      "hit": 0.62,
-      "mean": 3.35,
-      "median": 4.97,
-      "worst": -5.61
+      "mean": -0.2,
+      "median": -0.7,
+      "worst": -11.3
      },
      "126d": {
-      "rho": 0.061,
+      "rho": 0.005,
+      "n": 17,
+      "hit": 0.35,
+      "mean": -1.78,
+      "median": -3.65,
+      "worst": -20.63
+     },
+     "mean_r2": 0.86,
+     "first": "2020-12-04",
+     "last": "2026-11-25",
+     "z_now": 1.31,
+     "validated": false,
+     "status": "fail",
+     "label": "n 18 \u00b7 hit 44% \u00b7 -0.20 @63d / -1.78 @126d \u00b7 \u03c1 +0.02"
+    },
+    "3y": {
+     "n_refits": 200,
+     "63d": {
+      "rho": 0.016,
+      "n": 9,
+      "hit": 0.67,
+      "mean": 2.29,
+      "median": 3.45,
+      "worst": -6.56
+     },
+     "126d": {
+      "rho": 0.069,
       "n": 8,
       "hit": 0.62,
-      "mean": 4.17,
-      "median": 6.13,
-      "worst": -7.06
+      "mean": 3.97,
+      "median": 4.72,
+      "worst": -6.17
      },
      "mean_r2": 0.95,
-     "first": "2022-11-29",
-     "last": "2026-11-24",
-     "z_now": 1.84,
+     "first": "2022-12-07",
+     "last": "2026-11-25",
+     "z_now": 2.21,
      "validated": false,
      "status": "insufficient",
-     "label": "only 8 fades (<10) \u00b7 \u03c1 +0.01"
+     "label": "only 9 fades (<10) \u00b7 \u03c1 +0.02"
     }
    },
    "validated": false,
    "status": "fail",
-   "label": "n 10 \u00b7 hit 40% \u00b7 -0.70 @63d / +0.61 @126d \u00b7 \u03c1 +0.20"
+   "label": "n 13 \u00b7 hit 54% \u00b7 +0.28 @63d / +1.88 @126d \u00b7 \u03c1 +0.18"
   }
  }
 }
