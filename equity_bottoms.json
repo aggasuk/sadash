@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-07 12:30",
+ "_updated": "2026-12-08 11:25",
  "config": {
   "horizons": [
    "1W",
@@ -19,8 +19,8 @@
    "key": "NDX",
    "name": "NASDAQ-100",
    "sample_start": "2001-01-02",
-   "sample_end": "2026-12-04",
-   "n_days": 6520,
+   "sample_end": "2026-12-07",
+   "n_days": 6521,
    "arm_thr": 0.385,
    "mode": "v2-turning",
    "low_conviction": false,
@@ -40,33 +40,34 @@
      "mean": 0.24,
      "median": 0.46,
      "hit": 57.0,
-     "n": 6515
+     "n": 6516
     },
     "1M": {
      "mean": 0.98,
      "median": 1.55,
      "hit": 63.0,
-     "n": 6499
+     "n": 6500
     },
     "3M": {
      "mean": 3.16,
      "median": 4.22,
      "hit": 69.0,
-     "n": 6457
+     "n": 6458
     },
     "6M": {
      "mean": 6.6,
      "median": 8.82,
      "hit": 74.0,
-     "n": 6394
+     "n": 6395
     }
    },
    "snapshot": {
-    "date": "2026-12-04",
-    "px": 26895.0,
-    "score": 0.377,
+    "date": "2026-12-07",
+    "px": 26454.0,
+    "score": 0.398,
     "cap_max": 1.0,
     "on": [
+     "dd<=-15%",
      "VXN 1y-90pct",
      "VVIX/VIX low",
      "MTUM dd<=-10%"
@@ -82,15 +83,15 @@
     "entry_active_10d": true,
     "armed_new": false,
     "entry_today": false,
-    "v1_score": 3,
+    "v1_score": 4,
     "v1_cap_max": 9,
     "v1_armed": true,
     "state": "Turning",
     "state_since": "2026-12-01",
-    "state_days": 4,
+    "state_days": 5,
     "turn_from": "Flush, not over",
-    "cap": 0.377,
-    "rec": 0.47,
+    "cap": 0.398,
+    "rec": 0.471,
     "state_changed": false,
     "prev_state": "Turning"
    },
@@ -222,11 +223,11 @@
       "excess": 1.66
      },
      "1M": {
-      "n": 32,
-      "mean": 1.98,
-      "median": 1.95,
-      "hit": 62.0,
-      "excess": 1.0
+      "n": 33,
+      "mean": 1.9,
+      "median": 1.83,
+      "hit": 61.0,
+      "excess": 0.92
      },
      "3M": {
       "n": 32,
@@ -325,9 +326,9 @@
     },
     {
      "signal": "VVIX/VIX low",
-     "n": 62,
+     "n": 63,
      "first": "2006-11-13",
-     "last": "2026-11-05",
+     "last": "2026-12-07",
      "1W": {
       "n": 62,
       "mean": 0.34,
@@ -336,11 +337,11 @@
       "excess": 0.1
      },
      "1M": {
-      "n": 61,
-      "mean": 1.39,
-      "median": 2.37,
-      "hit": 64.0,
-      "excess": 0.41
+      "n": 62,
+      "mean": 1.35,
+      "median": 2.12,
+      "hit": 63.0,
+      "excess": 0.37
      },
      "3M": {
       "n": 61,
@@ -374,11 +375,11 @@
       "excess": 0.06
      },
      "1M": {
-      "n": 102,
-      "mean": 1.46,
-      "median": 2.25,
-      "hit": 69.0,
-      "excess": 0.48
+      "n": 103,
+      "mean": 1.44,
+      "median": 2.24,
+      "hit": 68.0,
+      "excess": 0.46
      },
      "3M": {
       "n": 102,
@@ -559,11 +560,11 @@
      "first": "2002-03-01",
      "last": "2026-11-30",
      "1W": {
-      "n": 42,
-      "mean": 0.44,
-      "median": 0.9,
-      "hit": 62.0,
-      "excess": 0.2
+      "n": 43,
+      "mean": 0.38,
+      "median": 0.85,
+      "hit": 60.0,
+      "excess": 0.14
      },
      "1M": {
       "n": 42,
@@ -794,11 +795,11 @@
      "excess": 1.36
     },
     "1M": {
-     "n": 33,
-     "mean": 2.36,
-     "median": 2.85,
-     "hit": 58.0,
-     "excess": 1.38
+     "n": 34,
+     "mean": 2.27,
+     "median": 2.34,
+     "hit": 56.0,
+     "excess": 1.29
     },
     "3M": {
      "n": 33,
@@ -985,7 +986,7 @@
      "mean": 8.71,
      "median": 10.71,
      "hit": 70.0,
-     "excess": 6.01
+     "excess": 6.02
     },
     "first": "2001-01-30",
     "last": "2026-12-01"
@@ -994,8 +995,8 @@
     "key": "NDX",
     "name": "NASDAQ-100",
     "sample_start": "2001-01-02",
-    "sample_end": "2026-12-04",
-    "n_days": 6520,
+    "sample_end": "2026-12-07",
+    "n_days": 6521,
     "split_date": "2013-12-18",
     "rationale": "NDX capitulation is read as a momentum-factor unwind plus a vol event: MTUM's drawdown from its 1y high carries the most weight (it starts in 2013, so its weight is set on 2013-19 and tested on 2020-26), with the absolute VIX level, daily RSI14, the equity put/call percentile and the index's own drawdown confirming. VXN percentile, VRP, VIX term structure, VVIX/VIX, HY OAS and the trend score all test positive alone but add nothing to this combination in-sample, so they are out. Capitulation building is the top decile of the composite in 2001-13, Flush the top 2%.",
     "rationale_recovery": "ONE recovery set for all indices, FIXED by reasoning and equal-weighted, not fitted: implied vol off its 20d peak and realized vol compressing (the fear is leaving the tape), VIX term structure back below one (the front is no longer bid), price back above the 20dma, the trend score turning up from strong-down, and the put/call ratio off its peak (US only). Turning = at least half of them on inside a capitulation episode (from a dip or from a flush; the card says which). Why fixed: with 5-16 flushed episodes per index per half a fitted set flipped with every change to the episode definition, and the pooled evidence is one-sided in time \u2014 in the long 2001-02 and 2008-09 bears no tell beat simply buying the flush, while in 2013-26 each of these cut the 63d drawdown by 3-7 points against the episode onset. MACD turn and the 2d rally gain nothing in either half; reclaim of the 50dma is right but ~30 days late; RSI divergence fires in a quarter of flushes; the Korea flow trigger fires in 3 flushes in 25 years.",
@@ -1056,12 +1057,12 @@
        "n_on": 371,
        "lift": 1.75,
        "excess": 3.32,
-       "on_off": 3.98,
-       "on_share": 0.2286,
+       "on_off": 3.99,
+       "on_share": 0.2284,
        "on_off_1m": 1.6,
        "mae_on": -8.02,
-       "mae_off": -5.12,
-       "mae_gain": -2.9
+       "mae_off": -5.13,
+       "mae_gain": -2.89
       },
       "note": "weights from own first half (leg starts late)",
       "split": "2020-03-23",
@@ -1086,7 +1087,7 @@
       "oos": {
        "n_on": 34,
        "lift": 2.32,
-       "excess": 7.32,
+       "excess": 7.33,
        "on_off": 7.42,
        "on_share": 0.0106,
        "on_off_1m": 2.34,
@@ -1149,8 +1150,8 @@
        "n_on": 458,
        "lift": 1.62,
        "excess": 2.81,
-       "on_off": 3.29,
-       "on_share": 0.1433,
+       "on_off": 3.3,
+       "on_share": 0.1432,
        "on_off_1m": 1.07,
        "mae_on": -6.3,
        "mae_off": -5.17,
@@ -1181,7 +1182,7 @@
        "lift": 2.56,
        "excess": 5.87,
        "on_off": 6.51,
-       "on_share": 0.0973,
+       "on_share": 0.0972,
        "on_off_1m": 3.11,
        "mae_on": -7.02,
        "mae_off": -5.15,
@@ -1213,7 +1214,7 @@
        "excess": 3.28,
        "on_off": 3.96,
        "on_share": 0.1673,
-       "on_off_1m": 1.73,
+       "on_off_1m": 1.72,
        "mae_on": -7.2,
        "mae_off": -4.96,
        "mae_gain": -2.24
@@ -1242,8 +1243,8 @@
        "n_on": 513,
        "lift": 2.42,
        "excess": 4.47,
-       "on_off": 5.34,
-       "on_share": 0.1605,
+       "on_off": 5.35,
+       "on_share": 0.1604,
        "on_off_1m": 2.13,
        "mae_on": -5.81,
        "mae_off": -5.24,
@@ -1304,8 +1305,8 @@
        "n_on": 90,
        "lift": 3.98,
        "excess": 10.32,
-       "on_off": 10.63,
-       "on_share": 0.0282,
+       "on_off": 10.64,
+       "on_share": 0.0281,
        "on_off_1m": 4.13,
        "mae_on": -5.69,
        "mae_off": -5.32,
@@ -1333,14 +1334,14 @@
       },
       "oos": {
        "n_on": 55,
-       "lift": 1.76,
+       "lift": 1.77,
        "excess": 2.28,
        "on_off": 2.34,
        "on_share": 0.0172,
        "on_off_1m": 1.12,
        "mae_on": -2.92,
-       "mae_off": -5.37,
-       "mae_gain": 2.45
+       "mae_off": -5.38,
+       "mae_gain": 2.46
       },
       "note": null,
       "split": "2013-12-18",
@@ -1366,9 +1367,9 @@
        "n_on": 477,
        "lift": 2.79,
        "excess": 5.33,
-       "on_off": 6.28,
+       "on_off": 6.29,
        "on_share": 0.1492,
-       "on_off_1m": 2.46,
+       "on_off_1m": 2.45,
        "mae_on": -6.53,
        "mae_off": -5.12,
        "mae_gain": -1.41
@@ -1441,8 +1442,8 @@
        "mae_on": -7.34,
        "mae_flush": -5.1,
        "mae_gain": -2.24,
-       "exc_on": 1.75,
-       "exc_flush": 6.61,
+       "exc_on": 1.77,
+       "exc_flush": 6.63,
        "false_over": 0.45,
        "lag_median": 3.0
       },
@@ -1475,8 +1476,8 @@
        "mae_on": -6.11,
        "mae_flush": -5.1,
        "mae_gain": -1.01,
-       "exc_on": 4.85,
-       "exc_flush": 6.61,
+       "exc_on": 4.86,
+       "exc_flush": 6.63,
        "false_over": 0.55,
        "lag_median": 8.0
       },
@@ -1509,8 +1510,8 @@
        "mae_on": -6.69,
        "mae_flush": -5.1,
        "mae_gain": -1.59,
-       "exc_on": 2.99,
-       "exc_flush": 6.61,
+       "exc_on": 3.01,
+       "exc_flush": 6.63,
        "false_over": 0.64,
        "lag_median": 9.0
       },
@@ -1543,8 +1544,8 @@
        "mae_on": -7.29,
        "mae_flush": -5.1,
        "mae_gain": -2.18,
-       "exc_on": 3.13,
-       "exc_flush": 6.61,
+       "exc_on": 3.14,
+       "exc_flush": 6.63,
        "false_over": 0.64,
        "lag_median": 10.0
       },
@@ -1573,7 +1574,7 @@
        "n_fired": 5,
        "fire_share": 0.42,
        "timed_share": 0.8,
-       "lift": 1.95,
+       "lift": 1.94,
        "mae_on": -7.79,
        "mae_flush": -12.44,
        "mae_gain": 4.65,
@@ -1611,8 +1612,8 @@
        "mae_on": -4.89,
        "mae_flush": -5.1,
        "mae_gain": 0.21,
-       "exc_on": 5.38,
-       "exc_flush": 6.61,
+       "exc_on": 5.4,
+       "exc_flush": 6.63,
        "false_over": 0.27,
        "lag_median": 2.0
       },
@@ -1641,12 +1642,12 @@
        "n_fired": 12,
        "fire_share": 1.0,
        "timed_share": 0.5,
-       "lift": 1.22,
+       "lift": 1.21,
        "mae_on": -7.38,
        "mae_flush": -5.1,
        "mae_gain": -2.28,
-       "exc_on": 2.4,
-       "exc_flush": 6.61,
+       "exc_on": 2.41,
+       "exc_flush": 6.63,
        "false_over": 0.55,
        "lag_median": 4.0
       },
@@ -1679,8 +1680,8 @@
        "mae_on": -5.72,
        "mae_flush": -5.1,
        "mae_gain": -0.61,
-       "exc_on": 4.79,
-       "exc_flush": 6.61,
+       "exc_on": 4.81,
+       "exc_flush": 6.63,
        "false_over": 0.45,
        "lag_median": 3.0
       },
@@ -1709,12 +1710,12 @@
        "n_fired": 11,
        "fire_share": 0.92,
        "timed_share": 0.45,
-       "lift": 1.11,
+       "lift": 1.1,
        "mae_on": -7.58,
        "mae_flush": -5.85,
        "mae_gain": -1.73,
-       "exc_on": 2.86,
-       "exc_flush": 5.78,
+       "exc_on": 2.88,
+       "exc_flush": 5.8,
        "false_over": 0.5,
        "lag_median": 4.0
       },
@@ -1747,8 +1748,8 @@
        "mae_on": -4.62,
        "mae_flush": -5.18,
        "mae_gain": 0.56,
-       "exc_on": 1.79,
-       "exc_flush": 6.18,
+       "exc_on": 1.81,
+       "exc_flush": 6.2,
        "false_over": 0.3,
        "lag_median": 19.0
       },
@@ -2451,8 +2452,8 @@
         "excess": 3.71,
         "t": 1.84,
         "ci95": [
-         -0.45,
-         7.71
+         -0.44,
+         7.72
         ]
        },
        "6M": {
@@ -2460,7 +2461,7 @@
         "hit": 62.0,
         "median": 8.59,
         "mean": 4.59,
-        "excess": 4.09,
+        "excess": 4.1,
         "t": 1.94
        },
        "mae_mean": -9.17,
@@ -2536,11 +2537,11 @@
         "hit": 75.0,
         "median": 10.38,
         "mean": 8.1,
-        "excess": 6.25,
+        "excess": 6.26,
         "t": 2.35,
         "ci95": [
-         1.39,
-         11.67
+         1.41,
+         11.71
         ]
        },
        "6M": {
@@ -2548,8 +2549,8 @@
         "hit": 73.0,
         "median": 10.56,
         "mean": 8.88,
-        "excess": 4.09,
-        "t": 1.11
+        "excess": 4.11,
+        "t": 1.12
        },
        "mae_mean": -5.63,
        "mae_worst": -18.9
@@ -2570,12 +2571,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 25,
-        "hit": 64.0,
-        "median": 4.2,
-        "mean": 1.77,
-        "excess": 2.12,
-        "t": 0.96
+        "n": 26,
+        "hit": 62.0,
+        "median": 3.14,
+        "mean": 1.67,
+        "excess": 1.98,
+        "t": 0.93
        },
        "3M": {
         "n": 25,
@@ -2658,12 +2659,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 11,
-        "hit": 55.0,
-        "median": 4.2,
-        "mean": 0.43,
-        "excess": 0.72,
-        "t": 0.3
+        "n": 12,
+        "hit": 50.0,
+        "median": 1.77,
+        "mean": 0.34,
+        "excess": 0.54,
+        "t": 0.25
        },
        "3M": {
         "n": 11,
@@ -2692,8 +2693,8 @@
      "Turning": {
       "all": {
        "n": 46,
-       "days": 614,
-       "near_low_share": 0.466,
+       "days": 615,
+       "near_low_share": 0.467,
        "first": "2001-01-30",
        "last": "2026-12-01",
        "last5": [
@@ -2728,7 +2729,7 @@
         "hit": 70.0,
         "median": 10.71,
         "mean": 8.71,
-        "excess": 6.01,
+        "excess": 6.02,
         "t": 3.0
        },
        "mae_mean": -9.17,
@@ -2780,8 +2781,8 @@
       },
       "oos": {
        "n": 19,
-       "days": 285,
-       "near_low_share": 0.474,
+       "days": 286,
+       "near_low_share": 0.476,
        "first": "2015-09-10",
        "last": "2026-12-01",
        "last5": [
@@ -2804,10 +2805,10 @@
         "hit": 72.0,
         "median": 6.95,
         "mean": 7.05,
-        "excess": 4.09,
-        "t": 1.66,
+        "excess": 4.1,
+        "t": 1.67,
         "ci95": [
-         -1.61,
+         -1.6,
          9.39
         ]
        },
@@ -2816,7 +2817,7 @@
         "hit": 82.0,
         "median": 15.91,
         "mean": 14.11,
-        "excess": 6.08,
+        "excess": 6.09,
         "t": 2.29
        },
        "mae_mean": -7.29,
@@ -2889,10 +2890,10 @@
          "hit": 68.0,
          "median": 4.21,
          "mean": 2.95,
-         "excess": 1.44,
+         "excess": 1.45,
          "t": 0.64,
          "ci95": [
-          -2.83,
+          -2.81,
           5.78
          ]
         },
@@ -2902,7 +2903,7 @@
          "median": 10.15,
          "mean": 4.77,
          "excess": 1.25,
-         "t": 0.49
+         "t": 0.5
         },
         "mae_mean": -10.35,
         "mae_worst": -48.97
@@ -3037,7 +3038,7 @@
       "is_excess": 4.91,
       "oos_n": 15,
       "oos_hit": 73.0,
-      "oos_excess": 5.97,
+      "oos_excess": 5.98,
       "is_mae": -10.8,
       "oos_mae": -6.47
      },
@@ -3048,7 +3049,7 @@
       "is_excess": 5.02,
       "oos_n": 20,
       "oos_hit": 65.0,
-      "oos_excess": 4.33,
+      "oos_excess": 4.34,
       "is_mae": -9.97,
       "oos_mae": -6.8
      },
@@ -3059,7 +3060,7 @@
       "is_excess": 4.1,
       "oos_n": 18,
       "oos_hit": 72.0,
-      "oos_excess": 4.09,
+      "oos_excess": 4.1,
       "is_mae": -10.42,
       "oos_mae": -7.29
      },
@@ -3070,7 +3071,7 @@
       "is_excess": 2.39,
       "oos_n": 18,
       "oos_hit": 78.0,
-      "oos_excess": 4.37,
+      "oos_excess": 4.38,
       "is_mae": -11.81,
       "oos_mae": -6.49
      },
@@ -3081,7 +3082,7 @@
       "is_excess": 2.48,
       "oos_n": 15,
       "oos_hit": 73.0,
-      "oos_excess": 3.35,
+      "oos_excess": 3.36,
       "is_mae": -9.93,
       "oos_mae": -6.2
      }
@@ -3112,11 +3113,11 @@
         "hit": 69.0,
         "median": 7.83,
         "mean": 4.11,
-        "excess": 2.97,
+        "excess": 2.98,
         "t": 1.62,
         "ci95": [
-         -0.39,
-         6.58
+         -0.38,
+         6.59
         ]
        },
        "6M": {
@@ -3124,7 +3125,7 @@
         "hit": 69.0,
         "median": 12.26,
         "mean": 8.23,
-        "excess": 4.83,
+        "excess": 4.84,
         "t": 2.17
        },
        "mae_mean": -6.94,
@@ -3196,11 +3197,11 @@
         "hit": 73.0,
         "median": 7.93,
         "mean": 5.89,
-        "excess": 2.38,
+        "excess": 2.39,
         "t": 1.03,
         "ci95": [
-         -1.92,
-         6.63
+         -1.91,
+         6.64
         ]
        },
        "6M": {
@@ -3208,7 +3209,7 @@
         "hit": 86.0,
         "median": 14.44,
         "mean": 13.89,
-        "excess": 5.5,
+        "excess": 5.52,
         "t": 1.97
        },
        "mae_mean": -4.62,
@@ -3218,7 +3219,7 @@
      "or_vrp_vix30_mtum": {
       "all": {
        "n": 58,
-       "days": 1126,
+       "days": 1127,
        "near_low_share": 0.446,
        "first": "2001-03-12",
        "last": "2026-10-14",
@@ -3235,17 +3236,17 @@
         "median": 2.87,
         "mean": 2.18,
         "excess": 1.33,
-        "t": 1.47
+        "t": 1.48
        },
        "3M": {
         "n": 57,
         "hit": 84.0,
         "median": 7.6,
         "mean": 7.42,
-        "excess": 4.34,
+        "excess": 4.35,
         "t": 3.29,
         "ci95": [
-         1.78,
+         1.79,
          7.2
         ]
        },
@@ -3306,8 +3307,8 @@
       },
       "oos": {
        "n": 31,
-       "days": 650,
-       "near_low_share": 0.408,
+       "days": 651,
+       "near_low_share": 0.409,
        "first": "2014-10-15",
        "last": "2026-10-14",
        "last5": [
@@ -3330,11 +3331,11 @@
         "hit": 87.0,
         "median": 7.66,
         "mean": 8.51,
-        "excess": 3.06,
+        "excess": 3.07,
         "t": 2.03,
         "ci95": [
-         0.03,
-         6.35
+         0.06,
+         6.36
         ]
        },
        "6M": {
@@ -3342,7 +3343,7 @@
         "hit": 89.0,
         "median": 14.74,
         "mean": 13.29,
-        "excess": 2.75,
+        "excess": 2.76,
         "t": 1.21
        },
        "mae_mean": -4.9,
@@ -3357,8 +3358,8 @@
      "turning": {
       "all": {
        "n": 46,
-       "days": 614,
-       "near_low_share": 0.466,
+       "days": 615,
+       "near_low_share": 0.467,
        "first": "2001-01-30",
        "last": "2026-12-01",
        "last5": [
@@ -3393,7 +3394,7 @@
         "hit": 70.0,
         "median": 10.71,
         "mean": 8.71,
-        "excess": 6.01,
+        "excess": 6.02,
         "t": 3.0
        },
        "mae_mean": -9.17,
@@ -3445,8 +3446,8 @@
       },
       "oos": {
        "n": 19,
-       "days": 285,
-       "near_low_share": 0.474,
+       "days": 286,
+       "near_low_share": 0.476,
        "first": "2015-09-10",
        "last": "2026-12-01",
        "last5": [
@@ -3469,10 +3470,10 @@
         "hit": 72.0,
         "median": 6.95,
         "mean": 7.05,
-        "excess": 4.09,
-        "t": 1.66,
+        "excess": 4.1,
+        "t": 1.67,
         "ci95": [
-         -1.61,
+         -1.6,
          9.39
         ]
        },
@@ -3481,7 +3482,7 @@
         "hit": 82.0,
         "median": 15.91,
         "mean": 14.11,
-        "excess": 6.08,
+        "excess": 6.09,
         "t": 2.29
        },
        "mae_mean": -7.29,
@@ -3554,10 +3555,10 @@
          "hit": 68.0,
          "median": 4.21,
          "mean": 2.95,
-         "excess": 1.44,
+         "excess": 1.45,
          "t": 0.64,
          "ci95": [
-          -2.83,
+          -2.81,
           5.78
          ]
         },
@@ -3567,7 +3568,7 @@
          "median": 10.15,
          "mean": 4.77,
          "excess": 1.25,
-         "t": 0.49
+         "t": 0.5
         },
         "mae_mean": -10.35,
         "mae_worst": -48.97
@@ -3686,17 +3687,17 @@
      }
     },
     "snapshot": {
-     "date": "2026-12-04",
-     "px": 26895.4,
+     "date": "2026-12-07",
+     "px": 26454.2,
      "state": "Turning",
      "state_since": "2026-12-01",
-     "state_days": 4,
+     "state_days": 5,
      "turn_from": "Flush, not over",
-     "cap": 0.377,
-     "rec": 0.47,
+     "cap": 0.398,
+     "rec": 0.471,
      "rec_meaningful": true,
-     "cap_1d": 0.351,
-     "cap_5d": 0.399,
+     "cap_1d": 0.377,
+     "cap_5d": 0.377,
      "legs": [
       {
        "leg": "mtum_dd",
@@ -3714,7 +3715,7 @@
        "leg": "vix_level",
        "label": "VIX level (20 -> 45)",
        "weight": 0.228,
-       "value": 0.07
+       "value": 0.13
       },
       {
        "leg": "putcall_pct",
@@ -3726,7 +3727,7 @@
        "leg": "dd_1y",
        "label": "Drawdown from 1y high (-5% -> -25%)",
        "weight": 0.092,
-       "value": 0.44
+       "value": 0.51
       }
      ],
      "tells": [
@@ -3734,19 +3735,19 @@
        "tell": "iv_off_peak",
        "label": "Implied vol off its 20d peak (5% -> 30%)",
        "weight": 0.167,
-       "value": 1.0
+       "value": 0.93
       },
       {
        "tell": "rv_down",
        "label": "Realized vol (10d) off its 20d peak (10% -> 40%)",
        "weight": 0.167,
-       "value": 0.0
+       "value": 0.3
       },
       {
        "tell": "vix_term_back",
        "label": "VIX/VIX3M back below 1 (1.03 -> 0.97)",
        "weight": 0.167,
-       "value": 1.0
+       "value": 0.88
       },
       {
        "tell": "reclaim_20",
@@ -3764,10 +3765,10 @@
        "tell": "putcall_off",
        "label": "Put/call (5d avg) off its 20d peak (5% -> 25%)",
        "weight": 0.167,
-       "value": 0.82
+       "value": 0.72
       }
      ],
-     "next_state": "Normal once the capitulation composite is below 0.28 (now 0.38) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.47) after that hold.",
+     "next_state": "Normal once the capitulation composite is below 0.28 (now 0.40) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.47) after that hold.",
      "armed": false,
      "entry_today": false,
      "entry_active_10d": true,
@@ -3775,7 +3776,7 @@
      "last_turn_from": "Flush, not over",
      "arm_thr": 0.385,
      "mode": "v2-turning",
-     "score": 0.377,
+     "score": 0.398,
      "cap_max": 1.0,
      "armed_new": false,
      "state_changed": false,
@@ -3865,8 +3866,8 @@
    "key": "SPX",
    "name": "S&P 500",
    "sample_start": "2001-01-02",
-   "sample_end": "2026-12-04",
-   "n_days": 6520,
+   "sample_end": "2026-12-07",
+   "n_days": 6521,
    "arm_thr": 0.33,
    "mode": "v2-turning",
    "low_conviction": false,
@@ -3886,31 +3887,31 @@
      "mean": 0.16,
      "median": 0.32,
      "hit": 58.0,
-     "n": 6515
+     "n": 6516
     },
     "1M": {
      "mean": 0.67,
      "median": 1.25,
      "hit": 64.0,
-     "n": 6499
+     "n": 6500
     },
     "3M": {
      "mean": 2.06,
      "median": 3.21,
      "hit": 69.0,
-     "n": 6457
+     "n": 6458
     },
     "6M": {
-     "mean": 4.25,
+     "mean": 4.24,
      "median": 5.72,
      "hit": 72.0,
-     "n": 6394
+     "n": 6395
     }
    },
    "snapshot": {
-    "date": "2026-12-04",
-    "px": 7297.0,
-    "score": 0.426,
+    "date": "2026-12-07",
+    "px": 7223.0,
+    "score": 0.452,
     "cap_max": 1.0,
     "on": [
      "VVIX/VIX low",
@@ -3927,10 +3928,10 @@
     "v1_armed": false,
     "state": "Turning",
     "state_since": "2026-12-01",
-    "state_days": 4,
+    "state_days": 5,
     "turn_from": "Flush, not over",
-    "cap": 0.426,
-    "rec": 0.47,
+    "cap": 0.452,
+    "rec": 0.516,
     "state_changed": false,
     "prev_state": "Turning"
    },
@@ -3966,7 +3967,7 @@
       "mean": 6.88,
       "median": 8.71,
       "hit": 69.0,
-      "excess": 2.63
+      "excess": 2.64
      },
      "t_3M": 3.98,
      "mae_mean": -4.57,
@@ -4004,7 +4005,7 @@
       "mean": 8.67,
       "median": 10.8,
       "hit": 84.0,
-      "excess": 4.42
+      "excess": 4.43
      },
      "t_3M": 3.74,
      "mae_mean": -4.8,
@@ -4042,7 +4043,7 @@
       "mean": 7.02,
       "median": 9.69,
       "hit": 74.0,
-      "excess": 2.77
+      "excess": 2.78
      },
      "t_3M": 3.36,
      "mae_mean": -6.47,
@@ -4080,7 +4081,7 @@
       "mean": 8.93,
       "median": 10.6,
       "hit": 74.0,
-      "excess": 4.68
+      "excess": 4.69
      },
      "t_3M": 3.4,
      "mae_mean": -7.03,
@@ -4100,11 +4101,11 @@
       "excess": -0.23
      },
      "1M": {
-      "n": 77,
-      "mean": 0.64,
-      "median": 1.58,
-      "hit": 64.0,
-      "excess": -0.03
+      "n": 78,
+      "mean": 0.61,
+      "median": 1.55,
+      "hit": 63.0,
+      "excess": -0.06
      },
      "3M": {
       "n": 77,
@@ -4118,7 +4119,7 @@
       "mean": 4.53,
       "median": 5.13,
       "hit": 70.0,
-      "excess": 0.28
+      "excess": 0.29
      },
      "t_3M": 2.64,
      "mae_mean": -6.54,
@@ -4156,7 +4157,7 @@
       "mean": 4.64,
       "median": 6.08,
       "hit": 72.0,
-      "excess": 0.39
+      "excess": 0.4
      },
      "t_3M": 4.16,
      "mae_mean": -5.43,
@@ -4194,7 +4195,7 @@
       "mean": 3.64,
       "median": 6.16,
       "hit": 62.0,
-      "excess": -0.61
+      "excess": -0.6
      },
      "t_3M": 1.46,
      "mae_mean": -8.4,
@@ -4214,11 +4215,11 @@
       "excess": 0.02
      },
      "1M": {
-      "n": 102,
-      "mean": 1.08,
-      "median": 1.99,
-      "hit": 72.0,
-      "excess": 0.41
+      "n": 103,
+      "mean": 1.05,
+      "median": 1.97,
+      "hit": 71.0,
+      "excess": 0.38
      },
      "3M": {
       "n": 102,
@@ -4232,7 +4233,7 @@
       "mean": 4.08,
       "median": 5.47,
       "hit": 71.0,
-      "excess": -0.17
+      "excess": -0.16
      },
      "t_3M": 2.51,
      "mae_mean": -7.0,
@@ -4241,9 +4242,9 @@
     },
     {
      "signal": "VVIX/VIX low",
-     "n": 62,
+     "n": 63,
      "first": "2006-11-13",
-     "last": "2026-11-05",
+     "last": "2026-12-07",
      "1W": {
       "n": 62,
       "mean": 0.41,
@@ -4252,11 +4253,11 @@
       "excess": 0.25
      },
      "1M": {
-      "n": 61,
-      "mean": 0.82,
-      "median": 1.73,
-      "hit": 61.0,
-      "excess": 0.15
+      "n": 62,
+      "mean": 0.78,
+      "median": 1.59,
+      "hit": 60.0,
+      "excess": 0.11
      },
      "3M": {
       "n": 61,
@@ -4270,7 +4271,7 @@
       "mean": 4.77,
       "median": 5.74,
       "hit": 64.0,
-      "excess": 0.52
+      "excess": 0.53
      },
      "t_3M": 1.78,
      "mae_mean": -6.93,
@@ -4308,7 +4309,7 @@
       "mean": 3.94,
       "median": 4.11,
       "hit": 64.0,
-      "excess": -0.31
+      "excess": -0.3
      },
      "t_3M": 0.5,
      "mae_mean": -11.71,
@@ -4346,7 +4347,7 @@
       "mean": 4.22,
       "median": 3.89,
       "hit": 63.0,
-      "excess": -0.03
+      "excess": -0.02
      },
      "t_3M": 0.41,
      "mae_mean": -10.78,
@@ -4384,7 +4385,7 @@
       "mean": 5.48,
       "median": 7.4,
       "hit": 71.0,
-      "excess": 1.23
+      "excess": 1.24
      },
      "t_3M": 0.35,
      "mae_mean": -10.18,
@@ -4424,7 +4425,7 @@
       "mean": 3.86,
       "median": 5.97,
       "hit": 63.0,
-      "excess": -0.39
+      "excess": -0.38
      },
      "t_3M": 1.0,
      "mae_mean": -8.28,
@@ -4461,7 +4462,7 @@
       "mean": 4.72,
       "median": 6.0,
       "hit": 67.0,
-      "excess": 0.47
+      "excess": 0.48
      },
      "t_3M": 1.57,
      "mae_mean": -5.49,
@@ -4498,7 +4499,7 @@
       "mean": 9.13,
       "median": 6.58,
       "hit": 100.0,
-      "excess": 4.88
+      "excess": 4.89
      },
      "t_3M": 3.8,
      "mae_mean": -2.39,
@@ -4518,11 +4519,11 @@
      "excess": -0.21
     },
     "1M": {
-     "n": 92,
-     "mean": 1.02,
-     "median": 1.72,
-     "hit": 64.0,
-     "excess": 0.35
+     "n": 93,
+     "mean": 0.99,
+     "median": 1.64,
+     "hit": 63.0,
+     "excess": 0.32
     },
     "3M": {
      "n": 92,
@@ -4536,7 +4537,7 @@
      "mean": 5.39,
      "median": 5.24,
      "hit": 73.0,
-     "excess": 1.14
+     "excess": 1.15
     },
     "t_3M": 2.68,
     "mae_mean": -7.15,
@@ -4575,7 +4576,7 @@
       "mean": 4.15,
       "median": 6.26,
       "hit": 68.0,
-      "excess": -0.1
+      "excess": -0.09
      },
      "t_3M": 0.95,
      "mae_mean": -6.45,
@@ -4613,7 +4614,7 @@
       "mean": 4.22,
       "median": 5.73,
       "hit": 69.0,
-      "excess": -0.03
+      "excess": -0.02
      },
      "t_3M": 1.14,
      "mae_mean": -6.18,
@@ -4634,11 +4635,11 @@
      "excess": 0.19
     },
     "1M": {
-     "n": 39,
-     "mean": 1.11,
-     "median": 1.79,
-     "hit": 59.0,
-     "excess": 0.44
+     "n": 40,
+     "mean": 1.04,
+     "median": 1.65,
+     "hit": 57.0,
+     "excess": 0.37
     },
     "3M": {
      "n": 39,
@@ -4652,7 +4653,7 @@
      "mean": 6.88,
      "median": 9.32,
      "hit": 69.0,
-     "excess": 2.63
+     "excess": 2.64
     },
     "t_3M": 2.14,
     "mae_mean": -7.29,
@@ -4691,7 +4692,7 @@
      "mean": 5.12,
      "median": 5.69,
      "hit": 74.0,
-     "excess": 0.87
+     "excess": 0.88
     },
     "t_3M": 2.3,
     "mae_mean": -6.67,
@@ -4832,7 +4833,7 @@
      "mean": 2.65,
      "median": 4.92,
      "hit": 62.0,
-     "excess": 2.38
+     "excess": 2.39
     },
     "6M": {
      "n": 51,
@@ -4848,8 +4849,8 @@
     "key": "SPX",
     "name": "S&P 500",
     "sample_start": "2001-01-02",
-    "sample_end": "2026-12-04",
-    "n_days": 6520,
+    "sample_end": "2026-12-07",
+    "n_days": 6521,
     "split_date": "2013-12-18",
     "rationale": "SPX uses the same frame as NDX: MTUM drawdown and RSI14 lead, the VIX level and VIX's 1y percentile follow. Drawdown and the trend score were dropped as redundant with the VIX level (r 0.7-0.8), term structure and VVIX as redundant with the VIX percentile; put/call, HY OAS and VRP add nothing to the combination. SPX flushes are rare by construction (top 2% of composite days in 2001-13).",
     "rationale_recovery": "ONE recovery set for all indices, FIXED by reasoning and equal-weighted, not fitted: implied vol off its 20d peak and realized vol compressing (the fear is leaving the tape), VIX term structure back below one (the front is no longer bid), price back above the 20dma, the trend score turning up from strong-down, and the put/call ratio off its peak (US only). Turning = at least half of them on inside a capitulation episode (from a dip or from a flush; the card says which). Why fixed: with 5-16 flushed episodes per index per half a fitted set flipped with every change to the episode definition, and the pooled evidence is one-sided in time \u2014 in the long 2001-02 and 2008-09 bears no tell beat simply buying the flush, while in 2013-26 each of these cut the 63d drawdown by 3-7 points against the episode onset. MACD turn and the 2d rally gain nothing in either half; reclaim of the 50dma is right but ~30 days late; RSI divergence fires in a quarter of flushes; the Korea flow trigger fires in 3 flushes in 25 years.",
@@ -4910,7 +4911,7 @@
        "lift": 3.05,
        "excess": 1.69,
        "on_off": 1.66,
-       "on_share": 0.2286,
+       "on_share": 0.2284,
        "on_off_1m": 0.88,
        "mae_on": -6.19,
        "mae_off": -3.55,
@@ -4939,9 +4940,9 @@
       "oos": {
        "n_on": 51,
        "lift": 2.96,
-       "excess": 5.49,
+       "excess": 5.5,
        "on_off": 5.59,
-       "on_share": 0.016,
+       "on_share": 0.0159,
        "on_off_1m": 1.96,
        "mae_on": -5.9,
        "mae_off": -4.39,
@@ -5001,7 +5002,7 @@
       "oos": {
        "n_on": 438,
        "lift": 2.97,
-       "excess": 3.79,
+       "excess": 3.8,
        "on_off": 4.41,
        "on_share": 0.137,
        "on_off_1m": 2.2,
@@ -5096,7 +5097,7 @@
        "lift": 2.01,
        "excess": 1.97,
        "on_off": 2.31,
-       "on_share": 0.1433,
+       "on_share": 0.1432,
        "on_off_1m": 0.72,
        "mae_on": -5.33,
        "mae_off": -4.26,
@@ -5124,14 +5125,14 @@
       },
       "oos": {
        "n_on": 195,
-       "lift": 6.22,
+       "lift": 6.23,
        "excess": 7.68,
        "on_off": 8.19,
        "on_share": 0.061,
        "on_off_1m": 5.29,
        "mae_on": -3.5,
-       "mae_off": -4.47,
-       "mae_gain": 0.97
+       "mae_off": -4.48,
+       "mae_gain": 0.98
       },
       "note": null,
       "split": "2013-12-18",
@@ -5158,8 +5159,8 @@
        "lift": 4.76,
        "excess": 7.16,
        "on_off": 7.38,
-       "on_share": 0.0282,
-       "on_off_1m": 3.11,
+       "on_share": 0.0281,
+       "on_off_1m": 3.1,
        "mae_on": -6.56,
        "mae_off": -4.35,
        "mae_gain": -2.21
@@ -5187,7 +5188,7 @@
       "oos": {
        "n_on": 83,
        "lift": 1.34,
-       "excess": 1.47,
+       "excess": 1.48,
        "on_off": 1.52,
        "on_share": 0.026,
        "on_off_1m": 1.67,
@@ -5288,8 +5289,8 @@
        "mae_on": -5.36,
        "mae_flush": -5.57,
        "mae_gain": 0.21,
-       "exc_on": 1.04,
-       "exc_flush": 1.66,
+       "exc_on": 1.05,
+       "exc_flush": 1.67,
        "false_over": 0.31,
        "lag_median": 4.0
       },
@@ -5323,7 +5324,7 @@
        "mae_flush": -6.39,
        "mae_gain": 1.49,
        "exc_on": 2.99,
-       "exc_flush": 1.08,
+       "exc_flush": 1.09,
        "false_over": 0.36,
        "lag_median": 9.0
       },
@@ -5356,8 +5357,8 @@
        "mae_on": -4.28,
        "mae_flush": -5.57,
        "mae_gain": 1.29,
-       "exc_on": 2.02,
-       "exc_flush": 1.66,
+       "exc_on": 2.03,
+       "exc_flush": 1.67,
        "false_over": 0.38,
        "lag_median": 13.0
       },
@@ -5391,7 +5392,7 @@
        "mae_flush": -5.57,
        "mae_gain": 0.77,
        "exc_on": 1.3,
-       "exc_flush": 1.66,
+       "exc_flush": 1.67,
        "false_over": 0.38,
        "lag_median": 13.0
       },
@@ -5420,7 +5421,7 @@
        "n_fired": 6,
        "fire_share": 0.35,
        "timed_share": 0.83,
-       "lift": 2.61,
+       "lift": 2.62,
        "mae_on": -4.34,
        "mae_flush": -12.65,
        "mae_gain": 8.31,
@@ -5459,7 +5460,7 @@
        "mae_flush": -5.57,
        "mae_gain": 2.04,
        "exc_on": 2.7,
-       "exc_flush": 1.66,
+       "exc_flush": 1.67,
        "false_over": 0.25,
        "lag_median": 4.0
       },
@@ -5493,7 +5494,7 @@
        "mae_flush": -5.57,
        "mae_gain": -0.38,
        "exc_on": 0.8,
-       "exc_flush": 1.66,
+       "exc_flush": 1.67,
        "false_over": 0.44,
        "lag_median": 5.0
       },
@@ -5526,8 +5527,8 @@
        "mae_on": -5.25,
        "mae_flush": -5.57,
        "mae_gain": 0.33,
-       "exc_on": 1.89,
-       "exc_flush": 1.66,
+       "exc_on": 1.9,
+       "exc_flush": 1.67,
        "false_over": 0.31,
        "lag_median": 5.0
       },
@@ -5560,8 +5561,8 @@
        "mae_on": -7.0,
        "mae_flush": -9.42,
        "mae_gain": 2.43,
-       "exc_on": 2.7,
-       "exc_flush": 0.08,
+       "exc_on": 2.71,
+       "exc_flush": 0.09,
        "false_over": 0.67,
        "lag_median": 8.0
       },
@@ -5594,8 +5595,8 @@
        "mae_on": -3.85,
        "mae_flush": -5.57,
        "mae_gain": 1.72,
-       "exc_on": 0.51,
-       "exc_flush": 1.66,
+       "exc_on": 0.52,
+       "exc_flush": 1.67,
        "false_over": 0.25,
        "lag_median": 11.5
       },
@@ -6074,7 +6075,7 @@
         "excess": 2.4,
         "t": 2.3,
         "ci95": [
-         0.31,
+         0.32,
          4.4
         ]
        },
@@ -6159,10 +6160,10 @@
         "hit": 75.0,
         "median": 6.13,
         "mean": 4.18,
-        "excess": 1.79,
+        "excess": 1.8,
         "t": 1.25,
         "ci95": [
-         -1.05,
+         -1.04,
          4.35
         ]
        },
@@ -6193,12 +6194,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 25,
-        "hit": 52.0,
-        "median": 0.54,
-        "mean": -0.87,
-        "excess": -0.24,
-        "t": -0.17
+        "n": 26,
+        "hit": 50.0,
+        "median": -0.17,
+        "mean": -0.91,
+        "excess": -0.33,
+        "t": -0.23
        },
        "3M": {
         "n": 25,
@@ -6281,12 +6282,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 12,
-        "hit": 33.0,
-        "median": -1.81,
-        "mean": -3.25,
-        "excess": -3.27,
-        "t": -1.78
+        "n": 13,
+        "hit": 31.0,
+        "median": -1.78,
+        "mean": -3.14,
+        "excess": -3.2,
+        "t": -1.89
        },
        "3M": {
         "n": 12,
@@ -6315,8 +6316,8 @@
      "Turning": {
       "all": {
        "n": 53,
-       "days": 683,
-       "near_low_share": 0.375,
+       "days": 684,
+       "near_low_share": 0.374,
        "first": "2001-01-30",
        "last": "2026-12-01",
        "last5": [
@@ -6339,7 +6340,7 @@
         "hit": 62.0,
         "median": 4.92,
         "mean": 2.65,
-        "excess": 2.38,
+        "excess": 2.39,
         "t": 2.28,
         "ci95": [
          0.24,
@@ -6403,8 +6404,8 @@
       },
       "oos": {
        "n": 27,
-       "days": 372,
-       "near_low_share": 0.395,
+       "days": 373,
+       "near_low_share": 0.394,
        "first": "2014-02-11",
        "last": "2026-12-01",
        "last5": [
@@ -6512,8 +6513,8 @@
          "hit": 68.0,
          "median": 5.23,
          "mean": 3.89,
-         "excess": 1.87,
-         "t": 1.44,
+         "excess": 1.88,
+         "t": 1.45,
          "ci95": [
           -0.74,
           4.12
@@ -6718,7 +6719,7 @@
       "is_excess": 1.04,
       "oos_n": 24,
       "oos_hit": 71.0,
-      "oos_excess": 1.97,
+      "oos_excess": 1.98,
       "is_mae": -8.43,
       "oos_mae": -3.83
      }
@@ -6737,12 +6738,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 39,
-        "hit": 59.0,
-        "median": 1.79,
-        "mean": 1.11,
-        "excess": 1.46,
-        "t": 1.17
+        "n": 40,
+        "hit": 57.0,
+        "median": 1.65,
+        "mean": 1.04,
+        "excess": 1.36,
+        "t": 1.11
        },
        "3M": {
         "n": 39,
@@ -6821,12 +6822,12 @@
         "2026-11-05"
        ],
        "1M": {
-        "n": 20,
-        "hit": 60.0,
-        "median": 2.3,
-        "mean": 2.22,
-        "excess": 1.99,
-        "t": 1.01
+        "n": 21,
+        "hit": 57.0,
+        "median": 1.79,
+        "mean": 2.03,
+        "excess": 1.78,
+        "t": 0.94
        },
        "3M": {
         "n": 20,
@@ -6855,7 +6856,7 @@
      "or_vrp_vix30_mtum": {
       "all": {
        "n": 62,
-       "days": 1152,
+       "days": 1153,
        "near_low_share": 0.421,
        "first": "2001-03-12",
        "last": "2026-10-14",
@@ -6880,7 +6881,7 @@
         "median": 5.29,
         "mean": 3.99,
         "excess": 2.27,
-        "t": 2.6,
+        "t": 2.61,
         "ci95": [
          0.26,
          4.38
@@ -6943,8 +6944,8 @@
       },
       "oos": {
        "n": 32,
-       "days": 670,
-       "near_low_share": 0.406,
+       "days": 671,
+       "near_low_share": 0.405,
        "first": "2014-10-15",
        "last": "2026-10-14",
        "last5": [
@@ -6967,10 +6968,10 @@
         "hit": 84.0,
         "median": 6.13,
         "mean": 5.44,
-        "excess": 1.71,
+        "excess": 1.72,
         "t": 1.82,
         "ci95": [
-         -0.33,
+         -0.32,
          3.84
         ]
        },
@@ -6994,8 +6995,8 @@
      "turning": {
       "all": {
        "n": 53,
-       "days": 683,
-       "near_low_share": 0.375,
+       "days": 684,
+       "near_low_share": 0.374,
        "first": "2001-01-30",
        "last": "2026-12-01",
        "last5": [
@@ -7018,7 +7019,7 @@
         "hit": 62.0,
         "median": 4.92,
         "mean": 2.65,
-        "excess": 2.38,
+        "excess": 2.39,
         "t": 2.28,
         "ci95": [
          0.24,
@@ -7082,8 +7083,8 @@
       },
       "oos": {
        "n": 27,
-       "days": 372,
-       "near_low_share": 0.395,
+       "days": 373,
+       "near_low_share": 0.394,
        "first": "2014-02-11",
        "last": "2026-12-01",
        "last5": [
@@ -7191,8 +7192,8 @@
          "hit": 68.0,
          "median": 5.23,
          "mean": 3.89,
-         "excess": 1.87,
-         "t": 1.44,
+         "excess": 1.88,
+         "t": 1.45,
          "ci95": [
           -0.74,
           4.12
@@ -7332,22 +7333,22 @@
       "hit": 68.0
      },
      "6M": {
-      "mean": 4.25,
+      "mean": 4.24,
       "hit": 71.0
      }
     },
     "snapshot": {
-     "date": "2026-12-04",
-     "px": 7297.1,
+     "date": "2026-12-07",
+     "px": 7222.5,
      "state": "Turning",
      "state_since": "2026-12-01",
-     "state_days": 4,
+     "state_days": 5,
      "turn_from": "Flush, not over",
-     "cap": 0.426,
-     "rec": 0.47,
+     "cap": 0.452,
+     "rec": 0.516,
      "rec_meaningful": true,
-     "cap_1d": 0.342,
-     "cap_5d": 0.468,
+     "cap_1d": 0.426,
+     "cap_5d": 0.434,
      "legs": [
       {
        "leg": "mtum_dd",
@@ -7365,13 +7366,13 @@
        "leg": "vix_level",
        "label": "VIX level (20 -> 45)",
        "weight": 0.199,
-       "value": 0.07
+       "value": 0.13
       },
       {
        "leg": "own_vol_pct",
        "label": "Own implied vol, 1y percentile (stress above 75th)",
        "weight": 0.178,
-       "value": 0.4
+       "value": 0.48
       }
      ],
      "tells": [
@@ -7385,13 +7386,13 @@
        "tell": "rv_down",
        "label": "Realized vol (10d) off its 20d peak (10% -> 40%)",
        "weight": 0.167,
-       "value": 0.0
+       "value": 0.49
       },
       {
        "tell": "vix_term_back",
        "label": "VIX/VIX3M back below 1 (1.03 -> 0.97)",
        "weight": 0.167,
-       "value": 1.0
+       "value": 0.88
       },
       {
        "tell": "reclaim_20",
@@ -7409,10 +7410,10 @@
        "tell": "putcall_off",
        "label": "Put/call (5d avg) off its 20d peak (5% -> 25%)",
        "weight": 0.167,
-       "value": 0.82
+       "value": 0.72
       }
      ],
-     "next_state": "Normal once the capitulation composite is below 0.23 (now 0.43) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.47) after that hold.",
+     "next_state": "Normal once the capitulation composite is below 0.23 (now 0.45) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.52) after that hold.",
      "armed": false,
      "entry_today": false,
      "entry_active_10d": true,
@@ -7420,7 +7421,7 @@
      "last_turn_from": "Flush, not over",
      "arm_thr": 0.33,
      "mode": "v2-turning",
-     "score": 0.426,
+     "score": 0.452,
      "cap_max": 1.0,
      "armed_new": false,
      "state_changed": false,
@@ -7441,11 +7442,11 @@
      "excess": 0.19
     },
     "1M": {
-     "n": 39,
-     "mean": 1.11,
-     "median": 1.79,
-     "hit": 59.0,
-     "excess": 0.44
+     "n": 40,
+     "mean": 1.04,
+     "median": 1.65,
+     "hit": 57.0,
+     "excess": 0.37
     },
     "3M": {
      "n": 39,
@@ -7459,7 +7460,7 @@
      "mean": 6.88,
      "median": 9.32,
      "hit": 69.0,
-     "excess": 2.63
+     "excess": 2.64
     },
     "t_3M": 2.14,
     "mae_mean": -7.29,
@@ -7514,9 +7515,9 @@
    "key": "NKY",
    "name": "Nikkei 225",
    "sample_start": "2001-01-04",
-   "sample_end": "2026-12-07",
-   "n_days": 6349,
-   "arm_thr": 0.45,
+   "sample_end": "2026-12-08",
+   "n_days": 6350,
+   "arm_thr": 0.452,
    "mode": "v2-turning",
    "low_conviction": false,
    "cap_keys": [
@@ -7530,31 +7531,31 @@
      "mean": 0.17,
      "median": 0.33,
      "hit": 55.0,
-     "n": 6344
+     "n": 6345
     },
     "1M": {
      "mean": 0.68,
-     "median": 1.0,
+     "median": 1.01,
      "hit": 58.0,
-     "n": 6328
+     "n": 6329
     },
     "3M": {
      "mean": 2.15,
      "median": 1.88,
      "hit": 57.0,
-     "n": 6286
+     "n": 6287
     },
     "6M": {
-     "mean": 4.51,
+     "mean": 4.5,
      "median": 3.28,
      "hit": 59.0,
-     "n": 6223
+     "n": 6224
     }
    },
    "snapshot": {
-    "date": "2026-12-07",
-    "px": 59658.0,
-    "score": 0.157,
+    "date": "2026-12-08",
+    "px": 59357.0,
+    "score": 0.126,
     "cap_max": 1.0,
     "on": [
      "dd<=-15%"
@@ -7575,10 +7576,10 @@
     "v1_armed": false,
     "state": "Turning",
     "state_since": "2026-11-30",
-    "state_days": 6,
+    "state_days": 7,
     "turn_from": "Capitulation building",
-    "cap": 0.157,
-    "rec": 0.549,
+    "cap": 0.126,
+    "rec": 0.378,
     "state_changed": false,
     "prev_state": "Turning"
    },
@@ -7614,7 +7615,7 @@
       "mean": 11.76,
       "median": 6.46,
       "hit": 63.0,
-      "excess": 7.25
+      "excess": 7.26
      },
      "t_3M": 1.54,
      "mae_mean": -6.53,
@@ -7652,7 +7653,7 @@
       "mean": 6.33,
       "median": 3.04,
       "hit": 61.0,
-      "excess": 1.82
+      "excess": 1.83
      },
      "t_3M": 2.27,
      "mae_mean": -7.5,
@@ -7690,7 +7691,7 @@
       "mean": 4.94,
       "median": 1.77,
       "hit": 55.0,
-      "excess": 0.43
+      "excess": 0.44
      },
      "t_3M": 1.79,
      "mae_mean": -8.4,
@@ -7728,7 +7729,7 @@
       "mean": 5.06,
       "median": 0.67,
       "hit": 57.0,
-      "excess": 0.55
+      "excess": 0.56
      },
      "t_3M": 2.33,
      "mae_mean": -7.65,
@@ -7766,7 +7767,7 @@
       "mean": 4.82,
       "median": 6.49,
       "hit": 65.0,
-      "excess": 0.31
+      "excess": 0.32
      },
      "t_3M": 1.99,
      "mae_mean": -7.7,
@@ -7786,11 +7787,11 @@
       "excess": 0.31
      },
      "1M": {
-      "n": 63,
-      "mean": 1.39,
-      "median": 1.31,
-      "hit": 60.0,
-      "excess": 0.71
+      "n": 64,
+      "mean": 1.42,
+      "median": 1.67,
+      "hit": 61.0,
+      "excess": 0.74
      },
      "3M": {
       "n": 63,
@@ -7804,7 +7805,7 @@
       "mean": 3.98,
       "median": 4.73,
       "hit": 65.0,
-      "excess": -0.53
+      "excess": -0.52
      },
      "t_3M": 1.48,
      "mae_mean": -8.38,
@@ -7824,11 +7825,11 @@
       "excess": -0.11
      },
      "1M": {
-      "n": 40,
-      "mean": 1.88,
-      "median": 2.28,
-      "hit": 65.0,
-      "excess": 1.2
+      "n": 41,
+      "mean": 1.91,
+      "median": 2.55,
+      "hit": 66.0,
+      "excess": 1.23
      },
      "3M": {
       "n": 40,
@@ -7842,7 +7843,7 @@
       "mean": 2.0,
       "median": 1.51,
       "hit": 57.0,
-      "excess": -2.51
+      "excess": -2.5
      },
      "t_3M": 0.36,
      "mae_mean": -8.99,
@@ -7882,7 +7883,7 @@
       "mean": 3.46,
       "median": 2.82,
       "hit": 60.0,
-      "excess": -1.05
+      "excess": -1.04
      },
      "t_3M": 0.96,
      "mae_mean": -7.75,
@@ -7919,7 +7920,7 @@
       "mean": 6.18,
       "median": 5.56,
       "hit": 58.0,
-      "excess": 1.67
+      "excess": 1.68
      },
      "t_3M": 2.51,
      "mae_mean": -5.7,
@@ -7956,7 +7957,7 @@
       "mean": 5.96,
       "median": 3.03,
       "hit": 60.0,
-      "excess": 1.45
+      "excess": 1.46
      },
      "t_3M": 1.37,
      "mae_mean": -6.08,
@@ -7976,11 +7977,11 @@
      "excess": -0.3
     },
     "1M": {
-     "n": 56,
-     "mean": 1.6,
-     "median": 2.57,
-     "hit": 66.0,
-     "excess": 0.92
+     "n": 57,
+     "mean": 1.63,
+     "median": 2.58,
+     "hit": 67.0,
+     "excess": 0.95
     },
     "3M": {
      "n": 56,
@@ -7994,7 +7995,7 @@
      "mean": 4.15,
      "median": 3.79,
      "hit": 65.0,
-     "excess": -0.36
+     "excess": -0.35
     },
     "t_3M": 1.25,
     "mae_mean": -8.71,
@@ -8033,7 +8034,7 @@
       "mean": 6.72,
       "median": 8.26,
       "hit": 58.0,
-      "excess": 2.21
+      "excess": 2.22
      },
      "t_3M": 1.54,
      "mae_mean": -5.89,
@@ -8071,7 +8072,7 @@
       "mean": 5.98,
       "median": 4.13,
       "hit": 54.0,
-      "excess": 1.47
+      "excess": 1.48
      },
      "t_3M": 1.88,
      "mae_mean": -5.7,
@@ -8110,7 +8111,7 @@
      "mean": 0.29,
      "median": -0.17,
      "hit": 50.0,
-     "excess": -4.22
+     "excess": -4.21
     },
     "t_3M": -0.28,
     "mae_mean": -10.07,
@@ -8149,7 +8150,7 @@
      "mean": 3.43,
      "median": 1.69,
      "hit": 55.0,
-     "excess": -1.08
+     "excess": -1.07
     },
     "t_3M": 0.82,
     "mae_mean": -8.02,
@@ -8274,9 +8275,9 @@
     "key": "NKY",
     "name": "Nikkei 225",
     "sample_start": "2001-01-04",
-    "sample_end": "2026-12-07",
-    "n_days": 6349,
-    "split_date": "2013-12-04",
+    "sample_end": "2026-12-08",
+    "n_days": 6350,
+    "split_date": "2013-12-05",
     "rationale": "Nikkei has no positioning series, so capitulation is price-and-vol: the strong-down trend score, RSI14 and VNKY's 1y percentile share the weight, drawdown confirms. US VIX and HY OAS were tested and do not help in-sample \u2014 Japan's 2001-13 bears were local. Nikkei is the weakest market for this read: Turning's 3M excess is positive but its 2001-13 record is poor (a 12-year bear with repeated false bottoms).",
     "rationale_recovery": "ONE recovery set for all indices, FIXED by reasoning and equal-weighted, not fitted: implied vol off its 20d peak and realized vol compressing (the fear is leaving the tape), VIX term structure back below one (the front is no longer bid), price back above the 20dma, the trend score turning up from strong-down, and the put/call ratio off its peak (US only). Turning = at least half of them on inside a capitulation episode (from a dip or from a flush; the card says which). Why fixed: with 5-16 flushed episodes per index per half a fitted set flipped with every change to the episode definition, and the pooled evidence is one-sided in time \u2014 in the long 2001-02 and 2008-09 bears no tell beat simply buying the flush, while in 2013-26 each of these cut the 63d drawdown by 3-7 points against the episode onset. MACD turn and the 2d rally gain nothing in either half; reclaim of the 50dma is right but ~30 days late; RSI divergence fires in a quarter of flushes; the Korea flow trigger fires in 3 flushes in 25 years.",
     "series_used": {
@@ -8287,22 +8288,22 @@
      "oas": "LF98OAS Index"
     },
     "thresholds": {
-     "t_build": 0.45,
-     "t_flush": 0.589,
+     "t_build": 0.452,
+     "t_flush": 0.59,
      "t_rec": 0.5,
-     "t_exit": 0.35,
+     "t_exit": 0.352,
      "t_rec_exit": 0.35,
      "is_lows": 17,
      "recall_build_is": 0.7647058823529411,
      "recall_flush_is": 0.47058823529411764,
-     "cap_pct_build_is": 0.1,
-     "cap_pct_flush_is": 0.05
+     "cap_pct_build_is": 0.1003,
+     "cap_pct_flush_is": 0.0503
     },
     "cap_weights": {
-     "trend_dn": 0.3038762692637578,
-     "rsi14": 0.2864816891876073,
-     "own_vol_pct": 0.26856567608580445,
-     "dd_1y": 0.14107636546283034
+     "trend_dn": 0.30473926029970466,
+     "rsi14": 0.2851002259208177,
+     "own_vol_pct": 0.2676865539036917,
+     "dd_1y": 0.14247395987578587
     },
     "rec_weights": {
      "iv_off_peak": 0.2,
@@ -8318,10 +8319,10 @@
       "starts": "2002-01-11",
       "is_": {
        "n_on": 507,
-       "lift": 1.75,
+       "lift": 1.76,
        "excess": 4.17,
        "on_off": 4.97,
-       "on_share": 0.1735,
+       "on_share": 0.1734,
        "on_off_1m": 0.92,
        "mae_on": -10.22,
        "mae_off": -7.12,
@@ -8331,7 +8332,7 @@
        "n_on": 188,
        "lift": 4.22,
        "excess": 5.42,
-       "on_off": 5.86,
+       "on_off": 5.85,
        "on_share": 0.0604,
        "on_off_1m": 4.24,
        "mae_on": -2.76,
@@ -8339,9 +8340,9 @@
        "mae_gain": 3.39
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "kept",
-      "weight": 0.304
+      "weight": 0.305
      },
      {
       "leg": "rsi14",
@@ -8362,7 +8363,7 @@
        "n_on": 65,
        "lift": 3.25,
        "excess": 5.76,
-       "on_off": 5.97,
+       "on_off": 5.96,
        "on_share": 0.0209,
        "on_off_1m": 2.11,
        "mae_on": -7.02,
@@ -8370,9 +8371,9 @@
        "mae_gain": -1.1
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "kept",
-      "weight": 0.286
+      "weight": 0.285
      },
      {
       "leg": "own_vol_pct",
@@ -8382,7 +8383,7 @@
        "n_on": 473,
        "lift": 1.69,
        "excess": 3.56,
-       "on_off": 4.01,
+       "on_off": 4.02,
        "on_share": 0.1548,
        "on_off_1m": 1.95,
        "mae_on": -7.41,
@@ -8392,18 +8393,18 @@
       "oos": {
        "n_on": 435,
        "lift": 2.49,
-       "excess": 3.97,
-       "on_off": 4.7,
+       "excess": 3.98,
+       "on_off": 4.71,
        "on_share": 0.1398,
-       "on_off_1m": 2.08,
+       "on_off_1m": 2.07,
        "mae_on": -5.04,
        "mae_off": -6.09,
        "mae_gain": 1.05
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "kept",
-      "weight": 0.269
+      "weight": 0.268
      },
      {
       "leg": "dd_1y",
@@ -8411,10 +8412,10 @@
       "starts": "2001-04-02",
       "is_": {
        "n_on": 1243,
-       "lift": 1.33,
+       "lift": 1.34,
        "excess": 2.02,
-       "on_off": 3.44,
-       "on_share": 0.399,
+       "on_off": 3.45,
+       "on_share": 0.3989,
        "on_off_1m": 1.05,
        "mae_on": -9.44,
        "mae_off": -7.08,
@@ -8423,18 +8424,18 @@
       "oos": {
        "n_on": 323,
        "lift": 2.83,
-       "excess": 3.54,
-       "on_off": 4.05,
+       "excess": 3.55,
+       "on_off": 4.04,
        "on_share": 0.1038,
-       "on_off_1m": 2.4,
+       "on_off_1m": 2.39,
        "mae_on": -4.17,
        "mae_off": -6.15,
        "mae_gain": 1.98
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "kept",
-      "weight": 0.141
+      "weight": 0.142
      },
      {
       "leg": "hy_oas_pct",
@@ -8445,7 +8446,7 @@
        "lift": 1.18,
        "excess": -0.31,
        "on_off": -0.54,
-       "on_share": 0.1525,
+       "on_share": 0.1524,
        "on_off_1m": -0.17,
        "mae_on": -14.35,
        "mae_off": -6.68,
@@ -8457,13 +8458,13 @@
        "excess": 1.84,
        "on_off": 2.3,
        "on_share": 0.1668,
-       "on_off_1m": 0.72,
+       "on_off_1m": 0.71,
        "mae_on": -7.29,
        "mae_off": -5.68,
        "mae_gain": -1.61
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "pruned: <= 0 in-sample",
       "weight": 0.0
      },
@@ -8494,8 +8495,8 @@
        "mae_gain": 2.2
       },
       "note": null,
-      "split": "2013-12-04",
-      "status": "pruned: no gain in combination (9.92 vs 11.39)",
+      "split": "2013-12-05",
+      "status": "pruned: no gain in combination (9.92 vs 11.25)",
       "weight": 0.0
      },
      {
@@ -8507,7 +8508,7 @@
        "lift": 1.43,
        "excess": -0.14,
        "on_off": -0.25,
-       "on_share": 0.0807,
+       "on_share": 0.0806,
        "on_off_1m": -0.94,
        "mae_on": -12.34,
        "mae_off": -7.25,
@@ -8525,7 +8526,7 @@
        "mae_gain": -1.43
       },
       "note": null,
-      "split": "2013-12-04",
+      "split": "2013-12-05",
       "status": "pruned: <= 0 in-sample",
       "weight": 0.0
      },
@@ -8537,7 +8538,7 @@
        "n_on": 106,
        "lift": 1.51,
        "excess": 4.09,
-       "on_off": 4.04,
+       "on_off": 4.05,
        "on_share": 0.0347,
        "on_off_1m": 2.83,
        "mae_on": -8.47,
@@ -8556,8 +8557,8 @@
        "mae_gain": 0.78
       },
       "note": null,
-      "split": "2013-12-04",
-      "status": "pruned: no gain in combination (9.00 vs 10.03)",
+      "split": "2013-12-05",
+      "status": "pruned: no gain in combination (8.89 vs 9.93)",
       "weight": 0.0
      },
      {
@@ -8571,21 +8572,21 @@
        },
        {
         "leg": "rsi14",
-        "obj": 8.47,
-        "excess": 4.85,
+        "obj": 8.78,
+        "excess": 5.0,
         "lift": 1.75
        },
        {
         "leg": "own_vol_pct",
-        "obj": 10.03,
-        "excess": 5.25,
-        "lift": 1.91
+        "obj": 9.93,
+        "excess": 5.23,
+        "lift": 1.9
        },
        {
         "leg": "dd_1y",
-        "obj": 11.39,
-        "excess": 5.88,
-        "lift": 1.94
+        "obj": 11.25,
+        "excess": 5.85,
+        "lift": 1.92
        }
       ]
      }
@@ -8990,7 +8991,7 @@
       "depth": -30.7,
       "rally_3m": 11.0,
       "rally_to_next": 11.0,
-      "cap_max_15d": 0.53,
+      "cap_max_15d": 0.54,
       "flushed": false,
       "caught": true,
       "lag_td": 5,
@@ -9006,7 +9007,7 @@
       "depth": -36.5,
       "rally_3m": 31.3,
       "rally_to_next": 46.7,
-      "cap_max_15d": 0.43,
+      "cap_max_15d": 0.44,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -9614,7 +9615,7 @@
       "depth": -13.2,
       "rally_3m": 41.7,
       "rally_to_next": 41.7,
-      "cap_max_15d": 0.34,
+      "cap_max_15d": 0.33,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -9658,12 +9659,12 @@
         "2026-11-06"
        ],
        "1M": {
-        "n": 32,
-        "hit": 72.0,
-        "median": 1.8,
-        "mean": 2.87,
-        "excess": 2.99,
-        "t": 2.3
+        "n": 33,
+        "hit": 73.0,
+        "median": 2.02,
+        "mean": 2.88,
+        "excess": 2.96,
+        "t": 2.35
        },
        "3M": {
         "n": 32,
@@ -9746,12 +9747,12 @@
         "2026-11-06"
        ],
        "1M": {
-        "n": 10,
-        "hit": 70.0,
-        "median": 1.91,
-        "mean": 2.93,
-        "excess": 2.48,
-        "t": 0.9
+        "n": 11,
+        "hit": 73.0,
+        "median": 2.55,
+        "mean": 2.97,
+        "excess": 2.43,
+        "t": 0.98
        },
        "3M": {
         "n": 10,
@@ -9914,8 +9915,8 @@
      "Turning": {
       "all": {
        "n": 37,
-       "days": 414,
-       "near_low_share": 0.502,
+       "days": 415,
+       "near_low_share": 0.501,
        "first": "2001-04-05",
        "last": "2026-11-30",
        "last5": [
@@ -10002,8 +10003,8 @@
       },
       "oos": {
        "n": 14,
-       "days": 146,
-       "near_low_share": 0.568,
+       "days": 147,
+       "near_low_share": 0.565,
        "first": "2014-10-29",
        "last": "2026-11-30",
        "last5": [
@@ -10328,8 +10329,8 @@
         "hit": 54.0,
         "median": 4.13,
         "mean": 5.98,
-        "excess": 3.93,
-        "t": 2.44
+        "excess": 3.94,
+        "t": 2.45
        },
        "mae_mean": -5.7,
        "mae_worst": -18.08
@@ -10400,11 +10401,11 @@
         "hit": 59.0,
         "median": 0.66,
         "mean": 1.95,
-        "excess": -1.08,
+        "excess": -1.07,
         "t": -0.62,
         "ci95": [
-         -4.13,
-         2.19
+         -4.12,
+         2.21
         ]
        },
        "6M": {
@@ -10412,8 +10413,8 @@
         "hit": 50.0,
         "median": 1.11,
         "mean": 6.62,
-        "excess": 0.37,
-        "t": 0.2
+        "excess": 0.38,
+        "t": 0.21
        },
        "mae_mean": -5.55,
        "mae_worst": -15.15
@@ -10459,7 +10460,7 @@
         "median": 3.73,
         "mean": 4.47,
         "excess": 2.89,
-        "t": 2.35
+        "t": 2.36
        },
        "mae_mean": -7.8,
        "mae_worst": -38.3
@@ -10537,7 +10538,7 @@
         "excess": 3.18,
         "t": 2.16,
         "ci95": [
-         0.64,
+         0.65,
          6.26
         ]
        },
@@ -10546,8 +10547,8 @@
         "hit": 88.0,
         "median": 9.9,
         "mean": 12.96,
-        "excess": 4.23,
-        "t": 2.54
+        "excess": 4.24,
+        "t": 2.55
        },
        "mae_mean": -5.08,
        "mae_worst": -24.58
@@ -10560,8 +10561,8 @@
      "turning": {
       "all": {
        "n": 37,
-       "days": 414,
-       "near_low_share": 0.502,
+       "days": 415,
+       "near_low_share": 0.501,
        "first": "2001-04-05",
        "last": "2026-11-30",
        "last5": [
@@ -10648,8 +10649,8 @@
       },
       "oos": {
        "n": 14,
-       "days": 146,
-       "near_low_share": 0.568,
+       "days": 147,
+       "near_low_share": 0.565,
        "first": "2014-10-29",
        "last": "2026-11-30",
        "last5": [
@@ -10866,46 +10867,46 @@
       "hit": 57.0
      },
      "6M": {
-      "mean": 4.51,
+      "mean": 4.5,
       "hit": 58.0
      }
     },
     "snapshot": {
-     "date": "2026-12-07",
-     "px": 59641.6,
+     "date": "2026-12-08",
+     "px": 59357.2,
      "state": "Turning",
      "state_since": "2026-11-30",
-     "state_days": 6,
+     "state_days": 7,
      "turn_from": "Capitulation building",
-     "cap": 0.157,
-     "rec": 0.549,
+     "cap": 0.126,
+     "rec": 0.378,
      "rec_meaningful": true,
-     "cap_1d": 0.086,
-     "cap_5d": 0.137,
+     "cap_1d": 0.179,
+     "cap_5d": 0.121,
      "legs": [
       {
        "leg": "trend_dn",
        "label": "Trend score strong-down (-0.2 -> -0.8)",
-       "weight": 0.304,
+       "weight": 0.305,
        "value": 0.0
       },
       {
        "leg": "rsi14",
        "label": "RSI14 daily (40 -> 20)",
-       "weight": 0.286,
+       "weight": 0.285,
        "value": 0.0
       },
       {
        "leg": "own_vol_pct",
        "label": "Own implied vol, 1y percentile (stress above 75th)",
-       "weight": 0.269,
-       "value": 0.25
+       "weight": 0.268,
+       "value": 0.13
       },
       {
        "leg": "dd_1y",
        "label": "Drawdown from 1y high (-5% -> -25%)",
-       "weight": 0.141,
-       "value": 0.63
+       "weight": 0.142,
+       "value": 0.65
       }
      ],
      "tells": [
@@ -10913,25 +10914,25 @@
        "tell": "iv_off_peak",
        "label": "Implied vol off its 20d peak (5% -> 30%)",
        "weight": 0.2,
-       "value": 0.28
+       "value": 0.16
       },
       {
        "tell": "rv_down",
        "label": "Realized vol (10d) off its 20d peak (10% -> 40%)",
        "weight": 0.2,
-       "value": 0.46
+       "value": 0.86
       },
       {
        "tell": "vix_term_back",
        "label": "VIX/VIX3M back below 1 (1.03 -> 0.97)",
        "weight": 0.2,
-       "value": 1.0
+       "value": 0.88
       },
       {
        "tell": "reclaim_20",
        "label": "Close above 20dma",
        "weight": 0.2,
-       "value": 1.0
+       "value": 0.0
       },
       {
        "tell": "trend_turn",
@@ -10940,15 +10941,15 @@
        "value": 0.0
       }
      ],
-     "next_state": "Normal once the capitulation composite is below 0.35 (now 0.16) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.55) after that hold.",
+     "next_state": "Normal once the capitulation composite is below 0.35 (now 0.13) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.38) after that hold.",
      "armed": false,
      "entry_today": false,
      "entry_active_10d": true,
      "last_entry": "2026-11-30",
      "last_turn_from": "Capitulation building",
-     "arm_thr": 0.45,
+     "arm_thr": 0.452,
      "mode": "v2-turning",
-     "score": 0.157,
+     "score": 0.126,
      "cap_max": 1.0,
      "armed_new": false,
      "state_changed": false,
@@ -10987,7 +10988,7 @@
      "mean": 5.98,
      "median": 4.13,
      "hit": 54.0,
-     "excess": 1.47
+     "excess": 1.48
     },
     "t_3M": 1.88,
     "mae_mean": -5.7,
@@ -11039,9 +11040,9 @@
    "key": "KOSPI2",
    "name": "KOSPI 200",
    "sample_start": "2001-01-02",
-   "sample_end": "2026-12-07",
-   "n_days": 6396,
-   "arm_thr": 0.355,
+   "sample_end": "2026-12-08",
+   "n_days": 6397,
+   "arm_thr": 0.356,
    "mode": "v2-turning",
    "low_conviction": false,
    "cap_keys": [
@@ -11058,31 +11059,31 @@
      "mean": 0.25,
      "median": 0.35,
      "hit": 55.0,
-     "n": 6391
+     "n": 6392
     },
     "1M": {
      "mean": 1.03,
      "median": 1.03,
      "hit": 58.0,
-     "n": 6375
+     "n": 6376
     },
     "3M": {
-     "mean": 3.34,
+     "mean": 3.33,
      "median": 2.34,
      "hit": 62.0,
-     "n": 6333
+     "n": 6334
     },
     "6M": {
      "mean": 7.37,
-     "median": 3.46,
+     "median": 3.45,
      "hit": 59.0,
-     "n": 6270
+     "n": 6271
     }
    },
    "snapshot": {
-    "date": "2026-12-07",
-    "px": 806.0,
-    "score": 0.652,
+    "date": "2026-12-08",
+    "px": 809.0,
+    "score": 0.637,
     "cap_max": 1.0,
     "on": [
      "dd<=-15%",
@@ -11091,10 +11092,6 @@
      "VKOSPI>40"
     ],
     "recent_events": [
-     {
-      "event": "Flow trigger",
-      "date": "2026-11-24"
-     },
      {
       "event": "MACD+ <200dma",
       "date": "2026-11-27"
@@ -11110,10 +11107,10 @@
     "v1_armed": true,
     "state": "Turning",
     "state_since": "2026-11-30",
-    "state_days": 6,
+    "state_days": 7,
     "turn_from": "Flush, not over",
-    "cap": 0.652,
-    "rec": 0.478,
+    "cap": 0.637,
+    "rec": 0.474,
     "state_changed": false,
     "prev_state": "Turning"
    },
@@ -11142,7 +11139,7 @@
       "mean": 12.67,
       "median": 8.4,
       "hit": 77.0,
-      "excess": 9.33
+      "excess": 9.34
      },
      "6M": {
       "n": 19,
@@ -11180,7 +11177,7 @@
       "mean": 10.29,
       "median": 8.66,
       "hit": 74.0,
-      "excess": 6.95
+      "excess": 6.96
      },
      "6M": {
       "n": 51,
@@ -11218,7 +11215,7 @@
       "mean": 10.26,
       "median": 8.35,
       "hit": 63.0,
-      "excess": 6.92
+      "excess": 6.93
      },
      "6M": {
       "n": 32,
@@ -11256,7 +11253,7 @@
       "mean": 7.06,
       "median": 3.65,
       "hit": 65.0,
-      "excess": 3.72
+      "excess": 3.73
      },
      "6M": {
       "n": 23,
@@ -11294,7 +11291,7 @@
       "mean": 6.59,
       "median": 4.64,
       "hit": 75.0,
-      "excess": 3.25
+      "excess": 3.26
      },
      "6M": {
       "n": 61,
@@ -11332,7 +11329,7 @@
       "mean": 5.78,
       "median": 3.01,
       "hit": 71.0,
-      "excess": 2.44
+      "excess": 2.45
      },
      "6M": {
       "n": 30,
@@ -11370,7 +11367,7 @@
       "mean": 5.6,
       "median": 4.34,
       "hit": 65.0,
-      "excess": 2.26
+      "excess": 2.27
      },
      "6M": {
       "n": 76,
@@ -11408,7 +11405,7 @@
       "mean": 5.49,
       "median": 5.61,
       "hit": 65.0,
-      "excess": 2.15
+      "excess": 2.16
      },
      "6M": {
       "n": 55,
@@ -11446,7 +11443,7 @@
       "mean": 5.09,
       "median": 4.3,
       "hit": 62.0,
-      "excess": 1.75
+      "excess": 1.76
      },
      "6M": {
       "n": 86,
@@ -11474,17 +11471,17 @@
      },
      "1M": {
       "n": 105,
-      "mean": 0.85,
+      "mean": 0.86,
       "median": 1.09,
       "hit": 63.0,
-      "excess": -0.18
+      "excess": -0.17
      },
      "3M": {
       "n": 103,
       "mean": 4.67,
       "median": 4.31,
       "hit": 63.0,
-      "excess": 1.33
+      "excess": 1.34
      },
      "6M": {
       "n": 103,
@@ -11522,7 +11519,7 @@
       "mean": 4.07,
       "median": 2.45,
       "hit": 57.0,
-      "excess": 0.73
+      "excess": 0.74
      },
      "6M": {
       "n": 42,
@@ -11560,7 +11557,7 @@
       "mean": 2.65,
       "median": 4.05,
       "hit": 72.0,
-      "excess": -0.69
+      "excess": -0.68
      },
      "6M": {
       "n": 18,
@@ -11588,17 +11585,17 @@
      },
      "1M": {
       "n": 32,
-      "mean": 1.65,
+      "mean": 1.66,
       "median": 1.98,
       "hit": 59.0,
-      "excess": 0.62
+      "excess": 0.63
      },
      "3M": {
       "n": 31,
       "mean": 1.41,
       "median": 1.87,
       "hit": 58.0,
-      "excess": -1.93
+      "excess": -1.92
      },
      "6M": {
       "n": 31,
@@ -11638,7 +11635,7 @@
       "mean": 4.08,
       "median": 7.21,
       "hit": 78.0,
-      "excess": 0.74
+      "excess": 0.75
      },
      "6M": {
       "n": 7,
@@ -11675,7 +11672,7 @@
       "mean": 2.57,
       "median": 2.88,
       "hit": 60.0,
-      "excess": -0.77
+      "excess": -0.76
      },
      "6M": {
       "n": 65,
@@ -11712,7 +11709,7 @@
       "mean": 2.34,
       "median": 2.13,
       "hit": 62.0,
-      "excess": -1.0
+      "excess": -0.99
      },
      "6M": {
       "n": 61,
@@ -11749,7 +11746,7 @@
       "mean": 3.17,
       "median": 2.51,
       "hit": 68.0,
-      "excess": -0.17
+      "excess": -0.16
      },
      "6M": {
       "n": 19,
@@ -11787,7 +11784,7 @@
      "mean": 9.07,
      "median": 6.08,
      "hit": 67.0,
-     "excess": 5.73
+     "excess": 5.74
     },
     "6M": {
      "n": 39,
@@ -11826,7 +11823,7 @@
       "mean": 3.74,
       "median": 3.16,
       "hit": 73.0,
-      "excess": 0.4
+      "excess": 0.41
      },
      "6M": {
       "n": 15,
@@ -11864,7 +11861,7 @@
       "mean": 4.82,
       "median": 2.71,
       "hit": 67.0,
-      "excess": 1.48
+      "excess": 1.49
      },
      "6M": {
       "n": 18,
@@ -11903,7 +11900,7 @@
      "mean": 14.3,
      "median": 10.42,
      "hit": 85.0,
-     "excess": 10.96
+     "excess": 10.97
     },
     "6M": {
      "n": 13,
@@ -11933,16 +11930,16 @@
     "1M": {
      "n": 43,
      "mean": 2.9,
-     "median": 2.88,
+     "median": 3.07,
      "hit": 67.0,
      "excess": 1.87
     },
     "3M": {
      "n": 41,
-     "mean": 6.52,
+     "mean": 6.53,
      "median": 3.7,
      "hit": 66.0,
-     "excess": 3.18
+     "excess": 3.2
     },
     "6M": {
      "n": 38,
@@ -11980,7 +11977,7 @@
      "mean": 3.73,
      "median": 8.24,
      "hit": 75.0,
-     "excess": 0.39
+     "excess": 0.4
     },
     "6M": {
      "n": 6,
@@ -12037,7 +12034,7 @@
      "flush",
      "flush",
      "flush",
-     "building",
+     "flush",
      "flush",
      "building",
      "flush",
@@ -12066,10 +12063,10 @@
     ],
     "mae_mean": -9.38,
     "mae_worst": -40.94,
-    "t_3M": 1.31,
+    "t_3M": 1.32,
     "ci95_3M": [
-     -3.57,
-     13.54
+     -3.72,
+     13.1
     ],
     "1M": {
      "n": 30,
@@ -12083,14 +12080,14 @@
      "mean": 9.61,
      "median": 5.44,
      "hit": 70.0,
-     "excess": 4.75
+     "excess": 4.78
     },
     "6M": {
      "n": 28,
      "mean": 17.06,
      "median": 11.31,
      "hit": 64.0,
-     "excess": 6.85
+     "excess": 6.88
     },
     "first": "2001-02-14",
     "last": "2026-11-30"
@@ -12099,8 +12096,8 @@
     "key": "KOSPI2",
     "name": "KOSPI 200",
     "sample_start": "2001-01-02",
-    "sample_end": "2026-12-07",
-    "n_days": 6396,
+    "sample_end": "2026-12-08",
+    "n_days": 6397,
     "split_date": "2013-11-25",
     "rationale": "Korea is read on its OWN tape, not global vol: the VKOSPI level, the one-day crash flush, RSI14 and the strong-down trend score share the weight; drawdown, VRP, KRW stress and the foreign-flow washout were candidates and add nothing to the mix. The VIX / HY OAS-led set was tried first and catches almost none of Korea's 10-15% local dips (2 of 13); the local set catches 5 of 13 and more of the deep lows at the same hit rate. The old flow trigger was tested as a recovery tell and fires in too few episodes to measure, so it is not in the composite.",
     "rationale_recovery": "ONE recovery set for all indices, FIXED by reasoning and equal-weighted, not fitted: implied vol off its 20d peak and realized vol compressing (the fear is leaving the tape), VIX term structure back below one (the front is no longer bid), price back above the 20dma, the trend score turning up from strong-down, and the put/call ratio off its peak (US only). Turning = at least half of them on inside a capitulation episode (from a dip or from a flush; the card says which). Why fixed: with 5-16 flushed episodes per index per half a fitted set flipped with every change to the episode definition, and the pooled evidence is one-sided in time \u2014 in the long 2001-02 and 2008-09 bears no tell beat simply buying the flush, while in 2013-26 each of these cut the 63d drawdown by 3-7 points against the episode onset. MACD turn and the 2d rally gain nothing in either half; reclaim of the 50dma is right but ~30 days late; RSI divergence fires in a quarter of flushes; the Korea flow trigger fires in 3 flushes in 25 years.",
@@ -12114,10 +12111,10 @@
      "flow": "KSFINET Index"
     },
     "thresholds": {
-     "t_build": 0.355,
-     "t_flush": 0.552,
+     "t_build": 0.356,
+     "t_flush": 0.553,
      "t_rec": 0.5,
-     "t_exit": 0.255,
+     "t_exit": 0.256,
      "t_rec_exit": 0.35,
      "is_lows": 17,
      "recall_build_is": 0.5882352941176471,
@@ -12126,9 +12123,9 @@
      "cap_pct_flush_is": 0.0501
     },
     "cap_weights": {
-     "vkospi_level": 0.3553787509016549,
-     "crash_1d": 0.34352473903507397,
-     "trend_dn": 0.3010965100632712
+     "vkospi_level": 0.3575038947837216,
+     "crash_1d": 0.3433750598083154,
+     "trend_dn": 0.299121045407963
     },
     "rec_weights": {
      "iv_off_peak": 0.2,
@@ -12154,20 +12151,20 @@
        "mae_gain": -2.22
       },
       "oos": {
-       "n_on": 207,
-       "lift": 2.67,
-       "excess": 1.62,
-       "on_off": 1.75,
-       "on_share": 0.066,
-       "on_off_1m": 2.89,
-       "mae_on": -14.16,
+       "n_on": 208,
+       "lift": 2.66,
+       "excess": 1.6,
+       "on_off": 1.73,
+       "on_share": 0.0663,
+       "on_off_1m": 2.85,
+       "mae_on": -14.24,
        "mae_off": -5.51,
-       "mae_gain": -8.65
+       "mae_gain": -8.73
       },
       "note": null,
       "split": "2013-11-25",
       "status": "kept",
-      "weight": 0.355
+      "weight": 0.358
      },
      {
       "leg": "crash_1d",
@@ -12185,20 +12182,20 @@
        "mae_gain": -2.6
       },
       "oos": {
-       "n_on": 139,
-       "lift": 3.21,
-       "excess": 2.17,
-       "on_off": 2.3,
-       "on_share": 0.0443,
-       "on_off_1m": 0.54,
-       "mae_on": -13.06,
+       "n_on": 140,
+       "lift": 3.19,
+       "excess": 2.04,
+       "on_off": 2.16,
+       "on_share": 0.0446,
+       "on_off_1m": 0.5,
+       "mae_on": -13.19,
        "mae_off": -5.76,
-       "mae_gain": -7.3
+       "mae_gain": -7.43
       },
       "note": null,
       "split": "2013-11-25",
       "status": "kept (minimum leg count)",
-      "weight": 0.344
+      "weight": 0.343
      },
      {
       "leg": "trend_dn",
@@ -12220,16 +12217,16 @@
        "lift": 2.74,
        "excess": 3.48,
        "on_off": 4.14,
-       "on_share": 0.1544,
-       "on_off_1m": 2.47,
+       "on_share": 0.1543,
+       "on_off_1m": 2.48,
        "mae_on": -4.85,
-       "mae_off": -6.31,
-       "mae_gain": 1.46
+       "mae_off": -6.32,
+       "mae_gain": 1.47
       },
       "note": null,
       "split": "2013-11-25",
       "status": "kept",
-      "weight": 0.301
+      "weight": 0.299
      },
      {
       "leg": "dd_1y",
@@ -12247,19 +12244,19 @@
        "mae_gain": -2.68
       },
       "oos": {
-       "n_on": 595,
+       "n_on": 596,
        "lift": 2.67,
-       "excess": 0.03,
-       "on_off": 0.06,
-       "on_share": 0.1898,
-       "on_off_1m": 1.3,
-       "mae_on": -7.06,
+       "excess": -0.01,
+       "on_off": 0.01,
+       "on_share": 0.1901,
+       "on_off_1m": 1.29,
+       "mae_on": -7.1,
        "mae_off": -5.86,
-       "mae_gain": -1.2
+       "mae_gain": -1.24
       },
       "note": null,
       "split": "2013-11-25",
-      "status": "pruned: redundant with vkospi_level (r=0.76)",
+      "status": "pruned: adds nothing out of sample",
       "weight": 0.0
      },
      {
@@ -12280,13 +12277,13 @@
       "oos": {
        "n_on": 350,
        "lift": 3.01,
-       "excess": -0.92,
-       "on_off": -1.02,
+       "excess": -0.85,
+       "on_off": -0.93,
        "on_share": 0.1116,
        "on_off_1m": 2.43,
        "mae_on": -9.7,
-       "mae_off": -5.63,
-       "mae_gain": -4.07
+       "mae_off": -5.64,
+       "mae_gain": -4.06
       },
       "note": null,
       "split": "2013-11-25",
@@ -12311,17 +12308,17 @@
       "oos": {
        "n_on": 410,
        "lift": 1.09,
-       "excess": 1.0,
-       "on_off": 1.17,
-       "on_share": 0.1308,
+       "excess": 1.01,
+       "on_off": 1.18,
+       "on_share": 0.1307,
        "on_off_1m": -0.59,
        "mae_on": -6.89,
-       "mae_off": -5.96,
-       "mae_gain": -0.93
+       "mae_off": -5.97,
+       "mae_gain": -0.92
       },
       "note": null,
       "split": "2013-11-25",
-      "status": "pruned: no gain in combination (17.83 vs 17.78)",
+      "status": "pruned: no gain in combination (17.83 vs 17.62)",
       "weight": 0.0
      },
      {
@@ -12342,17 +12339,17 @@
       "oos": {
        "n_on": 599,
        "lift": 1.88,
-       "excess": 2.8,
-       "on_off": 3.48,
-       "on_share": 0.1911,
+       "excess": 2.84,
+       "on_off": 3.54,
+       "on_share": 0.191,
        "on_off_1m": 0.78,
        "mae_on": -8.16,
-       "mae_off": -5.59,
-       "mae_gain": -2.57
+       "mae_off": -5.6,
+       "mae_gain": -2.56
       },
       "note": null,
       "split": "2013-11-25",
-      "status": "pruned: no gain in combination (15.25 vs 17.78)",
+      "status": "pruned: no gain in combination (15.25 vs 17.62)",
       "weight": 0.0
      },
      {
@@ -12376,14 +12373,14 @@
        "excess": 4.24,
        "on_off": 4.41,
        "on_share": 0.0351,
-       "on_off_1m": 2.91,
+       "on_off_1m": 2.92,
        "mae_on": -4.24,
-       "mae_off": -6.15,
-       "mae_gain": 1.91
+       "mae_off": -6.16,
+       "mae_gain": 1.92
       },
       "note": null,
       "split": "2013-11-25",
-      "status": "pruned: no gain in combination (16.27 vs 17.78)",
+      "status": "pruned: no gain in combination (16.27 vs 17.62)",
       "weight": 0.0
      },
      {
@@ -12404,13 +12401,13 @@
       "oos": {
        "n_on": 103,
        "lift": 1.96,
-       "excess": 4.8,
-       "on_off": 4.98,
-       "on_share": 0.0329,
+       "excess": 4.85,
+       "on_off": 5.03,
+       "on_share": 0.0328,
        "on_off_1m": 3.43,
        "mae_on": -7.52,
-       "mae_off": -6.03,
-       "mae_gain": -1.49
+       "mae_off": -6.04,
+       "mae_gain": -1.48
       },
       "note": null,
       "split": "2013-11-25",
@@ -12428,15 +12425,15 @@
        },
        {
         "leg": "crash_1d",
-        "obj": 12.96,
-        "excess": 6.88,
-        "lift": 1.88
+        "obj": 12.78,
+        "excess": 6.87,
+        "lift": 1.86
        },
        {
         "leg": "trend_dn",
-        "obj": 17.78,
-        "excess": 8.67,
-        "lift": 2.05
+        "obj": 17.62,
+        "excess": 8.7,
+        "lift": 2.03
        }
       ]
      }
@@ -12450,7 +12447,7 @@
        "n_fired": 8,
        "fire_share": 0.57,
        "timed_share": 0.5,
-       "lift": 1.42,
+       "lift": 1.4,
        "mae_on": -10.1,
        "mae_flush": -12.68,
        "mae_gain": 2.58,
@@ -12464,12 +12461,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.6,
-       "lift": 1.54,
+       "lift": 1.53,
        "mae_on": -4.37,
        "mae_flush": -3.9,
        "mae_gain": -0.48,
-       "exc_on": 8.57,
-       "exc_flush": 10.21,
+       "exc_on": 8.59,
+       "exc_flush": 10.23,
        "false_over": 0.4,
        "lag_median": 6.0
       },
@@ -12484,12 +12481,12 @@
        "n_fired": 14,
        "fire_share": 1.0,
        "timed_share": 0.36,
-       "lift": 1.01,
+       "lift": 1.0,
        "mae_on": -13.47,
-       "mae_flush": -11.0,
-       "mae_gain": -2.47,
+       "mae_flush": -10.07,
+       "mae_gain": -3.4,
        "exc_on": -1.09,
-       "exc_flush": -1.04,
+       "exc_flush": 0.68,
        "false_over": 0.79,
        "lag_median": 10.0
       },
@@ -12498,12 +12495,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.6,
-       "lift": 1.54,
+       "lift": 1.53,
        "mae_on": -3.46,
        "mae_flush": -3.9,
        "mae_gain": 0.44,
-       "exc_on": 8.35,
-       "exc_flush": 10.21,
+       "exc_on": 8.37,
+       "exc_flush": 10.23,
        "false_over": 0.3,
        "lag_median": 12.0
       },
@@ -12517,14 +12514,14 @@
        "n_ep": 14,
        "n_fired": 14,
        "fire_share": 1.0,
-       "timed_share": 0.36,
-       "lift": 1.01,
-       "mae_on": -14.93,
-       "mae_flush": -11.0,
-       "mae_gain": -3.93,
-       "exc_on": -2.41,
-       "exc_flush": -1.04,
-       "false_over": 0.79,
+       "timed_share": 0.43,
+       "lift": 1.2,
+       "mae_on": -13.98,
+       "mae_flush": -10.07,
+       "mae_gain": -3.91,
+       "exc_on": -0.34,
+       "exc_flush": 0.68,
+       "false_over": 0.71,
        "lag_median": 14.0
       },
       "oos": {
@@ -12532,12 +12529,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.5,
-       "lift": 1.28,
+       "lift": 1.27,
        "mae_on": -3.91,
        "mae_flush": -3.9,
        "mae_gain": -0.01,
-       "exc_on": 8.6,
-       "exc_flush": 10.21,
+       "exc_on": 8.62,
+       "exc_flush": 10.23,
        "false_over": 0.3,
        "lag_median": 10.5
       },
@@ -12552,7 +12549,7 @@
        "n_fired": 4,
        "fire_share": 0.29,
        "timed_share": 0.25,
-       "lift": 0.71,
+       "lift": 0.7,
        "mae_on": -23.28,
        "mae_flush": -19.35,
        "mae_gain": -3.93,
@@ -12566,7 +12563,7 @@
        "n_fired": 5,
        "fire_share": 0.5,
        "timed_share": 0.6,
-       "lift": 1.54,
+       "lift": 1.53,
        "mae_on": -4.29,
        "mae_flush": -8.28,
        "mae_gain": 4.0,
@@ -12586,7 +12583,7 @@
        "n_fired": 11,
        "fire_share": 0.79,
        "timed_share": 0.09,
-       "lift": 0.26,
+       "lift": 0.25,
        "mae_on": -11.27,
        "mae_flush": -10.88,
        "mae_gain": -0.39,
@@ -12600,12 +12597,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.5,
-       "lift": 1.28,
+       "lift": 1.27,
        "mae_on": -2.22,
        "mae_flush": -3.9,
        "mae_gain": 1.67,
-       "exc_on": 8.76,
-       "exc_flush": 10.21,
+       "exc_on": 8.78,
+       "exc_flush": 10.23,
        "false_over": 0.3,
        "lag_median": 2.5
       },
@@ -12619,14 +12616,14 @@
        "n_ep": 14,
        "n_fired": 14,
        "fire_share": 1.0,
-       "timed_share": 0.29,
-       "lift": 0.81,
-       "mae_on": -12.67,
-       "mae_flush": -11.0,
+       "timed_share": 0.36,
+       "lift": 1.0,
+       "mae_on": -11.74,
+       "mae_flush": -10.07,
        "mae_gain": -1.67,
-       "exc_on": -1.62,
-       "exc_flush": -1.04,
-       "false_over": 0.79,
+       "exc_on": 0.74,
+       "exc_flush": 0.68,
+       "false_over": 0.71,
        "lag_median": 5.0
       },
       "oos": {
@@ -12634,12 +12631,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.5,
-       "lift": 1.28,
+       "lift": 1.27,
        "mae_on": -5.37,
        "mae_flush": -3.9,
        "mae_gain": -1.47,
-       "exc_on": 8.22,
-       "exc_flush": 10.21,
+       "exc_on": 8.25,
+       "exc_flush": 10.23,
        "false_over": 0.4,
        "lag_median": 4.0
       },
@@ -12654,7 +12651,7 @@
        "n_fired": 11,
        "fire_share": 0.79,
        "timed_share": 0.45,
-       "lift": 1.29,
+       "lift": 1.27,
        "mae_on": -14.6,
        "mae_flush": -11.42,
        "mae_gain": -3.18,
@@ -12672,8 +12669,8 @@
        "mae_on": -2.26,
        "mae_flush": -5.37,
        "mae_gain": 3.12,
-       "exc_on": 7.1,
-       "exc_flush": 11.34,
+       "exc_on": 7.13,
+       "exc_flush": 11.37,
        "false_over": 0.29,
        "lag_median": 23.0
       },
@@ -12695,12 +12692,12 @@
        "n_fired": 3,
        "fire_share": 0.3,
        "timed_share": 0.67,
-       "lift": 1.71,
+       "lift": 1.7,
        "mae_on": -7.8,
        "mae_flush": -7.75,
        "mae_gain": -0.04,
-       "exc_on": -9.28,
-       "exc_flush": 19.71,
+       "exc_on": -9.21,
+       "exc_flush": 19.77,
        "false_over": 0.33,
        "lag_median": 28.0
       },
@@ -12715,13 +12712,13 @@
        "n_fired": 14,
        "fire_share": 1.0,
        "timed_share": 0.21,
-       "lift": 0.61,
-       "mae_on": -11.57,
-       "mae_flush": -11.0,
-       "mae_gain": -0.58,
-       "exc_on": -2.46,
-       "exc_flush": -1.04,
-       "false_over": 0.79,
+       "lift": 0.6,
+       "mae_on": -10.73,
+       "mae_flush": -10.07,
+       "mae_gain": -0.66,
+       "exc_on": -1.3,
+       "exc_flush": 0.68,
+       "false_over": 0.71,
        "lag_median": 3.0
       },
       "oos": {
@@ -12729,12 +12726,12 @@
        "n_fired": 10,
        "fire_share": 1.0,
        "timed_share": 0.5,
-       "lift": 1.28,
+       "lift": 1.27,
        "mae_on": -2.34,
        "mae_flush": -3.9,
        "mae_gain": 1.56,
-       "exc_on": 10.06,
-       "exc_flush": 10.21,
+       "exc_on": 10.08,
+       "exc_flush": 10.23,
        "false_over": 0.4,
        "lag_median": 4.0
       },
@@ -12749,12 +12746,12 @@
        "n_fired": 13,
        "fire_share": 0.93,
        "timed_share": 0.31,
-       "lift": 0.87,
+       "lift": 0.86,
        "mae_on": -12.0,
-       "mae_flush": -11.77,
-       "mae_gain": -0.23,
+       "mae_flush": -10.78,
+       "mae_gain": -1.22,
        "exc_on": -2.79,
-       "exc_flush": -2.92,
+       "exc_flush": -1.06,
        "false_over": 0.77,
        "lag_median": 4.0
       },
@@ -12763,12 +12760,12 @@
        "n_fired": 7,
        "fire_share": 0.7,
        "timed_share": 0.43,
-       "lift": 1.1,
+       "lift": 1.09,
        "mae_on": -6.6,
        "mae_flush": -5.79,
        "mae_gain": -0.81,
-       "exc_on": 9.84,
-       "exc_flush": 10.75,
+       "exc_on": 9.87,
+       "exc_flush": 10.78,
        "false_over": 0.57,
        "lag_median": 9.0
       },
@@ -12783,7 +12780,7 @@
        "n_fired": 9,
        "fire_share": 0.64,
        "timed_share": 0.56,
-       "lift": 1.57,
+       "lift": 1.56,
        "mae_on": -7.6,
        "mae_flush": -10.24,
        "mae_gain": 2.64,
@@ -12801,8 +12798,8 @@
        "mae_on": -0.76,
        "mae_flush": -3.55,
        "mae_gain": 2.79,
-       "exc_on": 12.2,
-       "exc_flush": 14.42,
+       "exc_on": 12.23,
+       "exc_flush": 14.45,
        "false_over": 0.0,
        "lag_median": 16.0
       },
@@ -12817,14 +12814,14 @@
        "n_fired": 6,
        "fire_share": 0.43,
        "timed_share": 0.33,
-       "lift": 0.94,
+       "lift": 0.93,
        "mae_on": -11.53,
-       "mae_flush": -13.73,
-       "mae_gain": 2.2,
+       "mae_flush": -11.57,
+       "mae_gain": 0.04,
        "exc_on": 5.31,
-       "exc_flush": -1.78,
+       "exc_flush": 2.24,
        "false_over": 0.5,
-       "lag_median": 17.5
+       "lag_median": 17.0
       },
       "oos": {
        "n_ep": 10,
@@ -12857,7 +12854,7 @@
      {
       "rec_max_30d": 0.56,
       "state_at_low": "Normal",
-      "deepest_state": "Capitulation building",
+      "deepest_state": "Normal",
       "date": "2001-07-23",
       "low": 64.8,
       "depth": -18.4,
@@ -12911,7 +12908,7 @@
       "depth": -37.7,
       "rally_3m": 27.5,
       "rally_to_next": 27.5,
-      "cap_max_15d": 0.72,
+      "cap_max_15d": 0.73,
       "flushed": true,
       "caught": true,
       "lag_td": 21,
@@ -12952,7 +12949,7 @@
      },
      {
       "rec_max_30d": 0.76,
-      "state_at_low": "Capitulation building",
+      "state_at_low": "Flush, not over",
       "deepest_state": "Turning",
       "date": "2004-05-17",
       "low": 94.0,
@@ -12960,7 +12957,7 @@
       "rally_3m": 12.5,
       "rally_to_next": 12.5,
       "cap_max_15d": 0.55,
-      "flushed": false,
+      "flushed": true,
       "caught": true,
       "lag_td": 8,
       "turn_date": "2004-05-28",
@@ -13231,7 +13228,7 @@
       "depth": -17.4,
       "rally_3m": 13.5,
       "rally_to_next": 13.5,
-      "cap_max_15d": 0.16,
+      "cap_max_15d": 0.15,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -13295,7 +13292,7 @@
       "depth": -18.7,
       "rally_3m": 13.9,
       "rally_to_next": 13.9,
-      "cap_max_15d": 0.41,
+      "cap_max_15d": 0.4,
       "flushed": false,
       "caught": true,
       "lag_td": 11,
@@ -13455,7 +13452,7 @@
       "depth": -12.9,
       "rally_3m": 18.0,
       "rally_to_next": 30.4,
-      "cap_max_15d": 0.29,
+      "cap_max_15d": 0.28,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -13566,9 +13563,9 @@
     "states": {
      "Capitulation building": {
       "all": {
-       "n": 21,
-       "days": 257,
-       "near_low_share": 0.506,
+       "n": 19,
+       "days": 244,
+       "near_low_share": 0.5,
        "first": "2001-03-12",
        "last": "2026-10-12",
        "last5": [
@@ -13579,40 +13576,40 @@
         "2026-10-12"
        ],
        "1M": {
-        "n": 21,
-        "hit": 52.0,
-        "median": 0.06,
-        "mean": -0.04,
-        "excess": -0.94,
-        "t": -0.52
+        "n": 19,
+        "hit": 53.0,
+        "median": 1.49,
+        "mean": 0.41,
+        "excess": -0.42,
+        "t": -0.22
        },
        "3M": {
-        "n": 20,
-        "hit": 60.0,
-        "median": 8.41,
-        "mean": 3.86,
-        "excess": 0.55,
-        "t": 0.21,
+        "n": 18,
+        "hit": 56.0,
+        "median": 6.39,
+        "mean": 2.71,
+        "excess": -0.21,
+        "t": -0.07,
         "ci95": [
-         -4.84,
-         5.95
+         -6.16,
+         5.34
         ]
        },
        "6M": {
-        "n": 20,
-        "hit": 60.0,
-        "median": 6.07,
-        "mean": 11.91,
-        "excess": 3.37,
-        "t": 0.95
+        "n": 18,
+        "hit": 56.0,
+        "median": 5.77,
+        "mean": 9.46,
+        "excess": 1.65,
+        "t": 0.46
        },
-       "mae_mean": -9.12,
+       "mae_mean": -9.17,
        "mae_worst": -32.32
       },
       "is": {
-       "n": 13,
-       "days": 174,
-       "near_low_share": 0.575,
+       "n": 11,
+       "days": 161,
+       "near_low_share": 0.571,
        "first": "2001-03-12",
        "last": "2011-11-10",
        "last5": [
@@ -13623,34 +13620,34 @@
         "2011-11-10"
        ],
        "1M": {
-        "n": 13,
-        "hit": 54.0,
-        "median": 0.06,
-        "mean": 0.65,
-        "excess": 0.1,
-        "t": 0.05
+        "n": 11,
+        "hit": 55.0,
+        "median": 1.49,
+        "mean": 1.55,
+        "excess": 1.19,
+        "t": 0.55
        },
        "3M": {
-        "n": 13,
-        "hit": 54.0,
-        "median": 8.35,
-        "mean": -0.02,
-        "excess": -2.23,
-        "t": -0.61,
+        "n": 11,
+        "hit": 45.0,
+        "median": -5.85,
+        "mean": -2.59,
+        "excess": -3.98,
+        "t": -0.97,
         "ci95": [
-         -8.67,
-         5.01
+         -11.18,
+         4.28
         ]
        },
        "6M": {
-        "n": 13,
-        "hit": 46.0,
-        "median": -1.97,
-        "mean": 4.19,
-        "excess": -0.64,
-        "t": -0.14
+        "n": 11,
+        "hit": 36.0,
+        "median": -2.92,
+        "mean": -1.23,
+        "excess": -4.18,
+        "t": -0.99
        },
-       "mae_mean": -10.89,
+       "mae_mean": -11.3,
        "mae_worst": -32.32
       },
       "oos": {
@@ -13682,8 +13679,8 @@
         "excess": 5.71,
         "t": 2.26,
         "ci95": [
-         1.31,
-         10.06
+         1.38,
+         10.03
         ]
        },
        "6M": {
@@ -13701,8 +13698,8 @@
      "Flush, not over": {
       "all": {
        "n": 21,
-       "days": 370,
-       "near_low_share": 0.562,
+       "days": 375,
+       "near_low_share": 0.565,
        "first": "2001-01-10",
        "last": "2026-10-13",
        "last5": [
@@ -13716,37 +13713,37 @@
         "n": 21,
         "hit": 81.0,
         "median": 6.2,
-        "mean": 4.81,
-        "excess": 3.31,
-        "t": 1.9
+        "mean": 5.35,
+        "excess": 3.84,
+        "t": 2.11
        },
        "3M": {
         "n": 20,
         "hit": 85.0,
         "median": 11.88,
-        "mean": 16.67,
-        "excess": 11.06,
-        "t": 2.5,
+        "mean": 16.81,
+        "excess": 11.23,
+        "t": 2.51,
         "ci95": [
-         1.23,
-         21.3
+         1.6,
+         20.22
         ]
        },
        "6M": {
-        "n": 19,
-        "hit": 84.0,
-        "median": 23.16,
-        "mean": 23.73,
-        "excess": 12.61,
-        "t": 2.65
+        "n": 20,
+        "hit": 80.0,
+        "median": 22.23,
+        "mean": 20.75,
+        "excess": 9.53,
+        "t": 1.72
        },
-       "mae_mean": -7.63,
+       "mae_mean": -7.24,
        "mae_worst": -32.73
       },
       "is": {
        "n": 14,
-       "days": 229,
-       "near_low_share": 0.507,
+       "days": 234,
+       "near_low_share": 0.513,
        "first": "2001-01-10",
        "last": "2011-09-22",
        "last5": [
@@ -13759,32 +13756,32 @@
        "1M": {
         "n": 14,
         "hit": 93.0,
-        "median": 6.83,
-        "mean": 6.35,
-        "excess": 5.66,
-        "t": 2.82
+        "median": 6.88,
+        "mean": 7.16,
+        "excess": 6.46,
+        "t": 3.1
        },
        "3M": {
         "n": 14,
         "hit": 86.0,
         "median": 11.88,
-        "mean": 12.88,
-        "excess": 9.95,
-        "t": 2.75,
+        "mean": 13.09,
+        "excess": 10.16,
+        "t": 2.74,
         "ci95": [
-         2.37,
-         16.56
+         2.69,
+         17.38
         ]
        },
        "6M": {
         "n": 14,
         "hit": 79.0,
-        "median": 14.94,
-        "mean": 21.22,
-        "excess": 15.18,
-        "t": 2.46
+        "median": 18.39,
+        "mean": 21.34,
+        "excess": 15.3,
+        "t": 2.51
        },
-       "mae_mean": -6.37,
+       "mae_mean": -5.82,
        "mae_worst": -31.13
       },
       "oos": {
@@ -13805,7 +13802,7 @@
         "hit": 57.0,
         "median": 4.46,
         "mean": 1.73,
-        "excess": -1.39,
+        "excess": -1.4,
         "t": -0.51
        },
        "3M": {
@@ -13813,20 +13810,20 @@
         "hit": 83.0,
         "median": 24.01,
         "mean": 25.5,
-        "excess": 13.63,
-        "t": 1.05,
+        "excess": 13.74,
+        "t": 1.06,
         "ci95": [
-         -15.29,
-         38.82
+         -15.18,
+         37.5
         ]
        },
        "6M": {
-        "n": 5,
-        "hit": 100.0,
-        "median": 26.99,
-        "mean": 30.77,
-        "excess": 5.43,
-        "t": 1.11
+        "n": 6,
+        "hit": 83.0,
+        "median": 25.07,
+        "mean": 19.37,
+        "excess": -3.95,
+        "t": -0.38
        },
        "mae_mean": -10.56,
        "mae_worst": -32.73
@@ -13836,7 +13833,7 @@
       "all": {
        "n": 31,
        "days": 410,
-       "near_low_share": 0.393,
+       "near_low_share": 0.395,
        "first": "2001-02-14",
        "last": "2026-11-30",
        "last5": [
@@ -13859,11 +13856,11 @@
         "hit": 70.0,
         "median": 5.44,
         "mean": 9.61,
-        "excess": 4.75,
-        "t": 1.31,
+        "excess": 4.78,
+        "t": 1.32,
         "ci95": [
-         -3.57,
-         13.54
+         -3.72,
+         13.1
         ]
        },
        "6M": {
@@ -13871,8 +13868,8 @@
         "hit": 64.0,
         "median": 11.31,
         "mean": 17.06,
-        "excess": 6.85,
-        "t": 2.11
+        "excess": 6.88,
+        "t": 2.12
        },
        "mae_mean": -9.38,
        "mae_worst": -40.94
@@ -13906,8 +13903,8 @@
         "excess": 5.1,
         "t": 1.28,
         "ci95": [
-         -4.96,
-         12.99
+         -4.51,
+         13.15
         ]
        },
        "6M": {
@@ -13924,7 +13921,7 @@
       "oos": {
        "n": 14,
        "days": 211,
-       "near_low_share": 0.332,
+       "near_low_share": 0.336,
        "first": "2015-09-08",
        "last": "2026-11-30",
        "last5": [
@@ -13939,7 +13936,7 @@
         "hit": 69.0,
         "median": 5.19,
         "mean": 1.6,
-        "excess": -0.48,
+        "excess": -0.49,
         "t": -0.17
        },
        "3M": {
@@ -13947,11 +13944,11 @@
         "hit": 69.0,
         "median": 7.71,
         "mean": 12.61,
-        "excess": 4.31,
-        "t": 0.64,
+        "excess": 4.37,
+        "t": 0.65,
         "ci95": [
-         -11.37,
-         18.9
+         -10.47,
+         19.05
         ]
        },
        "6M": {
@@ -13959,15 +13956,15 @@
         "hit": 73.0,
         "median": 22.69,
         "mean": 28.18,
-        "excess": 9.27,
-        "t": 2.76
+        "excess": 9.36,
+        "t": 2.79
        },
        "mae_mean": -9.58,
        "mae_worst": -40.94
       },
       "by_origin": {
        "from_flush": {
-        "n": 20,
+        "n": 21,
         "first": "2001-02-14",
         "last": "2026-11-30",
         "last5": [
@@ -13978,39 +13975,39 @@
          "2026-11-30"
         ],
         "1M": {
-         "n": 19,
-         "hit": 63.0,
-         "median": 5.55,
-         "mean": 1.66,
-         "excess": -0.1,
-         "t": -0.05
+         "n": 20,
+         "hit": 60.0,
+         "median": 5.37,
+         "mean": 1.29,
+         "excess": -0.42,
+         "t": -0.19
         },
         "3M": {
-         "n": 19,
-         "hit": 74.0,
-         "median": 11.72,
-         "mean": 13.94,
-         "excess": 7.17,
-         "t": 1.37,
+         "n": 20,
+         "hit": 70.0,
+         "median": 8.75,
+         "mean": 13.1,
+         "excess": 6.57,
+         "t": 1.31,
          "ci95": [
-          -4.78,
-          18.33
+          -5.14,
+          17.71
          ]
         },
         "6M": {
-         "n": 17,
-         "hit": 71.0,
-         "median": 17.24,
-         "mean": 21.22,
-         "excess": 8.52,
-         "t": 1.88
+         "n": 18,
+         "hit": 72.0,
+         "median": 17.06,
+         "mean": 20.39,
+         "excess": 8.06,
+         "t": 1.87
         },
-        "mae_mean": -10.12,
+        "mae_mean": -10.21,
         "mae_worst": -40.94
        },
        "from_building": {
-        "n": 11,
-        "first": "2004-05-28",
+        "n": 10,
+        "first": "2007-12-04",
         "last": "2025-11-13",
         "last5": [
          "2018-11-08",
@@ -14020,34 +14017,34 @@
          "2025-11-13"
         ],
         "1M": {
-         "n": 11,
-         "hit": 45.0,
-         "median": -0.12,
-         "mean": 1.37,
-         "excess": 1.18,
-         "t": 0.55
+         "n": 10,
+         "hit": 50.0,
+         "median": 2.08,
+         "mean": 2.07,
+         "excess": 1.94,
+         "t": 0.87
         },
         "3M": {
-         "n": 11,
-         "hit": 64.0,
-         "median": 4.73,
-         "mean": 2.15,
-         "excess": 0.59,
-         "t": 0.15,
+         "n": 10,
+         "hit": 70.0,
+         "median": 4.92,
+         "mean": 2.64,
+         "excess": 1.22,
+         "t": 0.28,
          "ci95": [
-          -7.19,
-          7.4
+          -7.26,
+          8.67
          ]
         },
         "6M": {
-         "n": 11,
-         "hit": 55.0,
-         "median": 0.2,
-         "mean": 10.64,
-         "excess": 4.25,
-         "t": 0.93
+         "n": 10,
+         "hit": 50.0,
+         "median": -0.37,
+         "mean": 11.06,
+         "excess": 4.77,
+         "t": 0.95
         },
-        "mae_mean": -8.09,
+        "mae_mean": -7.71,
         "mae_worst": -32.49
        }
       },
@@ -14090,7 +14087,7 @@
        "flush",
        "flush",
        "flush",
-       "building",
+       "flush",
        "flush",
        "building",
        "flush",
@@ -14125,7 +14122,7 @@
      "deep_total": 32,
      "deep_caught_oos": 8,
      "deep_total_oos": 14,
-     "deep_flushed": 13,
+     "deep_flushed": 14,
      "shallow_caught": 2,
      "shallow_total": 13,
      "shallow_caught_oos": 1,
@@ -14150,7 +14147,7 @@
       "is_excess": 1.47,
       "oos_n": 11,
       "oos_hit": 82.0,
-      "oos_excess": 12.45,
+      "oos_excess": 12.49,
       "is_mae": -10.92,
       "oos_mae": -3.44
      },
@@ -14161,7 +14158,7 @@
       "is_excess": 2.61,
       "oos_n": 14,
       "oos_hit": 64.0,
-      "oos_excess": 3.14,
+      "oos_excess": 3.21,
       "is_mae": -11.04,
       "oos_mae": -8.45
      },
@@ -14172,7 +14169,7 @@
       "is_excess": 5.1,
       "oos_n": 13,
       "oos_hit": 69.0,
-      "oos_excess": 4.31,
+      "oos_excess": 4.37,
       "is_mae": -9.23,
       "oos_mae": -9.58
      },
@@ -14183,7 +14180,7 @@
       "is_excess": 4.97,
       "oos_n": 12,
       "oos_hit": 75.0,
-      "oos_excess": 4.55,
+      "oos_excess": 4.6,
       "is_mae": -8.58,
       "oos_mae": -5.75
      },
@@ -14194,7 +14191,7 @@
       "is_excess": 0.97,
       "oos_n": 12,
       "oos_hit": 75.0,
-      "oos_excess": 4.77,
+      "oos_excess": 4.82,
       "is_mae": -10.48,
       "oos_mae": -6.99
      }
@@ -14225,10 +14222,10 @@
         "hit": 75.0,
         "median": 8.24,
         "mean": 3.73,
-        "excess": -3.39,
-        "t": -0.47,
+        "excess": -3.33,
+        "t": -0.46,
         "ci95": [
-         -22.53,
+         -22.39,
          11.28
         ]
        },
@@ -14299,7 +14296,7 @@
         "hit": 50.0,
         "median": 0.76,
         "mean": 1.2,
-        "excess": -2.55,
+        "excess": -2.56,
         "t": -0.99
        },
        "3M": {
@@ -14307,11 +14304,11 @@
         "hit": 60.0,
         "median": 14.03,
         "mean": 1.83,
-        "excess": -12.73,
+        "excess": -12.64,
         "t": -1.39,
         "ci95": [
-         -34.78,
-         2.76
+         -34.57,
+         2.29
         ]
        },
        "6M": {
@@ -14353,11 +14350,11 @@
         "hit": 65.0,
         "median": 4.31,
         "mean": 5.15,
-        "excess": 1.21,
-        "t": 0.71,
+        "excess": 1.22,
+        "t": 0.72,
         "ci95": [
-         -2.64,
-         5.1
+         -2.55,
+         5.19
         ]
        },
        "6M": {
@@ -14365,8 +14362,8 @@
         "hit": 59.0,
         "median": 5.13,
         "mean": 9.64,
-        "excess": 1.4,
-        "t": 0.74
+        "excess": 1.43,
+        "t": 0.76
        },
        "mae_mean": -8.87,
        "mae_worst": -40.94
@@ -14401,7 +14398,7 @@
         "t": 0.07,
         "ci95": [
          -4.59,
-         5.72
+         5.68
         ]
        },
        "6M": {
@@ -14441,11 +14438,11 @@
         "hit": 63.0,
         "median": 4.31,
         "mean": 7.19,
-        "excess": 2.14,
-        "t": 0.88,
+        "excess": 2.16,
+        "t": 0.89,
         "ci95": [
-         -3.96,
-         7.92
+         -3.89,
+         7.95
         ]
        },
        "6M": {
@@ -14453,8 +14450,8 @@
         "hit": 69.0,
         "median": 8.84,
         "mean": 12.87,
-        "excess": 1.8,
-        "t": 0.63
+        "excess": 1.85,
+        "t": 0.65
        },
        "mae_mean": -7.57,
        "mae_worst": -40.94
@@ -14468,7 +14465,7 @@
       "all": {
        "n": 31,
        "days": 410,
-       "near_low_share": 0.393,
+       "near_low_share": 0.395,
        "first": "2001-02-14",
        "last": "2026-11-30",
        "last5": [
@@ -14491,11 +14488,11 @@
         "hit": 70.0,
         "median": 5.44,
         "mean": 9.61,
-        "excess": 4.75,
-        "t": 1.31,
+        "excess": 4.78,
+        "t": 1.32,
         "ci95": [
-         -3.57,
-         13.54
+         -3.72,
+         13.1
         ]
        },
        "6M": {
@@ -14503,8 +14500,8 @@
         "hit": 64.0,
         "median": 11.31,
         "mean": 17.06,
-        "excess": 6.85,
-        "t": 2.11
+        "excess": 6.88,
+        "t": 2.12
        },
        "mae_mean": -9.38,
        "mae_worst": -40.94
@@ -14538,8 +14535,8 @@
         "excess": 5.1,
         "t": 1.28,
         "ci95": [
-         -4.96,
-         12.99
+         -4.51,
+         13.15
         ]
        },
        "6M": {
@@ -14556,7 +14553,7 @@
       "oos": {
        "n": 14,
        "days": 211,
-       "near_low_share": 0.332,
+       "near_low_share": 0.336,
        "first": "2015-09-08",
        "last": "2026-11-30",
        "last5": [
@@ -14571,7 +14568,7 @@
         "hit": 69.0,
         "median": 5.19,
         "mean": 1.6,
-        "excess": -0.48,
+        "excess": -0.49,
         "t": -0.17
        },
        "3M": {
@@ -14579,11 +14576,11 @@
         "hit": 69.0,
         "median": 7.71,
         "mean": 12.61,
-        "excess": 4.31,
-        "t": 0.64,
+        "excess": 4.37,
+        "t": 0.65,
         "ci95": [
-         -11.37,
-         18.9
+         -10.47,
+         19.05
         ]
        },
        "6M": {
@@ -14591,15 +14588,15 @@
         "hit": 73.0,
         "median": 22.69,
         "mean": 28.18,
-        "excess": 9.27,
-        "t": 2.76
+        "excess": 9.36,
+        "t": 2.79
        },
        "mae_mean": -9.58,
        "mae_worst": -40.94
       },
       "by_origin": {
        "from_flush": {
-        "n": 20,
+        "n": 21,
         "first": "2001-02-14",
         "last": "2026-11-30",
         "last5": [
@@ -14610,39 +14607,39 @@
          "2026-11-30"
         ],
         "1M": {
-         "n": 19,
-         "hit": 63.0,
-         "median": 5.55,
-         "mean": 1.66,
-         "excess": -0.1,
-         "t": -0.05
+         "n": 20,
+         "hit": 60.0,
+         "median": 5.37,
+         "mean": 1.29,
+         "excess": -0.42,
+         "t": -0.19
         },
         "3M": {
-         "n": 19,
-         "hit": 74.0,
-         "median": 11.72,
-         "mean": 13.94,
-         "excess": 7.17,
-         "t": 1.37,
+         "n": 20,
+         "hit": 70.0,
+         "median": 8.75,
+         "mean": 13.1,
+         "excess": 6.57,
+         "t": 1.31,
          "ci95": [
-          -4.78,
-          18.33
+          -5.14,
+          17.71
          ]
         },
         "6M": {
-         "n": 17,
-         "hit": 71.0,
-         "median": 17.24,
-         "mean": 21.22,
-         "excess": 8.52,
-         "t": 1.88
+         "n": 18,
+         "hit": 72.0,
+         "median": 17.06,
+         "mean": 20.39,
+         "excess": 8.06,
+         "t": 1.87
         },
-        "mae_mean": -10.12,
+        "mae_mean": -10.21,
         "mae_worst": -40.94
        },
        "from_building": {
-        "n": 11,
-        "first": "2004-05-28",
+        "n": 10,
+        "first": "2007-12-04",
         "last": "2025-11-13",
         "last5": [
          "2018-11-08",
@@ -14652,34 +14649,34 @@
          "2025-11-13"
         ],
         "1M": {
-         "n": 11,
-         "hit": 45.0,
-         "median": -0.12,
-         "mean": 1.37,
-         "excess": 1.18,
-         "t": 0.55
+         "n": 10,
+         "hit": 50.0,
+         "median": 2.08,
+         "mean": 2.07,
+         "excess": 1.94,
+         "t": 0.87
         },
         "3M": {
-         "n": 11,
-         "hit": 64.0,
-         "median": 4.73,
-         "mean": 2.15,
-         "excess": 0.59,
-         "t": 0.15,
+         "n": 10,
+         "hit": 70.0,
+         "median": 4.92,
+         "mean": 2.64,
+         "excess": 1.22,
+         "t": 0.28,
          "ci95": [
-          -7.19,
-          7.4
+          -7.26,
+          8.67
          ]
         },
         "6M": {
-         "n": 11,
-         "hit": 55.0,
-         "median": 0.2,
-         "mean": 10.64,
-         "excess": 4.25,
-         "t": 0.93
+         "n": 10,
+         "hit": 50.0,
+         "median": -0.37,
+         "mean": 11.06,
+         "excess": 4.77,
+         "t": 0.95
         },
-        "mae_mean": -8.09,
+        "mae_mean": -7.71,
         "mae_worst": -32.49
        }
       },
@@ -14722,7 +14719,7 @@
        "flush",
        "flush",
        "flush",
-       "building",
+       "flush",
        "flush",
        "building",
        "flush",
@@ -14757,44 +14754,44 @@
       "hit": 58.0
      },
      "3M": {
-      "mean": 3.34,
+      "mean": 3.33,
       "hit": 61.0
      },
      "6M": {
       "mean": 7.37,
-      "hit": 58.0
+      "hit": 57.0
      }
     },
     "snapshot": {
-     "date": "2026-12-07",
-     "px": 806.4,
+     "date": "2026-12-08",
+     "px": 809.2,
      "state": "Turning",
      "state_since": "2026-11-30",
-     "state_days": 6,
+     "state_days": 7,
      "turn_from": "Flush, not over",
-     "cap": 0.652,
-     "rec": 0.478,
+     "cap": 0.637,
+     "rec": 0.474,
      "rec_meaningful": true,
-     "cap_1d": 0.657,
-     "cap_5d": 0.78,
+     "cap_1d": 0.654,
+     "cap_5d": 0.767,
      "legs": [
       {
        "leg": "vkospi_level",
        "label": "VKOSPI level (25 -> 45)",
-       "weight": 0.355,
+       "weight": 0.358,
        "value": 1.0
       },
       {
        "leg": "crash_1d",
        "label": "Worst 1d return in last 5d (-2% -> -6%)",
-       "weight": 0.344,
+       "weight": 0.343,
        "value": 0.81
       },
       {
        "leg": "trend_dn",
        "label": "Trend score strong-down (-0.2 -> -0.8)",
-       "weight": 0.301,
-       "value": 0.06
+       "weight": 0.299,
+       "value": 0.0
       }
      ],
      "tells": [
@@ -14802,19 +14799,19 @@
        "tell": "iv_off_peak",
        "label": "Implied vol off its 20d peak (5% -> 30%)",
        "weight": 0.2,
-       "value": 0.39
+       "value": 0.35
       },
       {
        "tell": "rv_down",
        "label": "Realized vol (10d) off its 20d peak (10% -> 40%)",
        "weight": 0.2,
-       "value": 0.0
+       "value": 0.14
       },
       {
        "tell": "vix_term_back",
        "label": "VIX/VIX3M back below 1 (1.03 -> 0.97)",
        "weight": 0.2,
-       "value": 1.0
+       "value": 0.88
       },
       {
        "tell": "reclaim_20",
@@ -14829,15 +14826,15 @@
        "value": 0.0
       }
      ],
-     "next_state": "Normal once the capitulation composite is below 0.26 (now 0.65) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.48) after that hold.",
+     "next_state": "Normal once the capitulation composite is below 0.26 (now 0.64) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.47) after that hold.",
      "armed": false,
      "entry_today": false,
      "entry_active_10d": true,
      "last_entry": "2026-11-30",
      "last_turn_from": "Flush, not over",
-     "arm_thr": 0.355,
+     "arm_thr": 0.356,
      "mode": "v2-turning",
-     "score": 0.652,
+     "score": 0.637,
      "cap_max": 1.0,
      "armed_new": false,
      "state_changed": false,
@@ -14869,7 +14866,7 @@
      "mean": 3.73,
      "median": 8.24,
      "hit": 75.0,
-     "excess": 0.39
+     "excess": 0.4
     },
     "6M": {
      "n": 6,
@@ -14900,8 +14897,8 @@
    "key": "TWSE",
    "name": "Taiwan TAIEX",
    "sample_start": "2001-01-02",
-   "sample_end": "2026-12-07",
-   "n_days": 6381,
+   "sample_end": "2026-12-08",
+   "n_days": 6382,
    "arm_thr": 0.553,
    "mode": "v2-turning",
    "low_conviction": false,
@@ -14914,31 +14911,31 @@
      "mean": 0.21,
      "median": 0.37,
      "hit": 56.0,
-     "n": 6376
+     "n": 6377
     },
     "1M": {
      "mean": 0.85,
      "median": 1.14,
      "hit": 59.0,
-     "n": 6360
+     "n": 6361
     },
     "3M": {
      "mean": 2.72,
      "median": 2.96,
      "hit": 65.0,
-     "n": 6318
+     "n": 6319
     },
     "6M": {
      "mean": 5.79,
      "median": 4.78,
      "hit": 68.0,
-     "n": 6255
+     "n": 6256
     }
    },
    "snapshot": {
-    "date": "2026-12-07",
-    "px": 39244.0,
-    "score": 0.362,
+    "date": "2026-12-08",
+    "px": 39199.0,
+    "score": 0.395,
     "cap_max": 1.0,
     "on": [
      "dd<=-15%",
@@ -14960,10 +14957,10 @@
     "v1_armed": false,
     "state": "Turning",
     "state_since": "2026-11-30",
-    "state_days": 6,
+    "state_days": 7,
     "turn_from": "Capitulation building",
-    "cap": 0.362,
-    "rec": 0.431,
+    "cap": 0.395,
+    "rec": 0.537,
     "state_changed": false,
     "prev_state": "Turning"
    },
@@ -14982,10 +14979,10 @@
      },
      "1M": {
       "n": 55,
-      "mean": 1.62,
+      "mean": 1.6,
       "median": 2.9,
       "hit": 56.0,
-      "excess": 0.77
+      "excess": 0.75
      },
      "3M": {
       "n": 54,
@@ -15167,10 +15164,10 @@
      "last": "2026-11-30",
      "1W": {
       "n": 46,
-      "mean": -0.11,
+      "mean": -0.13,
       "median": 0.11,
       "hit": 52.0,
-      "excess": -0.32
+      "excess": -0.34
      },
      "1M": {
       "n": 45,
@@ -15523,7 +15520,7 @@
     "t_3M": 1.98,
     "ci95_3M": [
      -0.14,
-     14.42
+     14.35
     ],
     "1M": {
      "n": 21,
@@ -15553,9 +15550,9 @@
     "key": "TWSE",
     "name": "Taiwan TAIEX",
     "sample_start": "2001-01-02",
-    "sample_end": "2026-12-07",
-    "n_days": 6381,
-    "split_date": "2013-11-11",
+    "sample_end": "2026-12-08",
+    "n_days": 6382,
+    "split_date": "2013-11-12",
     "rationale": "Taiwan has no index vol or positioning data on the terminal, so the read is global risk against local price: the VIX level leads, the strong-down trend score, HY OAS percentile and drawdown complete the set (RSI14 is redundant with them here). USDTWD stress has only 2015+ history and tests at zero. TWSE flushes are global vol events by construction, which is why the composite misses most shallow local corrections and catches the 2008/2011/2015/2020/2022/2025 lows.",
     "rationale_recovery": "ONE recovery set for all indices, FIXED by reasoning and equal-weighted, not fitted: implied vol off its 20d peak and realized vol compressing (the fear is leaving the tape), VIX term structure back below one (the front is no longer bid), price back above the 20dma, the trend score turning up from strong-down, and the put/call ratio off its peak (US only). Turning = at least half of them on inside a capitulation episode (from a dip or from a flush; the card says which). Why fixed: with 5-16 flushed episodes per index per half a fitted set flipped with every change to the episode definition, and the pooled evidence is one-sided in time \u2014 in the long 2001-02 and 2008-09 bears no tell beat simply buying the flush, while in 2013-26 each of these cut the 63d drawdown by 3-7 points against the episode onset. MACD turn and the 2d rally gain nothing in either half; reclaim of the 50dma is right but ~30 days late; RSI divergence fires in a quarter of flushes; the Korea flow trigger fires in 3 flushes in 25 years.",
     "series_used": {
@@ -15574,14 +15571,14 @@
      "is_lows": 21,
      "recall_build_is": 0.38095238095238093,
      "recall_flush_is": 0.23809523809523808,
-     "cap_pct_build_is": 0.1,
-     "cap_pct_flush_is": 0.0502
+     "cap_pct_build_is": 0.1003,
+     "cap_pct_flush_is": 0.0501
     },
     "cap_weights": {
-     "vix_level": 0.3514035112254199,
-     "trend_dn": 0.24950448978657785,
-     "hy_oas_pct": 0.2073578340196526,
-     "dd_1y": 0.19173416496834966
+     "vix_level": 0.35110374250232324,
+     "trend_dn": 0.2502872349412858,
+     "hy_oas_pct": 0.20714454676015884,
+     "dd_1y": 0.19146447579623216
     },
     "rec_weights": {
      "iv_off_peak": 0.2,
@@ -15600,11 +15597,11 @@
        "lift": 2.13,
        "excess": 10.0,
        "on_off": 11.16,
-       "on_share": 0.1016,
+       "on_share": 0.1015,
        "on_off_1m": 2.09,
        "mae_on": -8.23,
-       "mae_off": -7.52,
-       "mae_gain": -0.71
+       "mae_off": -7.51,
+       "mae_gain": -0.72
       },
       "oos": {
        "n_on": 92,
@@ -15618,7 +15615,7 @@
        "mae_gain": 0.55
       },
       "note": null,
-      "split": "2013-11-11",
+      "split": "2013-11-12",
       "status": "kept",
       "weight": 0.351
      },
@@ -15628,10 +15625,10 @@
       "starts": "2002-01-11",
       "is_": {
        "n_on": 282,
-       "lift": 2.29,
+       "lift": 2.3,
        "excess": 4.23,
        "on_off": 4.75,
-       "on_share": 0.096,
+       "on_share": 0.0959,
        "on_off_1m": 1.68,
        "mae_on": -12.65,
        "mae_off": -6.53,
@@ -15645,11 +15642,11 @@
        "on_share": 0.0905,
        "on_off_1m": 2.96,
        "mae_on": -5.83,
-       "mae_off": -5.03,
-       "mae_gain": -0.8
+       "mae_off": -5.04,
+       "mae_gain": -0.79
       },
       "note": null,
-      "split": "2013-11-11",
+      "split": "2013-11-12",
       "status": "kept (minimum leg count)",
       "weight": 0.25
      },
@@ -15676,11 +15673,11 @@
        "on_share": 0.1669,
        "on_off_1m": 0.78,
        "mae_on": -6.3,
-       "mae_off": -4.86,
-       "mae_gain": -1.44
+       "mae_off": -4.87,
+       "mae_gain": -1.43
       },
       "note": null,
-      "split": "2013-11-11",
+      "split": "2013-11-12",
       "status": "kept (minimum leg count)",
       "weight": 0.207
      },
@@ -15693,7 +15690,7 @@
        "lift": 1.83,
        "excess": 4.2,
        "on_off": 6.07,
-       "on_share": 0.3427,
+       "on_share": 0.3426,
        "on_off_1m": 1.15,
        "mae_on": -9.29,
        "mae_off": -6.61,
@@ -15703,7 +15700,7 @@
        "n_on": 355,
        "lift": 3.84,
        "excess": 5.12,
-       "on_off": 5.75,
+       "on_off": 5.76,
        "on_share": 0.1135,
        "on_off_1m": 3.15,
        "mae_on": -4.83,
@@ -15711,38 +15708,38 @@
        "mae_gain": 0.31
       },
       "note": null,
-      "split": "2013-11-11",
+      "split": "2013-11-12",
       "status": "kept",
-      "weight": 0.192
+      "weight": 0.191
      },
      {
       "leg": "fx_stress",
       "label": "USD/local 5d change, 1y percentile (above 75th)",
       "starts": "2001-07-09",
       "is_": {
-       "n_on": 368,
+       "n_on": 369,
        "lift": 1.3,
        "excess": -0.18,
-       "on_off": -0.99,
-       "on_share": 0.12,
-       "on_off_1m": -0.68,
-       "mae_on": -10.18,
+       "on_off": -0.98,
+       "on_share": 0.1203,
+       "on_off_1m": -0.67,
+       "mae_on": -10.15,
        "mae_off": -6.79,
-       "mae_gain": -3.39
+       "mae_gain": -3.36
       },
       "oos": {
-       "n_on": 427,
+       "n_on": 426,
        "lift": 0.69,
        "excess": 1.19,
        "on_off": 1.36,
-       "on_share": 0.1365,
-       "on_off_1m": 0.07,
-       "mae_on": -5.45,
+       "on_share": 0.1362,
+       "on_off_1m": 0.06,
+       "mae_on": -5.46,
        "mae_off": -5.05,
-       "mae_gain": -0.4
+       "mae_gain": -0.41
       },
       "note": null,
-      "split": "2013-11-11",
+      "split": "2013-11-12",
       "status": "pruned: <= 0 in-sample",
       "weight": 0.0
      },
@@ -15769,12 +15766,12 @@
        "on_share": 0.0291,
        "on_off_1m": 2.29,
        "mae_on": -5.86,
-       "mae_off": -5.08,
-       "mae_gain": -0.78
+       "mae_off": -5.09,
+       "mae_gain": -0.77
       },
       "note": null,
-      "split": "2013-11-11",
-      "status": "pruned: no gain in combination (18.63 vs 26.39)",
+      "split": "2013-11-12",
+      "status": "pruned: no gain in combination (18.64 vs 26.40)",
       "weight": 0.0
      },
      {
@@ -15783,10 +15780,10 @@
       "starts": "2002-01-02",
       "is_": {
        "n_on": 246,
-       "lift": 1.17,
+       "lift": 1.18,
        "excess": 0.46,
        "on_off": 0.53,
-       "on_share": 0.0836,
+       "on_share": 0.0835,
        "on_off_1m": -0.52,
        "mae_on": -12.22,
        "mae_off": -6.64,
@@ -15795,17 +15792,17 @@
       "oos": {
        "n_on": 83,
        "lift": 4.69,
-       "excess": 5.57,
-       "on_off": 5.7,
+       "excess": 5.58,
+       "on_off": 5.71,
        "on_share": 0.0265,
        "on_off_1m": 1.62,
        "mae_on": -5.73,
-       "mae_off": -5.08,
-       "mae_gain": -0.65
+       "mae_off": -5.09,
+       "mae_gain": -0.64
       },
       "note": null,
-      "split": "2013-11-11",
-      "status": "pruned: no gain in combination (30.74 vs 32.23)",
+      "split": "2013-11-12",
+      "status": "pruned: no gain in combination (30.75 vs 32.24)",
       "weight": 0.0
      },
      {
@@ -15813,25 +15810,25 @@
       "path": [
        {
         "leg": "vix_level",
-        "obj": 37.14,
+        "obj": 37.16,
         "excess": 14.87,
         "lift": 2.5
        },
        {
         "leg": "trend_dn",
-        "obj": 27.68,
-        "excess": 12.16,
-        "lift": 2.28
+        "obj": 26.99,
+        "excess": 11.99,
+        "lift": 2.25
        },
        {
         "leg": "hy_oas_pct",
-        "obj": 26.39,
+        "obj": 26.4,
         "excess": 11.11,
-        "lift": 2.37
+        "lift": 2.38
        },
        {
         "leg": "dd_1y",
-        "obj": 32.23,
+        "obj": 32.24,
         "excess": 13.43,
         "lift": 2.4
        }
@@ -15926,17 +15923,17 @@
       },
       "oos": {
        "n_ep": 8,
-       "n_fired": 7,
-       "fire_share": 0.88,
-       "timed_share": 0.29,
-       "lift": 0.58,
+       "n_fired": 8,
+       "fire_share": 1.0,
+       "timed_share": 0.38,
+       "lift": 0.76,
        "mae_on": -8.66,
        "mae_flush": -9.92,
        "mae_gain": 1.26,
        "exc_on": 1.78,
        "exc_flush": 2.51,
        "false_over": 0.57,
-       "lag_median": 0.0
+       "lag_median": 5.0
       },
       "status": "in set (fixed, equal weight) \u2014 evidence: gain > 0 both halves",
       "weight": 0.167
@@ -16065,7 +16062,7 @@
        "n_fired": 8,
        "fire_share": 1.0,
        "timed_share": 0.38,
-       "lift": 0.77,
+       "lift": 0.76,
        "mae_on": -4.86,
        "mae_flush": -9.92,
        "mae_gain": 5.05,
@@ -16133,7 +16130,7 @@
        "n_fired": 7,
        "fire_share": 0.88,
        "timed_share": 0.43,
-       "lift": 0.88,
+       "lift": 0.87,
        "mae_on": -4.26,
        "mae_flush": -9.92,
        "mae_gain": 5.65,
@@ -16247,7 +16244,7 @@
       "depth": -31.1,
       "rally_3m": 14.1,
       "rally_to_next": 14.1,
-      "cap_max_15d": 0.34,
+      "cap_max_15d": 0.33,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -16263,7 +16260,7 @@
       "depth": -34.9,
       "rally_3m": 31.7,
       "rally_to_next": 22.0,
-      "cap_max_15d": 0.37,
+      "cap_max_15d": 0.36,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -16455,7 +16452,7 @@
       "depth": -54.4,
       "rally_3m": 41.4,
       "rally_to_next": 27.1,
-      "cap_max_15d": 0.77,
+      "cap_max_15d": 0.76,
       "flushed": true,
       "caught": true,
       "lag_td": 6,
@@ -16807,7 +16804,7 @@
       "depth": -16.4,
       "rally_3m": 24.8,
       "rally_to_next": 24.8,
-      "cap_max_15d": 0.19,
+      "cap_max_15d": 0.18,
       "flushed": false,
       "caught": false,
       "lag_td": null,
@@ -16866,8 +16863,8 @@
         "excess": 2.24,
         "t": 0.67,
         "ci95": [
-         -4.39,
-         8.91
+         -4.1,
+         8.79
         ]
        },
        "6M": {
@@ -16910,7 +16907,7 @@
         "excess": 2.28,
         "t": 0.27,
         "ci95": [
-         -11.64,
+         -11.2,
          17.13
         ]
        },
@@ -16954,8 +16951,8 @@
         "excess": 2.21,
         "t": 0.99,
         "ci95": [
-         -2.46,
-         6.64
+         -2.7,
+         6.62
         ]
        },
        "6M": {
@@ -17000,8 +16997,8 @@
         "excess": 7.74,
         "t": 2.13,
         "ci95": [
-         -1.03,
-         14.96
+         -0.75,
+         15.88
         ]
        },
        "6M": {
@@ -17044,8 +17041,8 @@
         "excess": 8.83,
         "t": 1.62,
         "ci95": [
-         -6.17,
-         21.58
+         -4.72,
+         20.84
         ]
        },
        "6M": {
@@ -17088,8 +17085,8 @@
         "excess": 5.74,
         "t": 1.81,
         "ci95": [
-         0.15,
-         11.36
+         0.05,
+         10.98
         ]
        },
        "6M": {
@@ -17107,8 +17104,8 @@
      "Turning": {
       "all": {
        "n": 22,
-       "days": 305,
-       "near_low_share": 0.531,
+       "days": 306,
+       "near_low_share": 0.533,
        "first": "2001-04-19",
        "last": "2026-11-30",
        "last5": [
@@ -17135,7 +17132,7 @@
         "t": 1.98,
         "ci95": [
          -0.14,
-         14.42
+         14.35
         ]
        },
        "6M": {
@@ -17178,8 +17175,8 @@
         "excess": 8.57,
         "t": 1.37,
         "ci95": [
-         -4.87,
-         19.15
+         -5.11,
+         18.77
         ]
        },
        "6M": {
@@ -17195,8 +17192,8 @@
       },
       "oos": {
        "n": 10,
-       "days": 119,
-       "near_low_share": 0.571,
+       "days": 120,
+       "near_low_share": 0.575,
        "first": "2015-09-03",
        "last": "2026-11-30",
        "last5": [
@@ -17222,8 +17219,8 @@
         "excess": 5.9,
         "t": 1.9,
         "ci95": [
-         0.75,
-         11.84
+         0.48,
+         11.69
         ]
        },
        "6M": {
@@ -17265,8 +17262,8 @@
          "excess": 9.63,
          "t": 2.46,
          "ci95": [
-          1.98,
-          16.73
+          1.8,
+          16.68
          ]
         },
         "6M": {
@@ -17307,8 +17304,8 @@
          "excess": 0.36,
          "t": 0.04,
          "ci95": [
-          -17.76,
-          18.25
+          -17.59,
+          14.42
          ]
         },
         "6M": {
@@ -17482,8 +17479,8 @@
         "excess": 5.66,
         "t": 2.04,
         "ci95": [
-         0.27,
-         11.62
+         -0.1,
+         11.95
         ]
        },
        "6M": {
@@ -17524,8 +17521,8 @@
         "excess": 9.44,
         "t": 2.08,
         "ci95": [
-         0.7,
-         18.15
+         0.63,
+         18.34
         ]
        },
        "6M": {
@@ -17566,8 +17563,8 @@
         "excess": 1.12,
         "t": 0.51,
         "ci95": [
-         -2.94,
-         5.46
+         -2.92,
+         5.39
         ]
        },
        "6M": {
@@ -17602,7 +17599,7 @@
         "median": 0.66,
         "mean": 0.09,
         "excess": -0.42,
-        "t": -0.31
+        "t": -0.3
        },
        "3M": {
         "n": 39,
@@ -17612,8 +17609,8 @@
         "excess": 2.61,
         "t": 1.16,
         "ci95": [
-         -1.63,
-         7.52
+         -1.8,
+         7.25
         ]
        },
        "6M": {
@@ -17621,7 +17618,7 @@
         "hit": 64.0,
         "median": 6.59,
         "mean": 7.49,
-        "excess": 2.15,
+        "excess": 2.16,
         "t": 1.01
        },
        "mae_mean": -8.71,
@@ -17656,8 +17653,8 @@
         "excess": 1.71,
         "t": 0.48,
         "ci95": [
-         -5.14,
-         8.76
+         -5.2,
+         9.09
         ]
        },
        "6M": {
@@ -17690,18 +17687,18 @@
         "median": 2.25,
         "mean": 2.05,
         "excess": 1.13,
-        "t": 0.56
+        "t": 0.57
        },
        "3M": {
         "n": 17,
         "hit": 65.0,
         "median": 10.02,
         "mean": 7.95,
-        "excess": 3.77,
+        "excess": 3.78,
         "t": 1.54,
         "ci95": [
-         -0.78,
-         9.02
+         -1.03,
+         8.99
         ]
        },
        "6M": {
@@ -17709,8 +17706,8 @@
         "hit": 71.0,
         "median": 15.3,
         "mean": 12.45,
-        "excess": 2.49,
-        "t": 0.83
+        "excess": 2.52,
+        "t": 0.84
        },
        "mae_mean": -6.07,
        "mae_worst": -23.12
@@ -17722,8 +17719,8 @@
      "turning": {
       "all": {
        "n": 22,
-       "days": 305,
-       "near_low_share": 0.531,
+       "days": 306,
+       "near_low_share": 0.533,
        "first": "2001-04-19",
        "last": "2026-11-30",
        "last5": [
@@ -17750,7 +17747,7 @@
         "t": 1.98,
         "ci95": [
          -0.14,
-         14.42
+         14.35
         ]
        },
        "6M": {
@@ -17793,8 +17790,8 @@
         "excess": 8.57,
         "t": 1.37,
         "ci95": [
-         -4.87,
-         19.15
+         -5.11,
+         18.77
         ]
        },
        "6M": {
@@ -17810,8 +17807,8 @@
       },
       "oos": {
        "n": 10,
-       "days": 119,
-       "near_low_share": 0.571,
+       "days": 120,
+       "near_low_share": 0.575,
        "first": "2015-09-03",
        "last": "2026-11-30",
        "last5": [
@@ -17837,8 +17834,8 @@
         "excess": 5.9,
         "t": 1.9,
         "ci95": [
-         0.75,
-         11.84
+         0.48,
+         11.69
         ]
        },
        "6M": {
@@ -17880,8 +17877,8 @@
          "excess": 9.63,
          "t": 2.46,
          "ci95": [
-          1.98,
-          16.73
+          1.8,
+          16.68
          ]
         },
         "6M": {
@@ -17922,8 +17919,8 @@
          "excess": 0.36,
          "t": 0.04,
          "ci95": [
-          -17.76,
-          18.25
+          -17.59,
+          14.42
          ]
         },
         "6M": {
@@ -18003,41 +18000,41 @@
      }
     },
     "snapshot": {
-     "date": "2026-12-07",
-     "px": 39238.2,
+     "date": "2026-12-08",
+     "px": 39196.8,
      "state": "Turning",
      "state_since": "2026-11-30",
-     "state_days": 6,
+     "state_days": 7,
      "turn_from": "Capitulation building",
-     "cap": 0.362,
-     "rec": 0.431,
+     "cap": 0.395,
+     "rec": 0.537,
      "rec_meaningful": true,
-     "cap_1d": 0.33,
-     "cap_5d": 0.373,
+     "cap_1d": 0.398,
+     "cap_5d": 0.319,
      "legs": [
       {
        "leg": "vix_level",
        "label": "VIX level (20 -> 45)",
        "weight": 0.351,
-       "value": 0.07
+       "value": 0.13
       },
       {
        "leg": "trend_dn",
        "label": "Trend score strong-down (-0.2 -> -0.8)",
        "weight": 0.25,
-       "value": 0.0
+       "value": 0.03
       },
       {
        "leg": "hy_oas_pct",
        "label": "HY OAS, 1y percentile (above 75th)",
        "weight": 0.207,
-       "value": 0.88
+       "value": 0.9
       },
       {
        "leg": "dd_1y",
        "label": "Drawdown from 1y high (-5% -> -25%)",
-       "weight": 0.192,
-       "value": 0.81
+       "weight": 0.191,
+       "value": 0.82
       }
      ],
      "tells": [
@@ -18051,13 +18048,13 @@
        "tell": "rv_down",
        "label": "Realized vol (10d) off its 20d peak (10% -> 40%)",
        "weight": 0.2,
-       "value": 0.15
+       "value": 0.81
       },
       {
        "tell": "vix_term_back",
        "label": "VIX/VIX3M back below 1 (1.03 -> 0.97)",
        "weight": 0.2,
-       "value": 1.0
+       "value": 0.88
       },
       {
        "tell": "reclaim_20",
@@ -18072,7 +18069,7 @@
        "value": 0.0
       }
      ],
-     "next_state": "Normal once the capitulation composite is below 0.45 (now 0.36) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.43) after that hold.",
+     "next_state": "Normal once the capitulation composite is below 0.45 (now 0.40) after at least 10 days in Turning; back to the episode's severity state if the recovery composite drops below 0.35 (now 0.54) after that hold.",
      "armed": false,
      "entry_today": false,
      "entry_active_10d": true,
@@ -18080,7 +18077,7 @@
      "last_turn_from": "Capitulation building",
      "arm_thr": 0.553,
      "mode": "v2-turning",
-     "score": 0.362,
+     "score": 0.395,
      "cap_max": 1.0,
      "armed_new": false,
      "state_changed": false,
@@ -18190,8 +18187,8 @@
      "mae_on": -5.75,
      "mae_flush": -6.29,
      "mae_gain": 0.54,
-     "exc_on": 4.09,
-     "exc_flush": 4.63,
+     "exc_on": 4.1,
+     "exc_flush": 4.64,
      "false_over": 0.39,
      "lag_median": 4.0
     },
@@ -18225,8 +18222,8 @@
      "mae_on": -5.44,
      "mae_flush": -5.83,
      "mae_gain": 0.39,
-     "exc_on": 3.81,
-     "exc_flush": 3.51,
+     "exc_on": 3.82,
+     "exc_flush": 3.52,
      "false_over": 0.44,
      "lag_median": 9.0
     },
@@ -18244,10 +18241,10 @@
      "timed_share": 0.4,
      "lift": 1.14,
      "mae_on": -11.26,
-     "mae_flush": -11.07,
-     "mae_gain": -0.19,
+     "mae_flush": -10.91,
+     "mae_gain": -0.35,
      "exc_on": 0.38,
-     "exc_flush": 0.69,
+     "exc_flush": 0.99,
      "false_over": 0.62,
      "lag_median": 13.0
     },
@@ -18260,8 +18257,8 @@
      "mae_on": -4.79,
      "mae_flush": -6.29,
      "mae_gain": 1.5,
-     "exc_on": 3.94,
-     "exc_flush": 4.63,
+     "exc_on": 3.95,
+     "exc_flush": 4.64,
      "false_over": 0.45,
      "lag_median": 12.5
     },
@@ -18276,27 +18273,27 @@
      "n_ep": 81,
      "n_fired": 80,
      "fire_share": 0.99,
-     "timed_share": 0.31,
-     "lift": 0.91,
-     "mae_on": -10.67,
-     "mae_flush": -11.05,
+     "timed_share": 0.33,
+     "lift": 0.94,
+     "mae_on": -10.51,
+     "mae_flush": -10.89,
      "mae_gain": 0.38,
-     "exc_on": 1.48,
-     "exc_flush": 0.66,
-     "false_over": 0.56,
+     "exc_on": 1.84,
+     "exc_flush": 0.96,
+     "false_over": 0.55,
      "lag_median": 11.0
     },
     "oos": {
      "n_ep": 60,
-     "n_fired": 58,
-     "fire_share": 0.97,
-     "timed_share": 0.43,
-     "lift": 1.08,
+     "n_fired": 59,
+     "fire_share": 0.98,
+     "timed_share": 0.44,
+     "lift": 1.1,
      "mae_on": -5.56,
      "mae_flush": -6.29,
      "mae_gain": 0.73,
-     "exc_on": 3.38,
-     "exc_flush": 4.63,
+     "exc_on": 3.39,
+     "exc_flush": 4.64,
      "false_over": 0.45,
      "lag_median": 11.0
     },
@@ -18365,8 +18362,8 @@
      "mae_on": -3.99,
      "mae_flush": -6.29,
      "mae_gain": 2.31,
-     "exc_on": 4.99,
-     "exc_flush": 4.63,
+     "exc_on": 5.0,
+     "exc_flush": 4.64,
      "false_over": 0.32,
      "lag_median": 3.0
     },
@@ -18381,14 +18378,14 @@
      "n_ep": 81,
      "n_fired": 81,
      "fire_share": 1.0,
-     "timed_share": 0.27,
-     "lift": 0.79,
-     "mae_on": -12.15,
-     "mae_flush": -11.07,
+     "timed_share": 0.28,
+     "lift": 0.82,
+     "mae_on": -11.99,
+     "mae_flush": -10.91,
      "mae_gain": -1.09,
-     "exc_on": -0.16,
-     "exc_flush": 0.69,
-     "false_over": 0.63,
+     "exc_on": 0.25,
+     "exc_flush": 0.99,
+     "false_over": 0.62,
      "lag_median": 6.0
     },
     "oos": {
@@ -18401,7 +18398,7 @@
      "mae_flush": -6.29,
      "mae_gain": -0.28,
      "exc_on": 3.11,
-     "exc_flush": 4.63,
+     "exc_flush": 4.64,
      "false_over": 0.52,
      "lag_median": 4.0
     },
@@ -18417,7 +18414,7 @@
      "n_fired": 11,
      "fire_share": 0.79,
      "timed_share": 0.45,
-     "lift": 1.29,
+     "lift": 1.27,
      "mae_on": -14.6,
      "mae_flush": -11.42,
      "mae_gain": -3.18,
@@ -18435,8 +18432,8 @@
      "mae_on": -2.26,
      "mae_flush": -5.37,
      "mae_gain": 3.12,
-     "exc_on": 7.1,
-     "exc_flush": 11.34,
+     "exc_on": 7.13,
+     "exc_flush": 11.37,
      "false_over": 0.29,
      "lag_median": 23.0
     },
@@ -18459,12 +18456,12 @@
      "n_fired": 3,
      "fire_share": 0.3,
      "timed_share": 0.67,
-     "lift": 1.71,
+     "lift": 1.7,
      "mae_on": -7.8,
      "mae_flush": -7.75,
      "mae_gain": -0.04,
-     "exc_on": -9.28,
-     "exc_flush": 19.71,
+     "exc_on": -9.21,
+     "exc_flush": 19.77,
      "false_over": 0.33,
      "lag_median": 28.0
     },
@@ -18481,12 +18478,12 @@
      "fire_share": 1.0,
      "timed_share": 0.22,
      "lift": 0.64,
-     "mae_on": -11.55,
-     "mae_flush": -11.07,
-     "mae_gain": -0.48,
-     "exc_on": -0.31,
-     "exc_flush": 0.69,
-     "false_over": 0.59,
+     "mae_on": -11.4,
+     "mae_flush": -10.91,
+     "mae_gain": -0.5,
+     "exc_on": -0.11,
+     "exc_flush": 0.99,
+     "false_over": 0.58,
      "lag_median": 3.0
     },
     "oos": {
@@ -18498,8 +18495,8 @@
      "mae_on": -5.11,
      "mae_flush": -6.29,
      "mae_gain": 1.19,
-     "exc_on": 5.16,
-     "exc_flush": 4.63,
+     "exc_on": 5.17,
+     "exc_flush": 4.64,
      "false_over": 0.41,
      "lag_median": 4.0
     },
@@ -18517,10 +18514,10 @@
      "timed_share": 0.27,
      "lift": 0.78,
      "mae_on": -13.58,
-     "mae_flush": -13.28,
-     "mae_gain": -0.3,
+     "mae_flush": -13.08,
+     "mae_gain": -0.51,
      "exc_on": -1.14,
-     "exc_flush": -0.65,
+     "exc_flush": -0.27,
      "false_over": 0.7,
      "lag_median": 5.0
     },
@@ -18533,8 +18530,8 @@
      "mae_on": -6.37,
      "mae_flush": -7.74,
      "mae_gain": 1.37,
-     "exc_on": 4.67,
-     "exc_flush": 4.22,
+     "exc_on": 4.68,
+     "exc_flush": 4.23,
      "false_over": 0.56,
      "lag_median": 4.0
     },
@@ -18568,8 +18565,8 @@
      "mae_on": -3.64,
      "mae_flush": -6.4,
      "mae_gain": 2.75,
-     "exc_on": 2.62,
-     "exc_flush": 4.83,
+     "exc_on": 2.63,
+     "exc_flush": 4.84,
      "false_over": 0.27,
      "lag_median": 19.0
     },
@@ -18587,10 +18584,10 @@
      "timed_share": 0.23,
      "lift": 0.66,
      "mae_on": -12.34,
-     "mae_flush": -14.43,
-     "mae_gain": 2.1,
+     "mae_flush": -14.06,
+     "mae_gain": 1.73,
      "exc_on": 3.07,
-     "exc_flush": -1.12,
+     "exc_flush": -0.44,
      "false_over": 0.63,
      "lag_median": 5.0
     },
@@ -18604,7 +18601,7 @@
      "mae_flush": -8.89,
      "mae_gain": 3.23,
      "exc_on": 6.14,
-     "exc_flush": 3.08,
+     "exc_flush": 3.09,
      "false_over": 0.53,
      "lag_median": 20.5
     },
