@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T11:25:32",
+  "last_updated": "2026-12-09T09:17:09",
   "near_bp": 3.0,
   "alerts": [
     {
@@ -7,14 +7,14 @@
       "label": "NASDAQ 5d<200d",
       "formula": "5d < 200d MA",
       "inputs": {
-        "sma_short": 27170.38,
-        "sma_long": 28169.04,
-        "last": 26454.18
+        "sma_short": 27003.9,
+        "sma_long": 28178.95,
+        "last": 26691.38
       },
-      "current_bp": -3.55,
+      "current_bp": -4.17,
       "trigger_bp": 0.0,
       "direction": "below",
-      "distance_bp": -3.55,
+      "distance_bp": -4.17,
       "status": "TRIGGERED",
       "rationale": "Bearish 5d/200d MA cross on long Nasdaq (NQU6) - momentum risk flag",
       "added": "2026-05-31"
@@ -24,14 +24,14 @@
       "label": "TPNBNK 20d<200d",
       "formula": "20d < 200d MA",
       "inputs": {
-        "sma_short": 681.75,
-        "sma_long": 676.85,
-        "last": 669.01
+        "sma_short": 679.89,
+        "sma_long": 676.86,
+        "last": 663.72
       },
-      "current_bp": 0.72,
+      "current_bp": 0.45,
       "trigger_bp": 0.0,
       "direction": "below",
-      "distance_bp": 0.72,
+      "distance_bp": 0.45,
       "status": "NEAR",
       "rationale": "Bearish 20d/200d MA cross on long Topix banks - momentum risk flag",
       "added": "2026-05-31"
@@ -41,14 +41,14 @@
       "label": "TWSE 5d<35d",
       "formula": "5d < 35d MA",
       "inputs": {
-        "sma_short": 40468.78,
-        "sma_long": 42085.35,
-        "last": 39199.05
+        "sma_short": 40424.33,
+        "sma_long": 42079.0,
+        "last": 38976.81
       },
-      "current_bp": -3.84,
+      "current_bp": -3.93,
       "trigger_bp": 0.0,
       "direction": "below",
-      "distance_bp": -3.84,
+      "distance_bp": -3.93,
       "status": "TRIGGERED",
       "rationale": "Bearish 5d/35d MA cross on long Taiwan index - momentum risk flag",
       "added": "2026-05-31"
