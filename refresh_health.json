@@ -1,85 +1,85 @@
 {
- "run_at_utc": "2026-12-10T14:14:45Z",
+ "run_at_utc": "2026-12-11T03:27:28Z",
  "n_feeds": 52,
  "n_flagged": 6,
  "refresh_log": {
-  "ok": 45,
+  "ok": 44,
   "fail": 0,
-  "log_age_days": 1.54
+  "log_age_days": 0.0
  },
  "feeds": [
   {
    "file": "data.json",
    "label": "Momentum",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:15",
-   "series_date": "2026-12-08",
-   "series_lag_days": 2,
+   "updated": "2026-12-11 11:21",
+   "series_date": "2026-12-10",
+   "series_lag_days": 1,
    "max_series_lag_days": 6
   },
   {
    "file": "ideas.json",
    "label": "Ideas",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:23"
+   "updated": "2026-12-11 11:27"
   },
   {
    "file": "fv_oos.json",
    "label": "FV out-of-sample",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:22"
+   "updated": "2026-12-11 11:27"
   },
   {
    "file": "alerts.json",
    "label": "MA-cross alerts",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:15"
+   "updated": "2026-12-11 11:21"
   },
   {
    "file": "trade_alerts.json",
    "label": "Trade alerts",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09T09:17:09"
+   "updated": "2026-12-11T11:22:39"
   },
   {
    "file": "rsi_rollover.json",
    "label": "RSI screen",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:17"
+   "updated": "2026-12-11 11:22"
   },
   {
    "file": "equity_bottoms.json",
    "label": "Bottoming",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:17"
+   "updated": "2026-12-11 11:22"
   },
   {
    "file": "bottoming_v2.json",
    "label": "Bottoming v2",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:17"
+   "updated": "2026-12-11 11:22"
   },
   {
    "file": "equity_bottoms.html",
    "label": "Bottoming chart",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
    "updated": null
   },
@@ -87,82 +87,82 @@
    "file": "curves.json",
    "label": "Curve flies",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09T09:17:08"
+   "updated": "2026-12-11T11:22:38"
   },
   {
    "file": "xccy_regressions.json",
    "label": "XCCY",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "inr_ndois_fv.json",
    "label": "INR NDOIS FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09T09:18:24"
+   "updated": "2026-12-11T11:23:41"
   },
   {
    "file": "infl_fv.json",
    "label": "US Inflation FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "kospi_positioning.json",
    "label": "KOSPI Positioning",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "gold_positioning.json",
    "label": "Gold Positioning",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "cta_rates.json",
    "label": "CTA Rates",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20",
-   "series_date": "2026-12-09",
-   "series_lag_days": 1,
+   "updated": "2026-12-11 11:25",
+   "series_date": "2026-12-11",
+   "series_lag_days": 0,
    "max_series_lag_days": 6
   },
   {
    "file": "cta_fx_eq.json",
    "label": "CTA FX + Equities",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:21"
+   "updated": "2026-12-11 11:26"
   },
   {
    "file": "carry_roll.json",
    "label": "Carry & Roll",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:21"
+   "updated": "2026-12-11 11:26"
   },
   {
    "file": "ctot_fx_performance.html",
    "label": "CTOT vs FX",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
    "updated": null
   },
@@ -170,7 +170,7 @@
    "file": "cycle_fw.html",
    "label": "Cycle FW",
    "status": "ok",
-   "age_days": 8.4,
+   "age_days": 8.95,
    "max_age_days": 10,
    "updated": null
   },
@@ -178,7 +178,7 @@
    "file": "seasonality.json",
    "label": "Seasonality",
    "status": "stale",
-   "age_days": 13.52,
+   "age_days": 14.07,
    "max_age_days": 10,
    "updated": "2026-11-27 09:46"
   },
@@ -186,7 +186,7 @@
    "file": "fxvol.json",
    "label": "FX vol",
    "status": "stale",
-   "age_days": 80.58,
+   "age_days": 81.13,
    "max_age_days": 10,
    "updated": "2026-09-21 08:16"
   },
@@ -194,29 +194,29 @@
    "file": "eqvol.json",
    "label": "Equity vol",
    "status": "stale",
-   "age_days": 80.58,
+   "age_days": 81.13,
    "max_age_days": 10,
    "updated": "2026-09-21T08:16:17",
    "series_date": "2026-09-18",
-   "series_lag_days": 83,
+   "series_lag_days": 84,
    "max_series_lag_days": 12
   },
   {
    "file": "ratesvol.json",
    "label": "Rates vol",
    "status": "stale",
-   "age_days": 80.58,
+   "age_days": 81.13,
    "max_age_days": 10,
    "updated": "2026-09-21T08:16:33",
    "series_date": "2026-09-10",
-   "series_lag_days": 91,
+   "series_lag_days": 92,
    "max_series_lag_days": 12
   },
   {
    "file": "fx_quadrant.json",
    "label": "FX Quadrant",
    "status": "stale",
-   "age_days": 24.35,
+   "age_days": 24.9,
    "max_age_days": 21,
    "updated": "2026-11-16 13:50"
   },
@@ -224,7 +224,7 @@
    "file": "japan_fiscal.json",
    "label": "Japan fiscal",
    "status": "stale",
-   "age_days": 176.54,
+   "age_days": 177.09,
    "max_age_days": 60,
    "updated": "2026-05-18 20:57"
   },
@@ -232,177 +232,177 @@
    "file": "audnzd_fv_summary.json",
    "label": "audnzd_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "audusd_fv_summary.json",
    "label": "audusd_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "bund10y_fv_summary.json",
    "label": "bund10y_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "cl1_fv_summary.json",
    "label": "cl1_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "co1_fv_summary.json",
    "label": "co1_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "dxy_fv_summary.json",
    "label": "dxy_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "eurgbp_fv_summary.json",
    "label": "eurgbp_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "eurnok_fv_summary.json",
    "label": "eurnok_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "eursek_fv_summary.json",
    "label": "eursek_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "eurusd_fv_summary.json",
    "label": "eurusd_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "jgb10y_fv_summary.json",
    "label": "jgb10y_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "jgb5s30s_fv_summary.json",
    "label": "jgb5s30s_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "noksek_fv_summary.json",
    "label": "noksek_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "thb5y_fv_summary.json",
    "label": "thb5y_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "tpbnk_fv_summary.json",
    "label": "tpbnk_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "usdcad_fv_summary.json",
    "label": "usdcad_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "usdchf_fv_summary.json",
    "label": "usdchf_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "usdegp_fv_summary.json",
    "label": "usdegp_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "usdjpy_fv_summary.json",
    "label": "usdjpy_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:18"
+   "updated": "2026-12-11 11:23"
   },
   {
    "file": "usdsek_fv_summary.json",
    "label": "usdsek_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "usdthb_fv_summary.json",
    "label": "usdthb_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "usdzar_fv_summary.json",
    "label": "usdzar_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:19"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "ust10y_fv_summary.json",
@@ -410,7 +410,7 @@
    "status": "ok",
    "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-10 22:14"
+   "updated": "2026-12-11 11:24"
   },
   {
    "file": "ust_curve_fv_summary.json",
@@ -418,23 +418,23 @@
    "status": "ok",
    "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-10 22:14"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "xag_fv_summary.json",
    "label": "xag_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20"
+   "updated": "2026-12-11 11:25"
   },
   {
    "file": "xlf_fv_summary.json",
    "label": "xlf_fv FV",
    "status": "ok",
-   "age_days": 1.54,
+   "age_days": 0.0,
    "max_age_days": 2.8,
-   "updated": "2026-12-09 09:20"
+   "updated": "2026-12-11 11:25"
   }
  ]
 }
