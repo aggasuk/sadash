@@ -1563,6 +1563,7 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
       <button class="tab active" data-csub="scan">Flies</button>
       <button class="tab" data-csub="xccy">XCCY</button>
       <button class="tab" data-csub="inr">INR NDOIS</button>
+      <button class="tab" data-csub="rv">Rates RV</button>
     </div>
 
     <div class="curves-subpage" id="curves-sub-scan">
@@ -1583,6 +1584,13 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
 
     <div class="curves-subpage" id="curves-sub-inr" style="display:none;">
       <div id="inr-ndois-content"></div>
+    </div>
+
+    <!-- Rates RV dislocation framework (rates_rv.py -> rates_rv.html / rates_rv.json; replaced the Codex research-home model 15-Dec-26) -->
+    <div class="curves-subpage" id="curves-sub-rv" style="display:none;">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:8px;">
+        <iframe id="rv-frame" data-src="rates_rv.html" style="width:100%;height:4800px;border:0;background:var(--bg);border-radius:8px;"></iframe>
+      </div>
     </div>
   </div>
 
@@ -4542,6 +4550,16 @@ window.FVDETAIL = (function() {
       csubPages.forEach(function(p) { p.style.display = 'none'; });
       t.classList.add('active');
       document.getElementById('curves-sub-' + t.dataset.csub).style.display = 'block';
+      if (t.dataset.csub === 'rv') {            // load on first open, then fit the frame to the page
+        var f = document.getElementById('rv-frame');
+        if (!f.src) {
+          f.addEventListener('load', function() {
+            var fit = function() { try { f.style.height = (f.contentDocument.documentElement.scrollHeight + 24) + 'px'; } catch (e) {} };
+            fit(); setTimeout(fit, 800); setInterval(fit, 3000);
+          });
+          f.src = f.dataset.src + '?v=' + Date.now();
+        }
+      }
     });
   });
 
