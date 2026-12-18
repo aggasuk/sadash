@@ -353,7 +353,7 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
   <div class="top-nav">
     <button class="nav-btn active" data-page="momentum">Momentum</button>
     <button class="nav-btn" data-page="ideas">Ideas</button>
-    <button class="nav-btn" data-page="vol">Vol</button>
+    <button class="nav-btn" data-page="vol" style="display:none;">Vol</button>
     <button class="nav-btn" data-page="citi" style="display:none;">Citi Signals</button>
     <button class="nav-btn" data-page="fairvalue">Fair Value</button>
     <button class="nav-btn" data-page="curves">Curves</button>
@@ -361,7 +361,6 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
     <button class="nav-btn" data-page="cta">CTA</button>
     <button class="nav-btn" data-page="studies">Studies</button>
     <button class="nav-btn" data-page="seasonality">Seasonality</button>
-    <button class="nav-btn" data-page="cyclefw">Cycle FW</button>
     <button class="nav-btn" data-page="fiscal" style="display:none;">Fiscal Monitor</button>
     <button class="nav-btn" data-page="book" style="display:none;">Book</button>
     <div class="health-wrap" id="health-wrap" style="display:none;">
@@ -422,6 +421,7 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
         Capitulation building / Flush, not over as the armed lean. Click a card for the reasoning and what is on now.
         <span id="eqbot-updated"></span>
       </div>
+      <div id="usentry" style="margin-bottom:18px;"></div>
       <div id="eqbot-cards"></div>
       <div id="eqbot-summary"></div>
       <h3 style="font-size:0.95rem;font-weight:700;margin:22px 0 6px;color:var(--text);">Signal map (select index)</h3>
@@ -1555,23 +1555,20 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
     <!-- ============ CURVES PAGE ============ -->
   <div class="page" id="page-curves">
     <header>
-      <h1><span>&gt;</span> Curve Regressions</h1>
+      <h1><span>&gt;</span> Curves</h1>
       <div class="updated" id="curves-updated"></div>
     </header>
 
     <div class="tabs" id="curves-sub-tabs" style="margin-bottom:24px;">
-      <button class="tab active" data-csub="scan">Flies</button>
-      <button class="tab" data-csub="xccy">XCCY</button>
-      <button class="tab" data-csub="inr">INR NDOIS</button>
+      <button class="tab active" data-csub="scan">Regressions</button>
       <button class="tab" data-csub="rv">Rates RV</button>
+      <button class="tab" data-csub="inr">INR NDOIS</button>
     </div>
 
     <div class="curves-subpage" id="curves-sub-scan">
       <div id="curves-highlights"></div>
       <div id="curves-tables"></div>
-    </div>
-
-    <div class="curves-subpage" id="curves-sub-xccy" style="display:none;">
+      <div class="ind-section"><h3>5y5y vs 1y1y, cross-currency</h3></div>
       <div style="margin-bottom:18px; font-size:13px; color:var(--text-dim); line-height:1.6;">
         <b>5y5y vs 1y1y cross-currency regressions</b> &mdash; for every pair (CCY1, CCY2) of {AUD, NZD, EUR, GBP, USD, KRW}, fit
         (CCY1 5y5y &minus; CCY2 5y5y) = a + b &middot; (CCY1 1y1y &minus; CCY2 1y1y) on a 2Y daily window of BBG forwards.
@@ -1705,6 +1702,7 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
       <button class="tab" data-sub="fx-quadrant">FX Quadrant</button>
       <button class="tab" data-sub="kospi-pos">KOSPI Positioning</button>
       <button class="tab" data-sub="gold-pos">Gold Positioning</button>
+      <button class="tab" data-sub="cyclefw">Cycle FW</button>
     </div>
 
     <div class="studies-subpage" id="studies-sub-ctot-fx">
@@ -1754,7 +1752,7 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
     <div class="studies-subpage" id="studies-sub-gold-pos" style="display:none;">
       <div id="gpos-verdict" style="margin-bottom:16px;padding:14px 16px;border:1px solid var(--border);border-radius:10px;background:var(--surface2);font-size:0.9rem;line-height:1.5;"></div>
       <div style="margin-bottom:18px; font-size:13px; color:var(--text-dim); line-height:1.6;">
-        <b>Gold positioning composite</b> — replication of the Exante/Vanda indicator: four volume-term legs, equal weight,
+        <b>Gold positioning composite</b> — replication of a street positioning composite: four volume-term legs, equal weight,
         each z-scored on an <b>expanding</b> window (+ = crowded long, &minus; = washed out).
         SHFE top-20 member net longs (months 1&ndash;4 summed), COMEX managed-money net (CFTC disaggregated COT),
         GLD options call&minus;put open-interest skew (net-delta proxy), and global gold-ETF 3m $ inflow.
@@ -1787,6 +1785,13 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
       <div class="chart-wrap" style="padding:12px;margin-top:16px;">
         <div style="font-size:0.72rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:8px;">Leg z-scores (weekly)</div>
         <div style="position:relative;height:300px;"><canvas id="gpos-legs"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Cycle FW (cycle_fw.py -> cycle_fw.html, on demand) — moved under Studies 18-Dec-26 -->
+    <div class="studies-subpage" id="studies-sub-cyclefw" style="display:none;">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:8px;">
+        <iframe id="cyclefw-frame" data-src="cycle_fw.html" style="width:100%;height:1400px;border:0;background:var(--bg);border-radius:8px;"></iframe>
       </div>
     </div>
   </div>
@@ -1830,16 +1835,6 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
     <div id="seas-top"></div>
     <div id="seas-grid"></div>
     <div id="seas-drill" style="display:none;margin-top:18px;"></div>
-  </div>
-
-    <!-- ============ CYCLE FW PAGE ============ -->
-  <div class="page" id="page-cyclefw">
-    <header>
-      <h1><span>&gt;</span> Cycle Framework</h1>
-    </header>
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:8px;">
-      <iframe id="cyclefw-frame" src="cycle_fw.html" loading="lazy" style="width:100%;height:1400px;border:0;background:var(--bg);border-radius:8px;"></iframe>
-    </div>
   </div>
 
     <!-- ============ FISCAL MONITOR PAGE ============ -->
@@ -1945,6 +1940,14 @@ function cvar(n){return getComputedStyle(document.documentElement).getPropertyVa
 <script>
 /* ========== SHARED: cache-buster (one version param per page load) ========== */
 function bust(u) { return u + '?v=' + (window.__FVV || (window.__FVV = Date.now())); }
+
+/* Vol tab is hidden (18-Dec-26, vol feeds are off the refresh): its three feeds load only if the tab is opened. */
+window.__volFetch = function(name) {
+  return new Promise(function(resolve) {
+    var b = document.querySelector('.nav-btn[data-page="vol"]');
+    if (b) b.addEventListener('click', function() { resolve(fetch(bust(name))); }, { once: true });
+  });
+};
 
 /* ========== PAGE NAV ========== */
 document.querySelectorAll('.nav-btn').forEach(btn => {
@@ -2614,6 +2617,79 @@ function botRecordLine(r) {
          (ci ? ' [' + ci[0] + ', ' + ci[1] + ']' : '') + ' · MAE ' + botFmt(r.mae_mean) + '%';
 }
 
+/* ── US entry call (us_eq_confluence.py -> us_entry.json): SPX / NDX, on top of the Bottoming tab.
+   Merged here 18-Dec-26; it used to be a separate page. Three gates: positioning flush, the
+   Bottoming composite, the chart (oversold, then a close back above the 20dma). ── */
+function renderUsEntry(d) {
+  const el = document.getElementById('usentry'); if (!el || !d || !d.indices) return;
+  const tick = on => on ? '<b style="color:var(--green);">&#10003;</b>' : '<b style="color:var(--text-dim);">&#10007;</b>';
+  const sm = s => '<div style="font-size:0.68rem;color:var(--text-dim);font-weight:400;margin-top:1px;">' + s + '</div>';
+  const callClr = { 'BUY': 'var(--green)', 'BUY HALF': 'var(--amber)', 'CUT': 'var(--red)' };
+  const td = 'padding:9px 10px;vertical-align:top;border-top:1px solid var(--border);';
+  const th = 'padding:7px 10px;text-align:left;font-size:0.66rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--text-dim);font-weight:600;white-space:nowrap;';
+  const p = d.pos || {}, rg = d.regime || {};
+  const age = d.pos_asof ? Math.round((Date.now() - new Date(d.pos_asof).getTime()) / 864e5) : null;
+  let h = '<div style="background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:14px;">';
+  h += '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:8px;">' +
+       '<div style="font-weight:700;font-size:0.95rem;">US entry call <span style="font-weight:400;font-size:0.74rem;color:var(--text-dim);">' +
+       'market: <b style="color:var(--text);">' + String(rg.regime || '').toUpperCase() + '</b> · ' + (rg.text || '') + '</span></div>' +
+       '<div style="font-size:0.7rem;color:var(--text-dim);">' + (d.intraday ? '<b style="color:var(--amber);">INTRADAY</b> · ' : '') +
+       'positioning as of <span style="' + (age != null && age > 7 ? 'color:var(--amber);font-weight:600;' : '') + '">' + (d.pos_asof || '–') + '</span></div></div>';
+  h += '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:0.78rem;"><thead><tr>' +
+       '<th style="' + th + '">Index</th><th style="' + th + '">Call</th><th style="' + th + '">Why, and what changes it</th>' +
+       '<th style="' + th + '">Positioning flushed</th><th style="' + th + '">Bottoming</th><th style="' + th + '">Oversold</th><th style="' + th + '">Back above 20dma</th></tr></thead><tbody>';
+  ['SPX', 'NDX'].forEach(k => {
+    const r = d.indices[k]; if (!r) return;
+    const g = r.gates || {};
+    h += '<tr><td style="' + td + 'font-weight:700;">' + k + sm(Number(r.px).toLocaleString()) + '</td>' +
+      '<td style="' + td + 'font-weight:800;white-space:nowrap;color:' + (callClr[r.call] || 'var(--text)') + ';">' + r.call + sm(r.read + ' · ' + r.n_gates + ' of 3 gates') + '</td>' +
+      '<td style="' + td + 'line-height:1.4;">' + (r.why || '') + sm('Next: ' + (r.flip || '')) + '</td>' +
+      '<td style="' + td + '">' + tick(g.P) + ' ' + botSigned(p.now, 2) + sm('30d low ' + botSigned(r.pos_min, 2) + ' · needs ' + p.gate) + '</td>' +
+      '<td style="' + td + '">' + tick(g.C) + ' ' + (r.state || '') + sm('capitulation ' + botFmt(r.cap, 2) + ' · recovery ' + botFmt(r.rec, 2)) + '</td>' +
+      '<td style="' + td + '">' + tick(g.T_over) + sm('RSI ' + botFmt(r.rsi, 0) + ' · ' + botSigned(r.dd, 1) + '% off high') + '</td>' +
+      '<td style="' + td + '">' + tick(g.T_conf) + sm('20dma ' + Number(r.ma20).toLocaleString()) + '</td></tr>';
+  });
+  h += '</tbody></table></div>';
+  // positioning: 2 years, weekly, against the two gates
+  const hs = p.hist || [];
+  if (hs.length > 5) {
+    const W = 600, H = 84, vs = hs.map(x => x[1]);
+    const lo = Math.min(-2.2, Math.min.apply(null, vs)), hi = Math.max(1.5, Math.max.apply(null, vs));
+    const X = i => (i / (hs.length - 1)) * W, Y = v => H - 4 - (v - lo) / (hi - lo) * (H - 8);
+    const line = (v, clr, dash) => '<line x1="0" x2="' + W + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '" stroke="' + clr + '" stroke-width="1"' + (dash ? ' stroke-dasharray="4 3"' : '') + ' vector-effect="non-scaling-stroke"/>';
+    h += '<div style="display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:12px;">' +
+      '<div style="font-size:0.72rem;color:var(--text-dim);min-width:210px;line-height:1.5;">US equity positioning, z-score<br>' +
+      '<b style="color:var(--text);font-size:0.95rem;">' + botSigned(p.now, 2) + '</b> now · flushed at ' + p.gate + ' · deep flush at ' + p.strong + '<br>2 years, weekly (' + hs[0][0] + ' to ' + hs[hs.length - 1][0] + ')</div>' +
+      '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" style="flex:1;min-width:260px;height:84px;">' +
+      line(0, 'var(--border)') + line(p.gate, 'var(--amber)', 1) + line(p.strong, 'var(--red)', 1) +
+      '<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" vector-effect="non-scaling-stroke" points="' +
+      hs.map((x, i) => X(i).toFixed(1) + ',' + Y(x[1]).toFixed(1)).join(' ') + '"/></svg></div>';
+  }
+  const cell = 'padding:5px 10px;border-top:1px solid var(--border);';
+  const comps = d.components || [];
+  if (comps.length) {
+    h += '<details style="margin-top:10px;font-size:0.74rem;"><summary style="cursor:pointer;">Positioning by investor type</summary>' +
+      '<table style="border-collapse:collapse;margin-top:6px;font-size:0.74rem;"><thead><tr><th style="' + th + '">Investor type</th><th style="' + th + '">Speed</th><th style="' + th + 'text-align:right;">z-score (own 3 years)</th><th style="' + th + '">As of</th></tr></thead><tbody>' +
+      comps.map(c => '<tr><td style="' + cell + '">' + c.label + '</td><td style="' + cell + 'color:var(--text-dim);">' + c.group + ' money</td><td style="' + cell + 'text-align:right;font-weight:700;color:' + (c.z <= -1 ? 'var(--green)' : c.z >= 1 ? 'var(--red)' : 'var(--text)') + ';">' + botSigned(c.z, 2) + '</td><td style="' + cell + 'color:var(--text-dim);">' + c.asof + '</td></tr>').join('') +
+      '</tbody></table></details>';
+  }
+  const names = Object.keys((d.indices.SPX || {}).record || {});
+  if (names.length) {
+    const r3 = (r) => r ? '<td style="' + cell + 'text-align:right;">' + r.n + '</td><td style="' + cell + 'text-align:right;font-weight:700;color:' + (r.r3 > 0 ? 'var(--green)' : 'var(--red)') + ';">' + botSigned(r.r3) + '%</td><td style="' + cell + 'text-align:right;">' + botFmt(r.hit3, 0) + '%</td><td style="' + cell + 'text-align:right;color:var(--red);">' + botFmt(r.worst) + '%</td>'
+                        : '<td style="' + cell + '" colspan="4">–</td>';
+    h += '<details style="margin-top:6px;font-size:0.74rem;"><summary style="cursor:pointer;">Record since 2010 · how the call is built</summary>' +
+      '<div style="color:var(--text-dim);line-height:1.5;margin:6px 0;">Three gates, each counted if it was on in the last ' + (p.lookback || 30) + ' trading days: positioning flushed (z at ' + p.gate + ' or lower), Bottoming in an episode, the index oversold (RSI 30, 10% off its 1-year high, or below its lower Bollinger band). ' +
+      '<b>Set-up</b> = two gates · <b>Early Go</b> = positioning and Bottoming on and the index oversold today (half size) · <b>Go</b> = all three and a fresh close back above the 20dma · <b>Strong Go</b> = Go with positioning at ' + p.strong + ' or lower. ' +
+      'In a tech-only selloff (momentum stocks down hard, the equal-weight S&amp;P calm) SPX is not traded and NDX is bought when it has lagged the equal-weight S&amp;P by an extreme amount.</div>' +
+      '<table style="border-collapse:collapse;font-size:0.74rem;"><thead><tr><th style="' + th + '" rowspan="2">Signal</th><th style="' + th + 'text-align:center;" colspan="4">SPX</th><th style="' + th + 'text-align:center;" colspan="4">NDX</th></tr><tr>' +
+      ['', ''].map(() => '<th style="' + th + 'text-align:right;">Cases</th><th style="' + th + 'text-align:right;">3M return</th><th style="' + th + 'text-align:right;">3M up</th><th style="' + th + 'text-align:right;">Worst drawdown</th>').join('') + '</tr></thead><tbody>' +
+      names.map(n => '<tr><td style="' + cell + (/Go/.test(n) ? 'font-weight:700;' : '') + '">' + n + '</td>' + r3(d.indices.SPX.record[n]) + r3(((d.indices.NDX || {}).record || {})[n]) + '</tr>').join('') +
+      '</tbody></table></details>';
+  }
+  el.innerHTML = h + '</div>';
+}
+fetch(bust('us_entry.json')).then(r => r.json()).then(renderUsEntry).catch(() => {});
+
 function renderEquityBottoms(d) {
   const idx = d.indices || {};
   const up = document.getElementById('eqbot-updated');
@@ -2892,7 +2968,7 @@ function renderFxvol(data) {
   draw();
 }
 
-fetch(bust('fxvol.json')).then(r => r.json()).then(renderFxvol).catch(() => {});
+window.__volFetch('fxvol.json').then(r => r.json()).then(renderFxvol).catch(() => {});
 
 /* ========== CITI SIGNALS ========== */
 (function() {
@@ -3171,6 +3247,29 @@ window.FV_NAV = (function() {
   let FV_DATA = [];
   let summaryPeriod = '2y';
 
+  // Out-of-sample fade test (fv_oos_fade.py -> fv_oos.json). A model that passes gets a green
+  // tick with the window it passed on; nothing is hidden or reordered (user, 18-Dec-26: the
+  // models are used whether or not they pass).
+  var FV_OOS = {};
+  function oosPass(d) {
+    var o = d && FV_OOS[(d.asset || '').toUpperCase()];
+    return (o && o.status === 'pass') ? o : null;
+  }
+  function oosChip(d) {
+    var o = oosPass(d);
+    if (!o) return '';
+    var w = (o.setups_window || '').toUpperCase();
+    return ' <span title="Passes the out-of-sample fade test on the ' + w + ' window: ' + (o.label || '') + '" ' +
+      'style="margin-left:6px;font-size:0.64rem;font-weight:700;color:var(--green);border:1px solid var(--green);' +
+      'border-radius:4px;padding:1px 5px;white-space:nowrap;vertical-align:middle;">&#10003; ' + w + '</span>';
+  }
+  function oosLegend(items) {
+    if (!items.some(function(it) { return oosPass(it.d); })) return '';
+    return '<div style="font-size:0.72rem;color:var(--text-dim);margin:0 0 10px;">' +
+      '<span style="color:var(--green);font-weight:700;">&#10003; 1Y / 2Y</span> = the model passes the out-of-sample fade test on that window ' +
+      '(hover for the record). No tick = fails it, too few cases, or never tested.</div>';
+  }
+
   function sigBadge(signal) {
     const s = signal.toLowerCase();
     let cls = 'neutral';
@@ -3281,7 +3380,7 @@ window.FV_NAV = (function() {
     var assetLabel = d.asset + (d.variant ? ' (' + d.variant.charAt(0).toUpperCase() + d.variant.slice(1) + ')' : '');
     var sub = subIdFor(d);
     var row = '<tr class="fv-row" data-sub="' + sub + '" style="cursor:pointer;">';
-    row += '<td style="font-weight:700;white-space:nowrap;">' + assetLabel + '</td>';
+    row += '<td style="font-weight:700;white-space:nowrap;' + (oosPass(d) ? 'box-shadow:inset 3px 0 0 var(--green);' : '') + '">' + assetLabel + oosChip(d) + '</td>';
     row += '<td style="white-space:nowrap;">' + (r2 !== undefined ? Number(r2).toFixed(3) : '--') + '</td>';
     row += '<td style="white-space:nowrap;">' + (fv !== undefined ? fv : '--') + '</td>';
     row += '<td style="white-space:nowrap;">' + (spot !== undefined ? spot : '--') + '</td>';
@@ -3336,7 +3435,7 @@ window.FV_NAV = (function() {
     var el = document.getElementById(containerId);
     if (!el) return;
     if (!items.length) { el.innerHTML = ''; return; }
-    var h = '<div class="chart-wrap" style="padding:12px;margin-bottom:24px;">' +
+    var h = '<div class="chart-wrap" style="padding:12px;margin-bottom:24px;">' + oosLegend(items) +
       '<div style="font-size:0.72rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:8px;">' +
       'Residual Z-score heatmap (green = cheap, red = rich · ' +
       '<span style="outline:2px solid var(--text);outline-offset:-2px;padding:0 4px;">ring</span> = highest R² · click to open)</div>' +
@@ -3350,7 +3449,7 @@ window.FV_NAV = (function() {
         if (r2 !== null && r2 > bestR2) { bestR2 = r2; bestP = p; }
       });
       h += '<tr class="fv-row" data-sub="' + subIdFor(it.d) + '" style="cursor:pointer;">' +
-        '<td style="font-weight:700;text-align:left;white-space:nowrap;">' + it.label + '</td>';
+        '<td style="font-weight:700;text-align:left;white-space:nowrap;' + (oosPass(it.d) ? 'box-shadow:inset 3px 0 0 var(--green);' : '') + '">' + it.label + oosChip(it.d) + '</td>';
       P.forEach(function(p) {
         var z = getZ(it.d, p);
         var ring = (p === bestP) ? 'outline:2px solid var(--text);outline-offset:-2px;' : '';
@@ -3540,6 +3639,10 @@ window.FV_NAV = (function() {
       window.FV_DATA = FV_DATA;
       window.FV_SUBID = subIdFor;
       renderSummary();
+      fetch(bust('fv_oos.json')).then(function(r) { return r.json(); }).then(function(o) {
+        Object.keys((o && o.assets) || {}).forEach(function(k) { FV_OOS[k.toUpperCase()] = o.assets[k]; });
+        renderSummary();
+      }).catch(function() {});
       if (window.FVDETAIL) window.FVDETAIL.refreshVisible();
       renderTHB5YDecomp(FV_DATA);
     });
@@ -4216,7 +4319,7 @@ window.FVDETAIL = (function() {
     });
   }
 
-  fetch(bust('eqvol.json')).then(r => r.json()).then(renderEqvol).catch(e => {
+  window.__volFetch('eqvol.json').then(r => r.json()).then(renderEqvol).catch(e => {
     console.log('eqvol.json not loaded:', e);
   });
 })();
@@ -4417,7 +4520,7 @@ window.FVDETAIL = (function() {
     });
   }
 
-  fetch(bust('ratesvol.json')).then(r => r.json()).then(renderRatesvol).catch(e => {
+  window.__volFetch('ratesvol.json').then(r => r.json()).then(renderRatesvol).catch(e => {
     console.log('ratesvol.json not loaded:', e);
   });
 })();
@@ -4431,7 +4534,7 @@ window.FVDETAIL = (function() {
     var html = '';
 
     // Highlights
-    var hl = data.highlights || [];
+    var hl = (data.highlights || []).filter(function(r) { return !/^(2s5s10s|1s2s3s)/.test(r.regression || ''); });
     if (hl.length > 0) {
       html += '<div class="ind-section"><h3>Highlights (|z| &ge; 1.5)</h3>';
       html += '<table class="vol-table"><thead><tr>';
@@ -4452,9 +4555,8 @@ window.FVDETAIL = (function() {
 
     // Regression tables
     var sections = [
-      {key: 'fly_2s5s10s', title: '2s5s10s Fly vs 5Y Rate', driver_label: '5Y Rate (%)'},
+      // 18-Dec-26 (user): only these two are kept; the 2s5s10s and 1s2s3s fly regressions were dropped.
       {key: 'spread_10s30s', title: '10s30s vs 1Y1Y OIS', driver_label: '1Y1Y (%)'},
-      {key: 'fly_1s2s3s', title: '1s2s3s Fly vs 2Y1Y\u22121Y1Y Spread', driver_label: '2Y1Y\u22121Y1Y (%)'},
       {key: 'spread_5s10s', title: '5s10s vs 2Y Rate', driver_label: '2Y Rate (%)'},
     ];
 
@@ -4949,7 +5051,7 @@ window.FVDETAIL = (function() {
       if (drillTop) { drillTop.destroy(); drillTop = null; }
       if (drillBot) { drillBot.destroy(); drillBot = null; }
     });
-    // ---- Vanda-style: one big position panel, history + scenario fan ----
+    // ---- one big position panel, history + scenario fan ----
     var pj = m.projection;
     var histN = m.history.d.length;
     var labels = m.history.d.concat(pj ? pj.dates : []);
@@ -5103,7 +5205,7 @@ window.FVDETAIL = (function() {
   var PX_NOTE = {
     fx: '<b>FX:</b> same trend engine as rates, run on the currency vs USD (USDJPY etc. inverted, so <b>+ = long the currency</b>; DXY row = long USD). ' +
         'Trend runs on a <b>carry-adjusted</b> index (Citi 1M forward points), the way CTAs hold futures/forwards. Position and flows are in <b>% of full risk</b> ' +
-        '(no clean street $ tally for CTA FX — compare with Vanda in SD terms). <b>% moves are the currency vs USD</b> (JPY −0.5% = USDJPY up); price levels are in market quotes. <em>Click a row for the chart.</em>',
+        '(no clean street $ tally for CTA FX — compare with positioning surveys in SD terms). <b>% moves are the currency vs USD</b> (JPY −0.5% = USDJPY up); price levels are in market quotes. <em>Click a row for the chart.</em>',
     eq: '<b>Equities &amp; commodities:</b> same trend engine on the cash index (levels also shown in the front future via the live basis) and on ' +
         '<b>roll-adjusted</b> copper/Brent/WTI futures (ratio-adjusted generics, so rolls do not fake a trend). Position and flows in <b>% of full risk</b>. ' +
         '<em>Click a row for the chart.</em>'
@@ -5212,6 +5314,7 @@ window.FVDETAIL = (function() {
     if (el) el.style.display = 'block';
     if (t.dataset.sub === 'kospi-pos' && window.KPOS) window.KPOS.load();
     if (t.dataset.sub === 'gold-pos' && window.GPOS) window.GPOS.load();
+    if (t.dataset.sub === 'cyclefw') { const f = document.getElementById('cyclefw-frame'); if (!f.src) f.src = f.dataset.src + '?v=' + Date.now(); }
   }));
 
   // Fiscal sub-tabs
