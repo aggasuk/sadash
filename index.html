@@ -5314,7 +5314,7 @@ window.FVDETAIL = (function() {
     if (el) el.style.display = 'block';
     if (t.dataset.sub === 'kospi-pos' && window.KPOS) window.KPOS.load();
     if (t.dataset.sub === 'gold-pos' && window.GPOS) window.GPOS.load();
-    if (t.dataset.sub === 'cyclefw') { const f = document.getElementById('cyclefw-frame'); if (!f.src) { /* fit the frame to its page, on every page the link bar opens and whenever the content grows */ f.addEventListener('load', () => { try { const d = f.contentDocument; const fit = () => { f.style.height = (d.documentElement.scrollHeight + 30) + 'px'; }; fit(); new ResizeObserver(fit).observe(d.body); } catch (e) {} }); f.src = f.dataset.src + '?v=' + Date.now(); } }
+    if (t.dataset.sub === 'cyclefw') { const f = document.getElementById('cyclefw-frame'); if (!f.src) { /* fit the frame to its page, on every page the link bar opens and whenever the content grows */ f.addEventListener('load', () => { try { const d = f.contentDocument; const m = d.querySelector('main') || d.body.firstElementChild; /* measure the page's own content: the document's scroll height is never below the frame, so it would only ever grow */ const fit = () => { f.style.height = Math.ceil(m.getBoundingClientRect().bottom + d.defaultView.scrollY + 100) + 'px'; }; fit(); new ResizeObserver(fit).observe(m); } catch (e) {} }); f.src = f.dataset.src + '?v=' + Date.now(); } }
   }));
 
   // Fiscal sub-tabs
